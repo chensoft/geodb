@@ -437,11 +437,11 @@ ha-SD,Hausa (Sudan),Hausa (Sudan)
 haw,Hawaiian,ʻŌlelo Hawaiʻi
 haw-US,Hawaiian (United States),ʻŌlelo Hawaiʻi (ʻAmelika Hui Pū ʻIa)
 he,Hebrew,עברית
-he-IL,Hebrew (Israel),עברית (ישראל)
+he-IL,Hebrew (Israel),עברית (יִשְׂרָאֵל)
 hi,Hindi,हिन्दी
 hi-IN,Hindi (India),हिन्दी (भारत)
-hnj,Hmong Njua,𞄀𞄄𞄰𞄩𞄍𞄜𞄰
-hnj-US,Hmong Njua (United States),𞄀𞄄𞄰𞄩𞄍𞄜𞄰 (United States)
+hnj,Hmong,Hmoob
+hnj-US,Hmong (United States),Hmoob (Tebchaws Meskas)
 hr,Croatian,Hrvatski
 hr-BA,Croatian (Bosnia & Herzegovina),Hrvatski (Bosna i Hercegovina)
 hr-HR,Croatian (Croatia),Hrvatski (Hrvatska)
@@ -449,8 +449,8 @@ hsb,Upper Sorbian,Hornjoserbšćina
 hsb-DE,Upper Sorbian (Germany),Hornjoserbšćina (Němska)
 hu,Hungarian,Magyar
 hu-HU,Hungarian (Hungary),Magyar (Magyarország)
-hy,Armenian,հայերեն
-hy-AM,Armenian (Armenia),հայերեն (Հայաստան)
+hy,Armenian,հայկ
+hy-AM,Armenian (Armenia),հայկ (Հայաստան)
 ia,Interlingua,Interlingua
 ia-001,Interlingua (World),Interlingua (Mundo)
 id,Indonesian,Indonesia
@@ -458,13 +458,13 @@ id-ID,Indonesian (Indonesia),Indonesia (Indonesia)
 ie,Interlingue,Interlingue
 ie-EE,Interlingue (Estonia),Interlingue (Estonia)
 ig,Igbo,Igbo
-ig-NG,Igbo (Nigeria),Igbo (Naịjịrịa)
+ig-NG,Igbo (Nigeria),Igbo (Nigeria)
 ii,Sichuan Yi,ꆈꌠꉙ
 ii-CN,Sichuan Yi (China),ꆈꌠꉙ (ꍏꇩ)
 io,Ido,Ido
 io-001,Ido (World),Ido (World)
-is,Icelandic,Íslenska
-is-IS,Icelandic (Iceland),Íslenska (Ísland)
+is,Icelandic,Íslenskur
+is-IS,Icelandic (Iceland),Íslenskur (Ísland)
 it,Italian,Italiano
 it-CH,Italian (Switzerland),Italiano (Svizzera)
 it-IT,Italian (Italy),Italiano (Italia)
@@ -480,10 +480,10 @@ jgo,Ngomba,Ndaꞌa
 jgo-CM,Ngomba (Cameroon),Ndaꞌa (Kamɛrūn)
 jmc,Machame,Kimachame
 jmc-TZ,Machame (Tanzania),Kimachame (Tanzania)
-jv,Javanese,Jawa
-jv-ID,Javanese (Indonesia),Jawa (Indonesia)
+jv,Javanese,basa Jawa
+jv-ID,Javanese (Indonesia),basa Jawa (Indonesia)
 ka,Georgian,ქართული
-ka-GE,Georgian (Georgia),ქართული (საქართველო)
+ka-GE,Georgian (Georgia),ქართული (საქართველოს)
 kaa,Kara-Kalpak,Қарақалпақ
 kaa-UZ,Kara-Kalpak (Uzbekistan),Қарақалпақ (Өзбекстан)
 kab,Kabyle,Taqbaylit
@@ -516,12 +516,12 @@ kl-GL,Kalaallisut (Greenland),Kalaallisut (Kalaallit Nunaat)
 kln,Kalenjin,Kalenjin
 kln-KE,Kalenjin (Kenya),Kalenjin (Emetab Kenya)
 km,Khmer,ខ្មែរ
-km-KH,Khmer (Cambodia),ខ្មែរ (កម្ពុជា)
+km-KH,Khmer (Cambodia),ខ្មែរ (កម្ពុជា។)
 kn,Kannada,ಕನ್ನಡ
 kn-IN,Kannada (India),ಕನ್ನಡ (ಭಾರತ)
 ko,Korean,한국어
 ko-CN,Korean (China),한국어 (중국)
-ko-KP,Korean (North Korea),한국어 (조선민주주의인민공화국)
+ko-KP,Korean (North Korea),한국어 (북한)
 ko-KR,Korean (South Korea),한국어 (대한민국)
 kok,Konkani,कोंकणी
 kok-IN,Konkani (India),कोंकणी (भारत)
@@ -544,14 +544,14 @@ kxv,Kuvi,Kuvi
 kxv-IN,Kuvi (India),Kuvi (ଭାରତ)
 ky,Kyrgyz,Кыргызча
 ky-KG,Kyrgyz (Kyrgyzstan),Кыргызча (Кыргызстан)
-la,Latin,Latina
+la,Latin,Latinus
 la-VA,Latin (Vatican City),Latina (Civitas Vaticana)
 lag,Langi,Kɨlaangi
 lag-TZ,Langi (Tanzania),Kɨlaangi (Taansanía)
 lb,Luxembourgish,Lëtzebuergesch
 lb-LU,Luxembourgish (Luxembourg),Lëtzebuergesch (Lëtzebuerg)
-lg,Ganda,Luganda
-lg-UG,Ganda (Uganda),Luganda (Yuganda)
+lg,Luganda,Luganda
+lg-UG,Luganda (Uganda),Luganda (Uganda)
 lij,Ligurian,Ligure
 lij-IT,Ligurian (Italy),Ligure (Italia)
 lkt,Lakota,Lakȟólʼiyapi
@@ -560,13 +560,13 @@ lld,Ladin,Ladin
 lld-IT,Ladin (Italy),Ladin (Italia)
 lmo,Lombard,Lombard
 lmo-IT,Lombard (Italy),Lombard (Italia)
-ln,Lingala,Lingála
-ln-AO,Lingala (Angola),Lingála (Angóla)
-ln-CD,Lingala (Congo - Kinshasa),Lingála (Republíki ya Kongó Demokratíki)
-ln-CF,Lingala (Central African Republic),Lingála (Repibiki ya Afríka ya Káti)
-ln-CG,Lingala (Congo - Brazzaville),Lingála (Kongo)
-lo,Lao,ລາວ
-lo-LA,Lao (Laos),ລາວ (ລາວ)
+ln,Lingala,Lingala
+ln-AO,Lingala (Angola),Lingala (Angola)
+ln-CD,Lingala (Congo - Kinshasa),Lingala (Congo - Kinshasa)
+ln-CF,Lingala (Central African Republic),Lingala (République africaine centrale)
+ln-CG,Lingala (Congo - Brazzaville),Lingala (Congo - Brazzaville)
+lo,Lao,ພາສາລາວ
+lo-LA,Lao (Laos),ພາສາລາວ (ປະເທດລາວ)
 lrc,Northern Luri,لۊری شومالی
 lrc-IQ,Northern Luri (Iraq),لۊری شومالی (Iraq)
 lrc-IR,Northern Luri (Iran),لۊری شومالی (Iran)
@@ -576,12 +576,12 @@ ltg,Latgalian,Latgalīšu
 ltg-LV,Latgalian (Latvia),Latgalīšu (Latveja)
 lu,Luba-Katanga,Tshiluba
 lu-CD,Luba-Katanga (Congo - Kinshasa),Tshiluba (Ditunga wa Kongu)
-luo,Luo,Dholuo
-luo-KE,Luo (Kenya),Dholuo (Kenya)
+luo,Luo,Luo
+luo-KE,Luo (Kenya),Luo (Kenya)
 luy,Luyia,Luluhia
 luy-KE,Luyia (Kenya),Luluhia (Kenya)
-lv,Latvian,Latviešu
-lv-LV,Latvian (Latvia),Latviešu (Latvija)
+lv,Latvian,Latviski
+lv-LV,Latvian (Latvia),Latviski (Latvija)
 mai,Maithili,मैथिली
 mai-IN,Maithili (India),मैथिली (भारत)
 mas,Masai,Maa
@@ -594,15 +594,15 @@ mer-KE,Meru (Kenya),Kĩmĩrũ (Kenya)
 mfe,Morisyen,Kreol Morisien
 mfe-MU,Morisyen (Mauritius),Kreol Morisien (Moris)
 mg,Malagasy,Malagasy
-mg-MG,Malagasy (Madagascar),Malagasy (Madagasikara)
+mg-MG,Malagasy (Madagascar),Malagasy (Madagaskar)
 mgh,Makhuwa-Meetto,Makua
 mgh-MZ,Makhuwa-Meetto (Mozambique),Makua (Mozambique)
 mgo,Metaʼ,Metaʼ
 mgo-CM,Metaʼ (Cameroon),Metaʼ (Kamalún)
 mhn,Mòcheno,Mòcheno
 mhn-IT,Mòcheno (Italy),Mòcheno (Italia)
-mi,Māori,Māori
-mi-NZ,Māori (New Zealand),Māori (Aotearoa)
+mi,Maori,Māori
+mi-NZ,Maori (New Zealand),Māori (Aotearoa)
 mic,Mi'kmaq,Lʼnuiʼsuti
 mic-CA,Mi'kmaq (Canada),Lʼnuiʼsuti (Canada)
 mk,Macedonian,Македонски
@@ -612,8 +612,8 @@ ml-IN,Malayalam (India),മലയാളം (ഇന്ത്യ)
 mn,Mongolian,Монгол
 mn-CN,Mongolian (China),Монгол (Хятад)
 mn-MN,Mongolian (Mongolia),Монгол (Монгол)
-mni,Manipuri,মৈতৈলোন্
-mni-IN,Manipuri (India),মৈতৈলোন্ (ভারত)
+mni,Meitei,ꯃꯩꯇꯩꯂꯣꯟ
+mni-IN,Meitei (India),ꯃꯩꯇꯩꯂꯣꯟ (ꯚꯥꯔꯠ)
 moh,Mohawk,Kanienʼkéha
 moh-CA,Mohawk (Canada),Kanienʼkéha (Canada)
 mr,Marathi,मराठी
@@ -665,12 +665,12 @@ nnh-CM,Ngiemboon (Cameroon),Shwóŋò ngiembɔɔn (Kàmalûm)
 no,Norwegian,Norsk
 nqo,N'Ko,ߒߞߏ
 nqo-GN,N'Ko (Guinea),ߒߞߏ (ߖߌ߬ߣߍ߬)
-nr,South Ndebele,isiNdebele
-nr-ZA,South Ndebele (South Africa),isiNdebele (iSewula Afrika)
+nr,Southern Ndebele,isiNdebele
+nr-ZA,Southern Ndebele (South Africa),isiNdebele (iSewula Afrika)
 nso,Northern Sotho,Sesotho sa Leboa
 nso-ZA,Northern Sotho (South Africa),Sesotho sa Leboa (Afrika Borwa)
 nus,Nuer,Thok Nath
-nus-SS,Nuer (South Sudan),Thok Nath (South Sudan)
+nus-SS,Nuer (South Sudan),Thok Nath (Thɔth Thudan)
 nv,Navajo,Diné Bizaad
 nv-US,Navajo (United States),Diné Bizaad (United States)
 ny,Nyanja,Nyanja
@@ -680,9 +680,9 @@ nyn-UG,Nyankole (Uganda),Runyankore (Uganda)
 oc,Occitan,Occitan
 oc-ES,Occitan (Spain),Occitan (Espanha)
 oc-FR,Occitan (France),Occitan (França)
-om,Oromo,Oromoo
-om-ET,Oromo (Ethiopia),Oromoo (Itoophiyaa)
-om-KE,Oromo (Kenya),Oromoo (Keeniyaa)
+om,Oromo,Afaan Oromoo
+om-ET,Oromo (Ethiopia),Afaan Oromoo (Itoophiyaa)
+om-KE,Oromo (Kenya),Afaan Oromoo (Keeniyaa)
 or,Odia,ଓଡ଼ିଆ
 or-IN,Odia (India),ଓଡ଼ିଆ (ଭାରତ)
 os,Ossetic,ирон
