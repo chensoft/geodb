@@ -1,6 +1,6 @@
 code2,code3,numeric,continent,is_eu,is_eea,is_un,languages,currency,dial,tld,flag,name,official,capital
 AD,AND,020,EU,false,false,true,ca-AD,EUR,+376,.ad,🇦🇩,Andorra,Principality of Andorra,Andorra la Vella
-AE,ARE,784,AS,false,false,true,ar-AE,AED,+971,.ae,🇦🇪,UAE,United Arab Emirates,Abu Dhabi
+AE,ARE,784,AS,false,false,true,ar-AE,AED,+971,.ae,🇦🇪,United Arab Emirates,United Arab Emirates,Abu Dhabi
 AF,AFG,004,AS,false,false,true,ps-AF,AFN,+93,.af,🇦🇫,Afghanistan,Islamic Republic of Afghanistan,Kabul
 AG,ATG,028,NA,false,false,true,en-AG,XCD,+1-268,.ag,🇦🇬,Antigua and Barbuda,Antigua and Barbuda,St. John's
 AI,AIA,660,NA,false,false,false,en-AI,XCD,+1-264,.ai,🇦🇮,Anguilla,Anguilla,The Valley

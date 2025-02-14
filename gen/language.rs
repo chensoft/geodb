@@ -1,5 +1,6 @@
-use std::sync::LazyLock;
+use super::country::COUNTRIES;
 
+use std::sync::LazyLock;
 use serde::{Serialize, Deserialize};
 use anyhow::Result;
 use indexmap::IndexMap;
@@ -24,7 +25,19 @@ pub static LANGUAGES: LazyLock<IndexMap<String, Language>> = LazyLock::new(|| {
 
     for val in csv.deserialize() {
         let val: Language = val.expect("parse language failed");
+        let code = val.code.clone();
+        let name = val.name.clone();
         map.insert(val.code.clone(), val);
+
+        // validate country code and name
+        let Some((_, code)) = code.split_once("-") else {
+            continue;
+        };
+
+        let country = COUNTRIES.get(code).expect(format!("language '{code}' code illegal").as_str());
+        let (name, _) = name.split_once('(').and_then(|s| s.1.rsplit_once(')')).expect(format!("language '{code}' name empty").as_str());
+
+        assert_eq!(name, country.name, "language '{code}' '{}' '{}' name mismatch", name, country.name);
     }
 
     map

@@ -3,13 +3,13 @@ aa,Afar,Qafar
 aa-DJ,Afar (Djibouti),Qafar (Gabuuti)
 aa-ER,Afar (Eritrea),Qafar (Eretriya)
 aa-ET,Afar (Ethiopia),Qafar (Itiyoppiya)
-ab,Abkhazian,Аԥсшәа
-ab-GE,Abkhazian (Georgia),Аԥсшәа (Қырҭтәыла)
+ab,Abkhaz,Аԥсшәа
+ab-GE,Abkhaz (Georgia),Аԥсшәа (Қырҭтәыла)
 af,Afrikaans,Afrikaans
 af-NA,Afrikaans (Namibia),Afrikaans (Namibië)
 af-ZA,Afrikaans (South Africa),Afrikaans (Suid-Afrika)
-agq,Aghem,Aghem
-agq-CM,Aghem (Cameroon),Aghem (Kàmɛ̀rûn)
+agq,Aghem,Wum
+agq-CM,Aghem (Cameroon),Wum (Kàmɛ̀rûn)
 ak,Akan,Akan
 ak-GH,Akan (Ghana),Akan (Gaana)
 am,Amharic,አማርኛ
@@ -18,10 +18,9 @@ an,Aragonese,Aragonés
 an-ES,Aragonese (Spain),Aragonés (España)
 ann,Obolo,Obolo
 ann-NG,Obolo (Nigeria),Obolo (Nigeria)
-apc,Levantine Arabic,العامية
-apc-SY,Levantine Arabic (Syria),العامية (سوريا)
+apc,Levantine Arabic,اللهجة الشامية
+apc-SY,Levantine Arabic (Syria),اللهجة الشامية (سوريا)
 ar,Arabic,العربية
-ar-001,Arabic (World),العربية (العالم)
 ar-AE,Arabic (United Arab Emirates),العربية (الإمارات العربية المتحدة)
 ar-BH,Arabic (Bahrain),العربية (البحرين)
 ar-DJ,Arabic (Djibouti),العربية (جيبوتي)
@@ -39,7 +38,7 @@ ar-LY,Arabic (Libya),العربية (ليبيا)
 ar-MA,Arabic (Morocco),العربية (المغرب)
 ar-MR,Arabic (Mauritania),العربية (موريتانيا)
 ar-OM,Arabic (Oman),العربية (عُمان)
-ar-PS,Arabic (Palestinian Territories),العربية (الأراضي الفلسطينية)
+ar-PS,Arabic (Palestine),العربية (الأراضي الفلسطينية)
 ar-QA,Arabic (Qatar),العربية (قطر)
 ar-SA,Arabic (Saudi Arabia),العربية (المملكة العربية السعودية)
 ar-SD,Arabic (Sudan),العربية (السودان)
@@ -53,35 +52,35 @@ arn,Mapuche,Mapudungun
 arn-CL,Mapuche (Chile),Mapudungun (Chile)
 as,Assamese,অসমীয়া
 as-IN,Assamese (India),অসমীয়া (ভাৰত)
-asa,Asu,Kipare
-asa-TZ,Asu (Tanzania),Kipare (Tadhania)
+asa,Pare,Kipare
+asa-TZ,Pare (Tanzania),Kipare (Tadhania)
 ast,Asturian,Asturianu
 ast-ES,Asturian (Spain),Asturianu (España)
-az,Azerbaijani,Azərbaycan
-az-AZ,Azerbaijani (Azerbaijan),Azərbaycan (Azərbaycan)
-az-IQ,Azerbaijani (Iraq),Azərbaycan (İraq)
-az-IR,Azerbaijani (Iran),Azərbaycan (İran)
-az-TR,Azerbaijani (Turkey),Azərbaycan (Türkiyə)
-ba,Bashkir,башҡорт теле
-ba-RU,Bashkir (Russia),башҡорт теле (Рәсәй .)
-bal,Baluchi,بلۆچی
-bal-PK,Baluchi (Pakistan),بلۆچی (پاکستان .)
+az,Azerbaijani,Azərbaycan dili
+az-AZ,Azerbaijani (Azerbaijan),Azərbaycan dili (Azərbaycan)
+az-IQ,Azerbaijani (Iraq),Azərbaycan dili (İraq)
+az-IR,Azerbaijani (Iran),Azərbaycan dili (İran)
+az-TR,Azerbaijani (Turkey),Azərbaycan dili (Türkiyə)
+ba,Bashkir,Башҡорт теле
+ba-RU,Bashkir (Russia),Башҡорт теле (Рәсәй)
+bal,Baluchi,بلوچی
+bal-PK,Baluchi (Pakistan),بلۆچی (پاکستان)
 bas,Basaa,Ɓàsàa
 bas-CM,Basaa (Cameroon),Ɓàsàa (Kàmɛ̀rûn)
-be,Belarusian,Беларуская
-be-BY,Belarusian (Belarus),Беларуская (Беларусь)
+be,Belarusian,Беларуская мова
+be-BY,Belarusian (Belarus),Беларуская мова (Беларусь)
 bem,Bemba,Ichibemba
 bem-ZM,Bemba (Zambia),Ichibemba (Zambia)
-bew,Betawi,Betawi
-bew-ID,Betawi (Indonesia),Betawi (Indonesia)
-bez,Bena,Hibena
-bez-TZ,Bena (Tanzania),Hibena (Tanzania)
-bg,Bulgarian,Български
-bg-BG,Bulgarian (Bulgaria),Български (България)
+bew,Betawi,Base Betawi
+bew-ID,Betawi (Indonesia),Base Betawi (Indonesia)
+bez,Bena,Kibena
+bez-TZ,Bena (Tanzania),Kibena (Tanzania)
+bg,Bulgarian,Български език
+bg-BG,Bulgarian (Bulgaria),Български език (България)
 bgc,Haryanvi,हरियाणवी
 bgc-IN,Haryanvi (India),हरियाणवी (भारत)
 bgn,Western Balochi,بلوچی
-bgn-AE,Western Balochi (UAE),بلوچی (متحدہ عرب امارات)
+bgn-AE,Western Balochi (United Arab Emirates),بلوچی (متحدہ عرب امارات)
 bgn-AF,Western Balochi (Afghanistan),بلوچی (افغانستان)
 bgn-IR,Western Balochi (Iran),بلوچی (ایران)
 bgn-OM,Western Balochi (Oman),بلوچی (عمان)
@@ -92,8 +91,8 @@ blo,Anii,Anii
 blo-BJ,Anii (Benin),Anii (Bénin)
 blt,Tai Dam,ꪼꪕꪒꪾ
 blt-VN,Tai Dam (Vietnam),ꪼꪕꪒꪾ (Việt Nam)
-bm,Bambara,Bamanakan
-bm-ML,Bambara (Mali),Bamanakan (Mali)
+bm,Bambara,Bamanankan
+bm-ML,Bambara (Mali),Bamanankan (Mali)
 bn,Bengali,বাংলা
 bn-BD,Bengali (Bangladesh),বাংলা (বাংলাদেশ)
 bn-IN,Bengali (India),বাংলা (ভারত)
@@ -104,8 +103,8 @@ br,Breton,Brezhoneg
 br-FR,Breton (France),Brezhoneg (Bro-C'hall)
 brx,Bodo,बड़ो
 brx-IN,Bodo (India),बड़ो (भारत)
-bs,Bosnian,Bosanski
-bs-BA,Bosnian (Bosnia & Herzegovina),Bosanski (Bosna i Hercegovina)
+bs,Bosnian,Bosanski jezik
+bs-BA,Bosnian (Bosnia and Herzegovina),Bosanski jezik (Bosna i Hercegovina)
 bss,Akoose,Akoose
 bss-CM,Akoose (Cameroon),Akoose (Kamerûn)
 byn,Blin,ብሊን
@@ -115,15 +114,15 @@ ca-AD,Catalan (Andorra),Català (Andorra)
 ca-ES,Catalan (Spain),Català (Espanya)
 ca-FR,Catalan (France),Català (França)
 ca-IT,Catalan (Italy),Català (Itàlia)
-cad,Caddo,Caddo
-cad-US,Caddo (United States),Caddo (United States)
+cad,Caddo,Hasí:nay
+cad-US,Caddo (United States),Hasí:nay (United States)
 cch,Atsam,Atsam
 cch-NG,Atsam (Nigeria),Atsam (Nigeria)
 ccp,Chakma,𑄌𑄋𑄴𑄟𑄳𑄦
 ccp-BD,Chakma (Bangladesh),𑄌𑄋𑄴𑄟𑄳𑄦 (𑄝𑄁𑄣𑄘𑄬𑄌𑄴)
 ccp-IN,Chakma (India),𑄌𑄋𑄴𑄟𑄳𑄦 (𑄞𑄢𑄧𑄖𑄴)
-ce,Chechen,Нохчийн
-ce-RU,Chechen (Russia),Нохчийн (Оьрсийчоь)
+ce,Chechen,Нохчийн мотт
+ce-RU,Chechen (Russia),Нохчийн мотт (Оьрсийчоь)
 ceb,Cebuano,Cebuano
 ceb-PH,Cebuano (Philippines),Cebuano (Pilipinas)
 cgg,Chiga,Rukiga
@@ -185,10 +184,8 @@ el,Greek,Ελληνικά
 el-CY,Greek (Cyprus),Ελληνικά (Κύπρος)
 el-GR,Greek (Greece),Ελληνικά (Ελλάδα)
 en,English,English
-en-001,English (World),English (World)
-en-150,English (Europe),English (Europe)
 en-AE,English (United Arab Emirates),English (United Arab Emirates)
-en-AG,English (Antigua & Barbuda),English (Antigua & Barbuda)
+en-AG,English (Antigua and Barbuda),English (Antigua and Barbuda)
 en-AI,English (Anguilla),English (Anguilla)
 en-AS,English (American Samoa),English (American Samoa)
 en-AT,English (Austria),English (Austria)
@@ -208,7 +205,6 @@ en-CM,English (Cameroon),English (Cameroon)
 en-CX,English (Christmas Island),English (Christmas Island)
 en-CY,English (Cyprus),English (Cyprus)
 en-DE,English (Germany),English (Germany)
-en-DG,English (Diego Garcia),English (Diego Garcia)
 en-DK,English (Denmark),English (Denmark)
 en-DM,English (Dominica),English (Dominica)
 en-ER,English (Eritrea),English (Eritrea)
@@ -275,27 +271,25 @@ en-SL,English (Sierra Leone),English (Sierra Leone)
 en-SS,English (South Sudan),English (South Sudan)
 en-SX,English (Sint Maarten),English (Sint Maarten)
 en-SZ,English (Eswatini),English (Eswatini)
-en-TC,English (Turks & Caicos Islands),English (Turks & Caicos Islands)
+en-TC,English (Turks and Caicos Islands),English (Turks and Caicos Islands)
 en-TK,English (Tokelau),English (Tokelau)
 en-TO,English (Tonga),English (Tonga)
-en-TT,English (Trinidad & Tobago),English (Trinidad & Tobago)
+en-TT,English (Trinidad and Tobago),English (Trinidad and Tobago)
 en-TV,English (Tuvalu),English (Tuvalu)
 en-TZ,English (Tanzania),English (Tanzania)
 en-UG,English (Uganda),English (Uganda)
-en-UM,English (U.S. Outlying Islands),English (U.S. Outlying Islands)
+en-UM,English (United States Minor Outlying Islands),English (United States Minor Outlying Islands)
 en-US,English (United States),English (United States)
 en-VC,English (Saint Vincent and the Grenadines),English (Saint Vincent and the Grenadines)
 en-VG,English (British Virgin Islands),English (British Virgin Islands)
-en-VI,English (U.S. Virgin Islands),English (U.S. Virgin Islands)
+en-VI,English (United States Virgin Islands),English (United States Virgin Islands)
 en-VU,English (Vanuatu),English (Vanuatu)
 en-WS,English (Samoa),English (Samoa)
 en-ZA,English (South Africa),English (South Africa)
 en-ZM,English (Zambia),English (Zambia)
 en-ZW,English (Zimbabwe),English (Zimbabwe)
 eo,Esperanto,Esperanto
-eo-001,Esperanto (World),Esperanto (Mondo)
 es,Spanish,Español
-es-419,Spanish (Latin America),Español (Latinoamérica)
 es-AR,Spanish (Argentina),Español (Argentina)
 es-BO,Spanish (Bolivia),Español (Bolivia)
 es-BR,Spanish (Brazil),Español (Brasil)
@@ -305,13 +299,11 @@ es-CO,Spanish (Colombia),Español (Colombia)
 es-CR,Spanish (Costa Rica),Español (Costa Rica)
 es-CU,Spanish (Cuba),Español (Cuba)
 es-DO,Spanish (Dominican Republic),Español (República Dominicana)
-es-EA,Spanish (Ceuta & Melilla),Español (Ceuta y Melilla)
 es-EC,Spanish (Ecuador),Español (Ecuador)
 es-ES,Spanish (Spain),Español (España)
 es-GQ,Spanish (Equatorial Guinea),Español (Guinea Ecuatorial)
 es-GT,Spanish (Guatemala),Español (Guatemala)
 es-HN,Spanish (Honduras),Español (Honduras)
-es-IC,Spanish (Canary Islands),Español (Canarias)
 es-MX,Spanish (Mexico),Español (México)
 es-NI,Spanish (Nicaragua),Español (Nicaragua)
 es-PA,Spanish (Panama),Español (Panamá)
@@ -443,7 +435,7 @@ hi-IN,Hindi (India),हिन्दी (भारत)
 hnj,Hmong,Hmoob
 hnj-US,Hmong (United States),Hmoob (Tebchaws Meskas)
 hr,Croatian,Hrvatski
-hr-BA,Croatian (Bosnia & Herzegovina),Hrvatski (Bosna i Hercegovina)
+hr-BA,Croatian (Bosnia and Herzegovina),Hrvatski (Bosna i Hercegovina)
 hr-HR,Croatian (Croatia),Hrvatski (Hrvatska)
 hsb,Upper Sorbian,Hornjoserbšćina
 hsb-DE,Upper Sorbian (Germany),Hornjoserbšćina (Němska)
@@ -452,7 +444,6 @@ hu-HU,Hungarian (Hungary),Magyar (Magyarország)
 hy,Armenian,հայկ
 hy-AM,Armenian (Armenia),հայկ (Հայաստան)
 ia,Interlingua,Interlingua
-ia-001,Interlingua (World),Interlingua (Mundo)
 id,Indonesian,Indonesia
 id-ID,Indonesian (Indonesia),Indonesia (Indonesia)
 ie,Interlingue,Interlingue
@@ -462,7 +453,6 @@ ig-NG,Igbo (Nigeria),Igbo (Nigeria)
 ii,Sichuan Yi,ꆈꌠꉙ
 ii-CN,Sichuan Yi (China),ꆈꌠꉙ (ꍏꇩ)
 io,Ido,Ido
-io-001,Ido (World),Ido (World)
 is,Icelandic,Íslenskur
 is-IS,Icelandic (Iceland),Íslenskur (Ísland)
 it,Italian,Italiano
@@ -475,7 +465,6 @@ iu-CA,Inuktitut (Canada),ᐃᓄᒃᑎᑐᑦ (ᑲᓇᑕ)
 ja,Japanese,日本語
 ja-JP,Japanese (Japan),日本語 (日本国)
 jbo,Lojban,la .Lojban.
-jbo-001,Lojban (World),la .Lojban. (World)
 jgo,Ngomba,Ndaꞌa
 jgo-CM,Ngomba (Cameroon),Ndaꞌa (Kamɛrūn)
 jmc,Machame,Kimachame
@@ -562,9 +551,9 @@ lmo,Lombard,Lombard
 lmo-IT,Lombard (Italy),Lombard (Italia)
 ln,Lingala,Lingala
 ln-AO,Lingala (Angola),Lingala (Angola)
-ln-CD,Lingala (Congo - Kinshasa),Lingala (Congo - Kinshasa)
+ln-CD,Lingala (DR Congo),Lingala (DR Congo)
 ln-CF,Lingala (Central African Republic),Lingala (République africaine centrale)
-ln-CG,Lingala (Congo - Brazzaville),Lingala (Congo - Brazzaville)
+ln-CG,Lingala (Congo),Lingala (Congo)
 lo,Lao,ພາສາລາວ
 lo-LA,Lao (Laos),ພາສາລາວ (ປະເທດລາວ)
 lrc,Northern Luri,لۊری شومالی
@@ -575,7 +564,7 @@ lt-LT,Lithuanian (Lithuania),Lietuvių (Lietuva)
 ltg,Latgalian,Latgalīšu
 ltg-LV,Latgalian (Latvia),Latgalīšu (Latveja)
 lu,Luba-Katanga,Tshiluba
-lu-CD,Luba-Katanga (Congo - Kinshasa),Tshiluba (Ditunga wa Kongu)
+lu-CD,Luba-Katanga (DR Congo),Tshiluba (Ditunga wa Kongu)
 luo,Luo,Luo
 luo-KE,Luo (Kenya),Luo (Kenya)
 luy,Luyia,Luluhia
@@ -639,7 +628,7 @@ naq,Nama,Khoekhoegowab
 naq-NA,Nama (Namibia),Khoekhoegowab (Namibiab)
 nb,Norwegian Bokmål,Bokmål
 nb-NO,Norwegian Bokmål (Norway),Bokmål (Norge)
-nb-SJ,Norwegian Bokmål (Svalbard & Jan Mayen),Bokmål (Svalbard og Jan Mayen)
+nb-SJ,Norwegian Bokmål (Svalbard and Jan Mayen),Bokmål (Svalbard og Jan Mayen)
 nd,North Ndebele,isiNdebele
 nd-ZW,North Ndebele (Zimbabwe),isiNdebele (Zimbabwe)
 nds,Low German,Neddersass’sch
@@ -651,7 +640,7 @@ ne-NP,Nepali (Nepal),नेपाली (नेपाल)
 nl,Dutch,Nederlands
 nl-AW,Dutch (Aruba),Nederlands (Aruba)
 nl-BE,Dutch (Belgium),Nederlands (België)
-nl-BQ,Dutch (Caribbean Netherlands),Nederlands (Caribisch Nederland)
+nl-BQ,Dutch (Bonaire),Nederlands (Bonaire)
 nl-CW,Dutch (Curaçao),Nederlands (Curaçao)
 nl-NL,Dutch (Netherlands),Nederlands (Nederland)
 nl-SR,Dutch (Suriname),Nederlands (Suriname)
@@ -718,8 +707,8 @@ pt-LU,Portuguese (Luxembourg),Português (Luxemburgo)
 pt-MO,Portuguese (Macao),"Português (Macau)"
 pt-MZ,Portuguese (Mozambique),Português (Moçambique)
 pt-PT,Portuguese (Portugal),Português (Portugal)
-pt-ST,Portuguese (São Tomé & Príncipe),Português (São Tomé e Príncipe)
-pt-TL,Portuguese (Timor-Leste),Português (Timor-Leste)
+pt-ST,Portuguese (Sao Tome and Principe),Português (São Tomé e Príncipe)
+pt-TL,Portuguese (East Timor),Português (Timor Leste)
 qu,Quechua,Runasimi
 qu-BO,Quechua (Bolivia),Runasimi (Bolivia)
 qu-EC,Quechua (Ecuador),Runasimi (Ecuador)
@@ -753,14 +742,14 @@ rw,Kinyarwanda,Ikinyarwanda
 rw-RW,Kinyarwanda (Rwanda),Ikinyarwanda (Rwanda)
 rwk,Rwa,Kiruwa
 rwk-TZ,Rwa (Tanzania),Kiruwa (Tanzania)
-sa,Sanskrit,संस्कृत भाषा
-sa-IN,Sanskrit (India),संस्कृत भाषा (भारत)
+sa,Sanskrit,संस्कृत
+sa-IN,Sanskrit (India),संस्कृत (भारत)
 sah,Sakha,Саха Тыла
 sah-RU,Sakha (Russia),Саха Тыла (Россия)
 saq,Samburu,Kisampur
 saq-KE,Samburu (Kenya),Kisampur (Kenya)
 sat,Santali,ᱥᱟᱱᱛᱟᱲᱤ
-sat-IN,Santali (India),ᱥᱟᱱᱛᱟᱲᱤ (ᱤᱱᱰᱤᱭᱟ)
+sat-IN,Santali (India),ᱥᱟᱱᱛᱟᱲᱤ (ᱵᱷᱟᱨᱚᱛ)
 sbp,Sangu,Ishisangu
 sbp-TZ,Sangu (Tanzania),Ishisangu (Tansaniya)
 sc,Sardinian,Sardu
@@ -768,7 +757,7 @@ sc-IT,Sardinian (Italy),Sardu (Itàlia)
 scn,Sicilian,Sicilianu
 scn-IT,Sicilian (Italy),Sicilianu (Italia)
 sd,Sindhi,سنڌي
-sd-IN,Sindhi (India),سنڌي (भारत)
+sd-IN,Sindhi (India),سنڌي (انڊيا)
 sd-PK,Sindhi (Pakistan),سنڌي (پاڪستان)
 sdh,Southern Kurdish,کوردی خوارگ
 sdh-IQ,Southern Kurdish (Iraq),کوردی خوارگ (عێراق)
@@ -786,18 +775,18 @@ sg-CF,Sango (Central African Republic),Sängö (Ködörösêse tî Bêafrîka)
 shi,Tachelhit,ⵜⴰⵛⵍⵃⵉⵜ
 shi-MA,Tachelhit (Morocco),ⵜⴰⵛⵍⵃⵉⵜ (ⵍⵎⵖⵔⵉⴱ)
 shn,Shan,တႆး
-shn-MM,Shan (Myanmar),တႆး (မျၢၼ်ႇမႃႇ)
-shn-TH,Shan (Thailand),တႆး (ထႆး)
+shn-MM,Shan (Myanmar),တႆး (မိူင်းမၢၼ်ႈ)
+shn-TH,Shan (Thailand),တႆး (မိူင်းထႆး)
 si,Sinhala,සිංහල
 si-LK,Sinhala (Sri Lanka),සිංහල (ශ්‍රී ලංකාව)
 sid,Sidamo,Sidaamu Afo
 sid-ET,Sidamo (Ethiopia),Sidaamu Afo (Itiyoophiya)
-sk,Slovak,Slovenčina
-sk-SK,Slovak (Slovakia),Slovenčina (Slovensko)
+sk,Slovak,Slovenský
+sk-SK,Slovak (Slovakia),Slovenský (Slovensko)
 skr,Saraiki,سرائیکی
 skr-PK,Saraiki (Pakistan),سرائیکی (پاکستان)
-sl,Slovenian,Slovenščina
-sl-SI,Slovenian (Slovenia),Slovenščina (Slovenija)
+sl,Slovene,Slovenščina
+sl-SI,Slovene (Slovenia),Slovenščina (Slovenija)
 sma,Southern Sami,Åarjelsaemien gïele
 sma-NO,Southern Sami (Norway),Åarjelsaemien gïele (Nöörje)
 sma-SE,Southern Sami (Sweden),Åarjelsaemien gïele (Sveerje)
@@ -818,15 +807,13 @@ so-SO,Somali (Somalia),Soomaali (Soomaaliya)
 sq,Albanian,Shqip
 sq-AL,Albanian (Albania),Shqip (Shqipëri)
 sq-MK,Albanian (North Macedonia),Shqip (Maqedonia e Veriut)
-sq-XK,Albanian (Kosovo),Shqip (Kosovë)
 sr,Serbian,Српски
-sr-BA,Serbian (Bosnia & Herzegovina),Српски (Босна и Херцеговина)
+sr-BA,Serbian (Bosnia and Herzegovina),Српски (Босна и Херцеговина)
 sr-ME,Serbian (Montenegro),Српски (Црна Гора)
 sr-RS,Serbian (Serbia),Српски (Србија)
-sr-XK,Serbian (Kosovo),Српски (Косово)
-ss,Swati,siSwati
-ss-SZ,Swati (Eswatini),siSwati (eSwatini)
-ss-ZA,Swati (South Africa),siSwati (eMzansi)
+ss,Swazi,siSwati
+ss-SZ,Swazi (Eswatini),siSwati (eSwatini)
+ss-ZA,Swazi (South Africa),siSwati (eMzansi)
 ssy,Saho,Saho
 ssy-ER,Saho (Eritrea),Saho (Eritrea)
 st,Southern Sotho,Sesotho
@@ -835,11 +822,11 @@ st-ZA,Southern Sotho (South Africa),Sesotho (Afrika Borwa)
 su,Sundanese,Basa Sunda
 su-ID,Sundanese (Indonesia),Basa Sunda (Indonesia)
 sv,Swedish,Svenska
-sv-AX,Swedish (Åland Islands),Svenska (Åland)
+sv-AX,Swedish (Åland),Svenska (Åland)
 sv-FI,Swedish (Finland),Svenska (Finland)
 sv-SE,Swedish (Sweden),Svenska (Sverige)
 sw,Swahili,Kiswahili
-sw-CD,Swahili (Congo - Kinshasa),Kiswahili (Jamhuri ya Kidemokrasia ya Kongo)
+sw-CD,Swahili (DR Congo),Kiswahili (Jamhuri ya Kidemokrasia ya Kongo)
 sw-KE,Swahili (Kenya),Kiswahili (Kenya)
 sw-TZ,Swahili (Tanzania),Kiswahili (Tanzania)
 sw-UG,Swahili (Uganda),Kiswahili (Uganda)
@@ -867,15 +854,14 @@ ti-ER,Tigrinya (Eritrea),ትግርኛ (ኤርትራ)
 ti-ET,Tigrinya (Ethiopia),ትግርኛ (ኢትዮጵያ)
 tig,Tigre,ትግረ
 tig-ER,Tigre (Eritrea),ትግረ (ኤርትራ)
-tk,Turkmen,Türkmen dili
-tk-TM,Turkmen (Turkmenistan),Türkmen dili (Türkmenistan)
+tk,Turkmen,Türkmençe
+tk-TM,Turkmen (Turkmenistan),Türkmençe (Türkmenistan)
 tn,Tswana,Setswana
 tn-BW,Tswana (Botswana),Setswana (Botswana)
 tn-ZA,Tswana (South Africa),Setswana (Aforika Borwa)
 to,Tongan,Lea Fakatonga
 to-TO,Tongan (Tonga),Lea Fakatonga (Tonga)
 tok,Toki Pona,Toki Pona
-tok-001,Toki Pona (World),Toki Pona (ma ali)
 tpi,Tok Pisin,Tok Pisin
 tpi-PG,Tok Pisin (Papua New Guinea),Tok Pisin (Papua Niugini)
 tr,Turkish,Türkçe
@@ -916,7 +902,6 @@ vi-VN,Vietnamese (Vietnam),Tiếng Việt (Việt Nam)
 vmw,Makhuwa,Emakhuwa
 vmw-MZ,Makhuwa (Mozambique),Emakhuwa (Moxambike)
 vo,Volapük,Volapük
-vo-001,Volapük (World),Volapük (World)
 vun,Vunjo,Kyivunjo
 vun-TZ,Vunjo (Tanzania),Kyivunjo (Tanzania)
 wa,Walloon,Walon
