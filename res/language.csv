@@ -133,26 +133,26 @@ chr,Cherokee,ᏣᎳᎩ
 chr-US,Cherokee (United States),ᏣᎳᎩ (ᏌᏊ ᎢᏳᎾᎵᏍᏔᏅ ᏍᎦᏚᎩ)
 cic,Chickasaw,Chikashshanompaʼ
 cic-US,Chickasaw (United States),Chikashshanompaʼ (United States)
-ckb,Central Kurdish,کوردیی ناوەندی
-ckb-IQ,Central Kurdish (Iraq),کوردیی ناوەندی (عێراق)
-ckb-IR,Central Kurdish (Iran),کوردیی ناوەندی (ئێران)
+ckb,Sorani Kurdish,کوردیی ناوەندی
+ckb-IQ,Sorani Kurdish (Iraq),کوردیی ناوەندی (عێراق)
+ckb-IR,Sorani Kurdish (Iran),کوردیی ناوەندی (ئێران)
 co,Corsican,Corsu
 co-FR,Corsican (France),Corsu (Francia)
 cs,Czech,Čeština
 cs-CZ,Czech (Czechia),Čeština (Česko)
 csw,Swampy Cree,ᓀᐦᐃᔭᐍᐏᐣ
 csw-CA,Swampy Cree (Canada),ᓀᐦᐃᔭᐍᐏᐣ (ᑳᓇᑕ)
-cu,Church Slavonic,Церковнослове́нскїй
-cu-RU,Church Slavonic (Russia),Церковнослове́нскїй (Россія)
-cv,Chuvash,Чӑваш
-cv-RU,Chuvash (Russia),Чӑваш (Раҫҫей)
+cu,Church Slavonic,Церковнослове́нский ѧзы́къ
+cu-RU,Church Slavonic (Russia),Церковнослове́нский ѧзы́къ (Россія)
+cv,Chuvash,Чӑвашла
+cv-RU,Chuvash (Russia),Чӑвашла (Раҫҫей)
 cy,Welsh,Cymraeg
 cy-GB,Welsh (United Kingdom),Cymraeg (Deyrnas Unedig)
 da,Danish,Dansk
 da-DK,Danish (Denmark),Dansk (Danmark)
 da-GL,Danish (Greenland),Dansk (Grønland)
-dav,Taita,Kitaita
-dav-KE,Taita (Kenya),Kitaita (Kenya)
+dav,Taita,Kidawida
+dav-KE,Taita (Kenya),Kidawida (Kenya)
 de,German,Deutsch
 de-AT,German (Austria),Deutsch (Österreich)
 de-BE,German (Belgium),Deutsch (Belgien)
@@ -161,8 +161,8 @@ de-DE,German (Germany),Deutsch (Deutschland)
 de-IT,German (Italy),Deutsch (Italien)
 de-LI,German (Liechtenstein),Deutsch (Liechtenstein)
 de-LU,German (Luxembourg),Deutsch (Luxemburg)
-dje,Zarma,Zarmaciine
-dje-NE,Zarma (Niger),Zarmaciine (Nižer)
+dje,Zarma,Zarma ciine
+dje-NE,Zarma (Niger),Zarma ciine (Nižer)
 doi,Dogri,डोगरी
 doi-IN,Dogri (India),डोगरी (भारत)
 dsb,Lower Sorbian,Dolnoserbšćina
@@ -171,8 +171,8 @@ dua,Duala,Duálá
 dua-CM,Duala (Cameroon),Duálá (Cameroun)
 dv,Dhivehi,ދިވެހި
 dv-MV,Dhivehi (Maldives),ދިވެހި (މޯލްޑިވްސް އެވެ)
-dyo,Jola-Fonyi,Joola
-dyo-SN,Jola-Fonyi (Senegal),Joola (Senegal)
+dyo,Jola-Fonyi,Jola-Fonyi
+dyo-SN,Jola-Fonyi (Senegal),Jola-Fonyi (Senegal)
 dz,Dzongkha,རྫོང་ཁ
 dz-BT,Dzongkha (Bhutan),རྫོང་ཁ (འབྲུག་རྒྱལ་ཡུལ།)
 ebu,Embu,Kĩembu
@@ -315,8 +315,8 @@ es-SV,Spanish (El Salvador),Español (El Salvador)
 es-US,Spanish (United States),Español (Estados Unidos)
 es-UY,Spanish (Uruguay),Español (Uruguay)
 es-VE,Spanish (Venezuela),Español (Venezuela)
-et,Estonian,Eesti
-et-EE,Estonian (Estonia),Eesti (Eesti)
+et,Estonian,Eesti keel
+et-EE,Estonian (Estonia),Eesti keel (Eesti)
 eu,Basque,Euskara
 eu-ES,Basque (Spain),Euskara (Espainia)
 ewo,Ewondo,Ewondo
@@ -324,19 +324,19 @@ ewo-CM,Ewondo (Cameroon),Ewondo (Kamərún)
 fa,Persian,فارسی
 fa-AF,Persian (Afghanistan),فارسی (افغانستان)
 fa-IR,Persian (Iran),فارسی (ایران)
-ff,Fulani,Fulɓe
-ff-BF,Fulani (Burkina Faso),Fulɓe (Burkinaa)
-ff-CM,Fulani (Cameroon),Fulɓe (Kameruun)
-ff-GH,Fulani (Ghana),Fulɓe (Ganaa)
-ff-GM,Fulani (Gambia),Fulɓe (Gammbi)
-ff-GN,Fulani (Guinea),Fulɓe (Gine)
-ff-GW,Fulani (Guinea-Bissau),Fulɓe (Gine Bisaawo)
-ff-LR,Fulani (Liberia),Fulɓe (Liberiyaa)
-ff-MR,Fulani (Mauritania),Fulɓe (Leydi Moritani)
-ff-NE,Fulani (Niger),Fulɓe (Niiseer)
-ff-NG,Fulani (Nigeria),Fulɓe (Naajeeriya)
-ff-SL,Fulani (Sierra Leone),Fulɓe (Siyeraa Leyoon)
-ff-SN,Fulani (Senegal),Fulɓe (Senegaal)
+ff,Fulani,Fulfulde
+ff-BF,Fulani (Burkina Faso),Fulfulde (Burkinaa)
+ff-CM,Fulani (Cameroon),Fulfulde (Kameruun)
+ff-GH,Fulani (Ghana),Fulfulde (Ganaa)
+ff-GM,Fulani (Gambia),Fulfulde (Gammbi)
+ff-GN,Fulani (Guinea),Fulfulde (Gine)
+ff-GW,Fulani (Guinea-Bissau),Fulfulde (Gine Bisaawo)
+ff-LR,Fulani (Liberia),Fulfulde (Liberiyaa)
+ff-MR,Fulani (Mauritania),Fulfulde (Leydi Moritani)
+ff-NE,Fulani (Niger),Fulfulde (Niiseer)
+ff-NG,Fulani (Nigeria),Fulfulde (Naajeeriya)
+ff-SL,Fulani (Sierra Leone),Fulfulde (Siyeraa Leyoon)
+ff-SN,Fulani (Senegal),Fulfulde (Senegaal)
 fi,Finnish,Suomi
 fi-FI,Finnish (Finland),Suomi (Suomi)
 fil,Filipino,Filipino
@@ -391,8 +391,8 @@ fr-TN,French (Tunisia),Français (Tunisie)
 fr-VU,French (Vanuatu),Français (Vanuatu)
 fr-WF,French (Wallis and Futuna),Français (Wallis et Futuna)
 fr-YT,French (Mayotte),Français (Mayotte)
-frr,North Frisian,Nordfriisk
-frr-DE,North Frisian (Germany),Nordfriisk (Dútslân)
+frr,North Frisian,Nordfrasch
+frr-DE,North Frisian (Germany),Nordfrasch (Dútslân)
 fur,Friulian,Furlan
 fur-IT,Friulian (Italy),Furlan (Italie)
 fy,West Frisian,Frysk
@@ -404,9 +404,9 @@ gaa,Ga,Gã
 gaa-GH,Ga (Ghana),Gã (Ghana)
 gd,Scottish Gaelic,Gàidhlig
 gd-GB,Scottish Gaelic (United Kingdom),Gàidhlig (An Rìoghachd Aonaichte)
-gez,Geez,ግዕዝኛ
-gez-ER,Geez (Eritrea),ግዕዝኛ (ኤርትራ)
-gez-ET,Geez (Ethiopia),ግዕዝኛ (ኢትዮጵያ)
+gez,Geez,ግዕዝ
+gez-ER,Geez (Eritrea),ግዕዝ (ኤርትራ)
+gez-ET,Geez (Ethiopia),ግዕዝ (ኢትዮጵያ)
 gl,Galician,Galego
 gl-ES,Galician (Spain),Galego (España)
 gn,Guarani,Avañe'ẽ
@@ -441,15 +441,15 @@ hsb,Upper Sorbian,Hornjoserbšćina
 hsb-DE,Upper Sorbian (Germany),Hornjoserbšćina (Němska)
 hu,Hungarian,Magyar
 hu-HU,Hungarian (Hungary),Magyar (Magyarország)
-hy,Armenian,հայկ
-hy-AM,Armenian (Armenia),հայկ (Հայաստան)
+hy,Armenian,Հայերեն
+hy-AM,Armenian (Armenia),Հայերեն (Հայաստան)
 ia,Interlingua,Interlingua
 id,Indonesian,Indonesia
 id-ID,Indonesian (Indonesia),Indonesia (Indonesia)
 ie,Interlingue,Interlingue
 ie-EE,Interlingue (Estonia),Interlingue (Estonia)
-ig,Igbo,Igbo
-ig-NG,Igbo (Nigeria),Igbo (Nigeria)
+ig,Igbo,Ásụ̀sụ́ Ìgbò
+ig-NG,Igbo (Nigeria),Ásụ̀sụ́ Ìgbò (Nigeria)
 ii,Sichuan Yi,ꆈꌠꉙ
 ii-CN,Sichuan Yi (China),ꆈꌠꉙ (ꍏꇩ)
 io,Ido,Ido
@@ -464,21 +464,21 @@ iu,Inuktitut,ᐃᓄᒃᑎᑐᑦ
 iu-CA,Inuktitut (Canada),ᐃᓄᒃᑎᑐᑦ (ᑲᓇᑕ)
 ja,Japanese,日本語
 ja-JP,Japanese (Japan),日本語 (日本国)
-jbo,Lojban,la .Lojban.
-jgo,Ngomba,Ndaꞌa
-jgo-CM,Ngomba (Cameroon),Ndaꞌa (Kamɛrūn)
+jbo,Lojban,La .lojban.
+jgo,Ngomba,Ngomba
+jgo-CM,Ngomba (Cameroon),Ngomba (Kamɛrūn)
 jmc,Machame,Kimachame
 jmc-TZ,Machame (Tanzania),Kimachame (Tanzania)
-jv,Javanese,basa Jawa
-jv-ID,Javanese (Indonesia),basa Jawa (Indonesia)
+jv,Javanese,Basa Jawa
+jv-ID,Javanese (Indonesia),Basa Jawa (Indonesia)
 ka,Georgian,ქართული
 ka-GE,Georgian (Georgia),ქართული (საქართველოს)
-kaa,Kara-Kalpak,Қарақалпақ
-kaa-UZ,Kara-Kalpak (Uzbekistan),Қарақалпақ (Өзбекстан)
+kaa,Kara-Kalpak,Қарақалпақ тили
+kaa-UZ,Kara-Kalpak (Uzbekistan),Қарақалпақ тили (Өзбекстан)
 kab,Kabyle,Taqbaylit
 kab-DZ,Kabyle (Algeria),Taqbaylit (Lezzayer)
-kaj,Jju,Kaje
-kaj-NG,Jju (Nigeria),Kaje (Nigeria)
+kaj,Jju,Jju
+kaj-NG,Jju (Nigeria),Jju (Nigeria)
 kam,Kamba,Kikamba
 kam-KE,Kamba (Kenya),Kikamba (Kenya)
 kcg,Tyap,Katab
@@ -487,19 +487,19 @@ kde,Makonde,Chimakonde
 kde-TZ,Makonde (Tanzania),Chimakonde (Tanzania)
 kea,Kabuverdianu,Kabuverdianu
 kea-CV,Kabuverdianu (Cape Verde),Kabuverdianu (Kabu Verdi)
-ken,Kenyang,Kɛnyaŋ
-ken-CM,Kenyang (Cameroon),Kɛnyaŋ (Kamerun)
+ken,Kenyang,Kenyang
+ken-CM,Kenyang (Cameroon),Kenyang (Kamerun)
 kgp,Kaingang,Kanhgág
 kgp-BR,Kaingang (Brazil),Kanhgág (Brazil)
-khq,Koyra Chiini,Koyra ciini
-khq-ML,Koyra Chiini (Mali),Koyra ciini (Mali)
-ki,Kikuyu,Gikuyu
-ki-KE,Kikuyu (Kenya),Gikuyu (Kenya)
-kk,Kazakh,Қазақ
-kk-CN,Kazakh (China),Қазақ (Қытай)
-kk-KZ,Kazakh (Kazakhstan),Қазақ (Қазақстан)
-kkj,Kako,Kakɔ
-kkj-CM,Kako (Cameroon),Kakɔ (Kamɛrun)
+khq,Koyra Chiini,Koyra Chiini
+khq-ML,Koyra Chiini (Mali),Koyra Chiini (Mali)
+ki,Kikuyu,Gĩkũyũ
+ki-KE,Kikuyu (Kenya),Gĩkũyũ (Kenya)
+kk,Kazakh,Қазақ тілі
+kk-CN,Kazakh (China),Қазақ тілі (Қытай)
+kk-KZ,Kazakh (Kazakhstan),Қазақ тілі (Қазақстан)
+kkj,Kako,Kako
+kkj-CM,Kako (Cameroon),Kako (Kamɛrun)
 kl,Kalaallisut,Kalaallisut
 kl-GL,Kalaallisut (Greenland),Kalaallisut (Kalaallit Nunaat)
 kln,Kalenjin,Kalenjin
@@ -514,9 +514,9 @@ ko-KP,Korean (North Korea),한국어 (북한)
 ko-KR,Korean (South Korea),한국어 (대한민국)
 kok,Konkani,कोंकणी
 kok-IN,Konkani (India),कोंकणी (भारत)
-kpe,Kpelle,Kpɛlɛɛ
-kpe-GN,Kpelle (Guinea),Kpɛlɛɛ (Guinée)
-kpe-LR,Kpelle (Liberia),Kpɛlɛɛ (Liberia)
+kpe,Kpelle,Kpɛlɛwoo
+kpe-GN,Kpelle (Guinea),Kpɛlɛwoo (Guinée)
+kpe-LR,Kpelle (Liberia),Kpɛlɛwoo (Liberia)
 ks,Kashmiri,کٲشُر
 ks-IN,Kashmiri (India),کٲشُر (ہِندوستان)
 ksb,Shambala,Kishambaa
