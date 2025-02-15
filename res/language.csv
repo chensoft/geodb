@@ -533,67 +533,67 @@ kxv,Kuvi,Kuvi
 kxv-IN,Kuvi (India),Kuvi (ଭାରତ)
 ky,Kyrgyz,Кыргызча
 ky-KG,Kyrgyz (Kyrgyzstan),Кыргызча (Кыргызстан)
-la,Latin,Latinus
+la,Latin,Latina
 la-VA,Latin (Vatican City),Latina (Civitas Vaticana)
-lag,Langi,Kɨlaangi
-lag-TZ,Langi (Tanzania),Kɨlaangi (Taansanía)
+lag,Rangi,Kɨlaangi
+lag-TZ,Rangi (Tanzania),Kɨlaangi (Taansanía)
 lb,Luxembourgish,Lëtzebuergesch
 lb-LU,Luxembourgish (Luxembourg),Lëtzebuergesch (Lëtzebuerg)
 lg,Luganda,Luganda
 lg-UG,Luganda (Uganda),Luganda (Uganda)
 lij,Ligurian,Ligure
 lij-IT,Ligurian (Italy),Ligure (Italia)
-lkt,Lakota,Lakȟólʼiyapi
-lkt-US,Lakota (United States),Lakȟólʼiyapi (Mílahaŋska Tȟamákȟočhe)
+lkt,Lakota,Lakȟótiyapi
+lkt-US,Lakota (United States),Lakȟótiyapi (Mílahaŋska Tȟamákȟočhe)
 lld,Ladin,Ladin
 lld-IT,Ladin (Italy),Ladin (Italia)
 lmo,Lombard,Lombard
 lmo-IT,Lombard (Italy),Lombard (Italia)
-ln,Lingala,Lingala
-ln-AO,Lingala (Angola),Lingala (Angola)
-ln-CD,Lingala (DR Congo),Lingala (DR Congo)
-ln-CF,Lingala (Central African Republic),Lingala (République africaine centrale)
-ln-CG,Lingala (Congo),Lingala (Congo)
+ln,Lingala,Lingála
+ln-AO,Lingala (Angola),Lingála (Angola)
+ln-CD,Lingala (DR Congo),Lingála (DR Congo)
+ln-CF,Lingala (Central African Republic),Lingála (République africaine centrale)
+ln-CG,Lingala (Congo),Lingála (Congo)
 lo,Lao,ພາສາລາວ
 lo-LA,Lao (Laos),ພາສາລາວ (ປະເທດລາວ)
-lrc,Northern Luri,لۊری شومالی
-lrc-IQ,Northern Luri (Iraq),لۊری شومالی (Iraq)
-lrc-IR,Northern Luri (Iran),لۊری شومالی (Iran)
-lt,Lithuanian,Lietuvių
-lt-LT,Lithuanian (Lithuania),Lietuvių (Lietuva)
-ltg,Latgalian,Latgalīšu
-ltg-LV,Latgalian (Latvia),Latgalīšu (Latveja)
-lu,Luba-Katanga,Tshiluba
-lu-CD,Luba-Katanga (DR Congo),Tshiluba (Ditunga wa Kongu)
+lrc,Northern Luri,لری
+lrc-IQ,Northern Luri (Iraq),لری (Iraq)
+lrc-IR,Northern Luri (Iran),لری (Iran)
+lt,Lithuanian,Lietuvių kalba
+lt-LT,Lithuanian (Lithuania),Lietuvių kalba (Lietuva)
+ltg,Latgalian,Latgalīšu volūda
+ltg-LV,Latgalian (Latvia),Latgalīšu volūda (Latveja)
+lu,Luba-Katanga,Kiluba
+lu-CD,Luba-Katanga (DR Congo),Kiluba (Ditunga wa Kongu)
 luo,Luo,Luo
 luo-KE,Luo (Kenya),Luo (Kenya)
-luy,Luyia,Luluhia
-luy-KE,Luyia (Kenya),Luluhia (Kenya)
-lv,Latvian,Latviski
-lv-LV,Latvian (Latvia),Latviski (Latvija)
+luy,Luhya,Luhya
+luy-KE,Luhya (Kenya),Luhya (Kenya)
+lv,Latvian,Latviešu valoda
+lv-LV,Latvian (Latvia),Latviešu valoda (Latvija)
 mai,Maithili,मैथिली
 mai-IN,Maithili (India),मैथिली (भारत)
-mas,Masai,Maa
-mas-KE,Masai (Kenya),Maa (Kenya)
-mas-TZ,Masai (Tanzania),Maa (Tansania)
+mas,Maasai,ɔl Maa
+mas-KE,Maasai (Kenya),ɔl Maa (Kenya)
+mas-TZ,Maasai (Tanzania),ɔl Maa (Tansania)
 mdf,Moksha,Мокшень кяль
 mdf-RU,Moksha (Russia),Мокшень кяль (Россия)
-mer,Meru,Kĩmĩrũ
-mer-KE,Meru (Kenya),Kĩmĩrũ (Kenya)
+mer,Meru,Meru
+mer-KE,Meru (Kenya),Meru (Kenya)
 mfe,Morisyen,Kreol Morisien
 mfe-MU,Morisyen (Mauritius),Kreol Morisien (Moris)
 mg,Malagasy,Malagasy
 mg-MG,Malagasy (Madagascar),Malagasy (Madagaskar)
-mgh,Makhuwa-Meetto,Makua
-mgh-MZ,Makhuwa-Meetto (Mozambique),Makua (Mozambique)
+mgh,Makhuwa-Meetto,Makhuwa-Meetto
+mgh-MZ,Makhuwa-Meetto (Mozambique),Makhuwa-Meetto (Mozambique)
 mgo,Metaʼ,Metaʼ
 mgo-CM,Metaʼ (Cameroon),Metaʼ (Kamalún)
 mhn,Mòcheno,Mòcheno
 mhn-IT,Mòcheno (Italy),Mòcheno (Italia)
 mi,Maori,Māori
 mi-NZ,Maori (New Zealand),Māori (Aotearoa)
-mic,Mi'kmaq,Lʼnuiʼsuti
-mic-CA,Mi'kmaq (Canada),Lʼnuiʼsuti (Canada)
+mic,Mi'kmaq,Mi'kmaq
+mic-CA,Mi'kmaq (Canada),Mi'kmaq (Canada)
 mk,Macedonian,Македонски
 mk-MK,Macedonian (North Macedonia),Македонски (Северна Македонија)
 ml,Malayalam,മലയാളം
@@ -607,15 +607,15 @@ moh,Mohawk,Kanienʼkéha
 moh-CA,Mohawk (Canada),Kanienʼkéha (Canada)
 mr,Marathi,मराठी
 mr-IN,Marathi (India),मराठी (भारत)
-ms,Malay,Melayu
-ms-BN,Malay (Brunei),Melayu (Brunei)
-ms-ID,Malay (Indonesia),Melayu (Indonesia)
-ms-MY,Malay (Malaysia),Melayu (Malaysia)
-ms-SG,Malay (Singapore),Melayu (Singapura)
+ms,Malay,Bahasa Melayu
+ms-BN,Malay (Brunei),Bahasa Melayu (Brunei)
+ms-ID,Malay (Indonesia),Bahasa Melayu (Indonesia)
+ms-MY,Malay (Malaysia),Bahasa Melayu (Malaysia)
+ms-SG,Malay (Singapore),Bahasa Melayu (Singapura)
 mt,Maltese,Malti
 mt-MT,Maltese (Malta),Malti (Malta)
-mua,Mundang,MUNDAŊ
-mua-CM,Mundang (Cameroon),MUNDAŊ (Cameroon)
+mua,Mundang,Mundaŋ
+mua-CM,Mundang (Cameroon),Mundaŋ (Cameroon)
 mus,Muscogee,Mvskoke
 mus-US,Muscogee (United States),Mvskoke (United States)
 my,Burmese,မြန်မာ
@@ -624,16 +624,16 @@ myv,Erzya,Эрзянь кель
 myv-RU,Erzya (Russia),Эрзянь кель (Россия)
 mzn,Mazanderani,مازرونی
 mzn-IR,Mazanderani (Iran),مازرونی (ایران)
-naq,Nama,Khoekhoegowab
-naq-NA,Nama (Namibia),Khoekhoegowab (Namibiab)
+naq,Khoekhoe,Khoekhoegowab
+naq-NA,Khoekhoe (Namibia),Khoekhoegowab (Namibiab)
 nb,Norwegian Bokmål,Bokmål
 nb-NO,Norwegian Bokmål (Norway),Bokmål (Norge)
 nb-SJ,Norwegian Bokmål (Svalbard and Jan Mayen),Bokmål (Svalbard og Jan Mayen)
 nd,North Ndebele,isiNdebele
 nd-ZW,North Ndebele (Zimbabwe),isiNdebele (Zimbabwe)
-nds,Low German,Neddersass’sch
-nds-DE,Low German (Germany),Neddersass’sch (Deutschland)
-nds-NL,Low German (Netherlands),Neddersass’sch (Nederland)
+nds,Low German,Plattdüütsch
+nds-DE,Low German (Germany),Plattdüütsch (Deutschland)
+nds-NL,Low German (Netherlands),Plattdüütsch (Nederland)
 ne,Nepali,नेपाली
 ne-IN,Nepali (India),नेपाली (भारत)
 ne-NP,Nepali (Nepal),नेपाली (नेपाल)
@@ -645,12 +645,12 @@ nl-CW,Dutch (Curaçao),Nederlands (Curaçao)
 nl-NL,Dutch (Netherlands),Nederlands (Nederland)
 nl-SR,Dutch (Suriname),Nederlands (Suriname)
 nl-SX,Dutch (Sint Maarten),Nederlands (Sint Maarten)
-nmg,Kwasio,Kwasio
-nmg-CM,Kwasio (Cameroon),Kwasio (Kamerun)
+nmg,Kwasio,Ngumba
+nmg-CM,Kwasio (Cameroon),Ngumba (Kamerun)
 nn,Norwegian Nynorsk,Nynorsk
 nn-NO,Norwegian Nynorsk (Norway),Nynorsk (Noreg)
-nnh,Ngiemboon,Shwóŋò ngiembɔɔn
-nnh-CM,Ngiemboon (Cameroon),Shwóŋò ngiembɔɔn (Kàmalûm)
+nnh,Ngiemboon,Ngiembɔɔn
+nnh-CM,Ngiemboon (Cameroon),Ngiembɔɔn (Kàmalûm)
 no,Norwegian,Norsk
 nqo,N'Ko,ߒߞߏ
 nqo-GN,N'Ko (Guinea),ߒߞߏ (ߖߌ߬ߣߍ߬)
@@ -658,12 +658,12 @@ nr,Southern Ndebele,isiNdebele
 nr-ZA,Southern Ndebele (South Africa),isiNdebele (iSewula Afrika)
 nso,Northern Sotho,Sesotho sa Leboa
 nso-ZA,Northern Sotho (South Africa),Sesotho sa Leboa (Afrika Borwa)
-nus,Nuer,Thok Nath
-nus-SS,Nuer (South Sudan),Thok Nath (Thɔth Thudan)
+nus,Nuer,Thok Naath
+nus-SS,Nuer (South Sudan),Thok Naath (Thɔth Thudan)
 nv,Navajo,Diné Bizaad
 nv-US,Navajo (United States),Diné Bizaad (United States)
-ny,Nyanja,Nyanja
-ny-MW,Nyanja (Malawi),Nyanja (Malawi)
+ny,Chewa,Chichewa
+ny-MW,Chewa (Malawi),Chichewa (Malawi)
 nyn,Nyankole,Runyankore
 nyn-UG,Nyankole (Uganda),Runyankore (Uganda)
 oc,Occitan,Occitan
@@ -674,19 +674,19 @@ om-ET,Oromo (Ethiopia),Afaan Oromoo (Itoophiyaa)
 om-KE,Oromo (Kenya),Afaan Oromoo (Keeniyaa)
 or,Odia,ଓଡ଼ିଆ
 or-IN,Odia (India),ଓଡ଼ିଆ (ଭାରତ)
-os,Ossetic,ирон
-os-GE,Ossetic (Georgia),Ирон (Гуырдзыстон)
-os-RU,Ossetic (Russia),Ирон (Уӕрӕсе)
-osa,Osage,𐓏𐓘𐓻𐓘𐓻𐓟
-osa-US,Osage (United States),𐓏𐓘𐓻𐓘𐓻𐓟 (United States)
+os,Ossetic,Ирон æвзаг
+os-GE,Ossetic (Georgia),Ирон æвзаг (Гуырдзыстон)
+os-RU,Ossetic (Russia),Ирон æвзаг (Уӕрӕсе)
+osa,Osage,𐓏𐒰𐓓𐒰𐓓𐒷 𐒻𐒷
+osa-US,Osage (United States),𐓏𐒰𐓓𐒰𐓓𐒷 𐒻𐒷 ()
 pa,Punjabi,ਪੰਜਾਬੀ
 pa-IN,Punjabi (India),ਪੰਜਾਬੀ (ਭਾਰਤ)
 pa-PK,Punjabi (Pakistan),ਪੰਜਾਬੀ (پاکستان)
 pap,Papiamento,Papiamentu
 pap-AW,Papiamento (Aruba),Papiamentu (Aruba)
 pap-CW,Papiamento (Curaçao),Papiamentu (Curaçao)
-pcm,Nigerian Pidgin,Naijíriá Píjin
-pcm-NG,Nigerian Pidgin (Nigeria),Naijíriá Píjin (Naijíria)
+pcm,Nigerian Pidgin,Naijá
+pcm-NG,Nigerian Pidgin (Nigeria),Naijá (Naijíria)
 pis,Pijin,Pijin
 pis-SB,Pijin (Solomon Islands),Pijin (Solomon Islands)
 pl,Polish,Polski
@@ -709,10 +709,10 @@ pt-MZ,Portuguese (Mozambique),Português (Moçambique)
 pt-PT,Portuguese (Portugal),Português (Portugal)
 pt-ST,Portuguese (Sao Tome and Principe),Português (São Tomé e Príncipe)
 pt-TL,Portuguese (East Timor),Português (Timor Leste)
-qu,Quechua,Runasimi
-qu-BO,Quechua (Bolivia),Runasimi (Bolivia)
-qu-EC,Quechua (Ecuador),Runasimi (Ecuador)
-qu-PE,Quechua (Peru),Runasimi (Perú)
+qu,Quechua,Runa Simi
+qu-BO,Quechua (Bolivia),Runa Simi (Bolivia)
+qu-EC,Quechua (Ecuador),Runa Simi (Ecuador)
+qu-PE,Quechua (Peru),Runa Simi (Perú)
 quc,Kʼicheʼ,Kʼicheʼ
 quc-GT,Kʼicheʼ (Guatemala),Kʼicheʼ (Guatemala)
 raj,Rajasthani,राजस्थानी
@@ -720,8 +720,8 @@ raj-IN,Rajasthani (India),राजस्थानी (भारत)
 rhg,Rohingya,𐴌𐴗𐴥𐴝𐴙𐴚𐴒𐴙𐴝
 rhg-BD,Rohingya (Bangladesh),𐴌𐴗𐴥𐴝𐴙𐴚𐴒𐴙𐴝 (𐴊𐴝𐴀𐴞𐴝𐴓𐴨𐴡𐴥𐴝)
 rhg-MM,Rohingya (Myanmar),𐴌𐴗𐴥𐴝𐴙𐴚𐴒𐴙𐴝 (𐴓𐴙𐴝𐴀𐴓𐴝)
-rif,Riffian,Tarifit
-rif-MA,Riffian (Morocco),Tarifit (Merruk)
+rif,Tarifit,Tmaziɣt
+rif-MA,Tarifit (Morocco),Tmaziɣt (Merruk)
 rm,Romansh,Rumantsch
 rm-CH,Romansh (Switzerland),Rumantsch (Svizra)
 rn,Rundi,Ikirundi
@@ -729,8 +729,8 @@ rn-BI,Rundi (Burundi),Ikirundi (Uburundi)
 ro,Romanian,Română
 ro-MD,Romanian (Moldova),Română (Moldova)
 ro-RO,Romanian (Romania),Română (România)
-rof,Rombo,Kihorombo
-rof-TZ,Rombo (Tanzania),Kihorombo (Tanzania)
+rof,Rombo,Kirombo
+rof-TZ,Rombo (Tanzania),Kirombo (Tanzania)
 ru,Russian,Pусский
 ru-BY,Russian (Belarus),Pусский (Беларусь)
 ru-KG,Russian (Kyrgyzstan),Pусский (Киргизия)
