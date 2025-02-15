@@ -740,18 +740,18 @@ ru-RU,Russian (Russia),Pусский (Россия)
 ru-UA,Russian (Ukraine),Pусский (Украина)
 rw,Kinyarwanda,Ikinyarwanda
 rw-RW,Kinyarwanda (Rwanda),Ikinyarwanda (Rwanda)
-rwk,Rwa,Kiruwa
-rwk-TZ,Rwa (Tanzania),Kiruwa (Tanzania)
-sa,Sanskrit,संस्कृत
-sa-IN,Sanskrit (India),संस्कृत (भारत)
-sah,Sakha,Саха Тыла
-sah-RU,Sakha (Russia),Саха Тыла (Россия)
-saq,Samburu,Kisampur
-saq-KE,Samburu (Kenya),Kisampur (Kenya)
+rwk,Rwa,Rwa
+rwk-TZ,Rwa (Tanzania),Rwa (Tanzania)
+sa,Sanskrit,संस्कृतम्
+sa-IN,Sanskrit (India),संस्कृतम् (भारत)
+sah,Yakut,Саха Тыла
+sah-RU,Yakut (Russia),Саха Тыла (Россия)
+saq,Samburu,Samburu
+saq-KE,Samburu (Kenya),Samburu (Kenya)
 sat,Santali,ᱥᱟᱱᱛᱟᱲᱤ
 sat-IN,Santali (India),ᱥᱟᱱᱛᱟᱲᱤ (ᱵᱷᱟᱨᱚᱛ)
-sbp,Sangu,Ishisangu
-sbp-TZ,Sangu (Tanzania),Ishisangu (Tansaniya)
+sbp,Sangu,Sangu
+sbp-TZ,Sangu (Tanzania),Sangu (Tansaniya)
 sc,Sardinian,Sardu
 sc-IT,Sardinian (Italy),Sardu (Itàlia)
 scn,Sicilian,Sicilianu
@@ -759,31 +759,31 @@ scn-IT,Sicilian (Italy),Sicilianu (Italia)
 sd,Sindhi,سنڌي
 sd-IN,Sindhi (India),سنڌي (انڊيا)
 sd-PK,Sindhi (Pakistan),سنڌي (پاڪستان)
-sdh,Southern Kurdish,کوردی خوارگ
-sdh-IQ,Southern Kurdish (Iraq),کوردی خوارگ (عێراق)
-sdh-IR,Southern Kurdish (Iran),کوردی خوارگ (ئێران)
+sdh,Southern Kurdish,کوردی باشووری
+sdh-IQ,Southern Kurdish (Iraq),کوردی باشووری (عێراق)
+sdh-IR,Southern Kurdish (Iran),کوردی باشووری (ئێران)
 se,Northern Sami,Davvisámegiella
 se-FI,Northern Sami (Finland),Davvisámegiella (Suopma)
 se-NO,Northern Sami (Norway),Davvisámegiella (Norga)
 se-SE,Northern Sami (Sweden),Davvisámegiella (Ruoŧŧa)
 seh,Sena,Sena
 seh-MZ,Sena (Mozambique),Sena (Moçambique)
-ses,Koyraboro Senni,Koyraboro senni
-ses-ML,Koyraboro Senni (Mali),Koyraboro senni (Maali)
+ses,Koyraboro Senni,Koyraboro Senni
+ses-ML,Koyraboro Senni (Mali),Koyraboro Senni (Maali)
 sg,Sango,Sängö
 sg-CF,Sango (Central African Republic),Sängö (Ködörösêse tî Bêafrîka)
 shi,Tachelhit,ⵜⴰⵛⵍⵃⵉⵜ
 shi-MA,Tachelhit (Morocco),ⵜⴰⵛⵍⵃⵉⵜ (ⵍⵎⵖⵔⵉⴱ)
-shn,Shan,တႆး
-shn-MM,Shan (Myanmar),တႆး (မိူင်းမၢၼ်ႈ)
-shn-TH,Shan (Thailand),တႆး (မိူင်းထႆး)
+shn,Shan,လိၵ်ႈတႆး
+shn-MM,Shan (Myanmar),လိၵ်ႈတႆး (မိူင်းမၢၼ်ႈ)
+shn-TH,Shan (Thailand),လိၵ်ႈတႆး (မိူင်းထႆး)
 si,Sinhala,සිංහල
 si-LK,Sinhala (Sri Lanka),සිංහල (ශ්‍රී ලංකාව)
 sid,Sidamo,Sidaamu Afo
 sid-ET,Sidamo (Ethiopia),Sidaamu Afo (Itiyoophiya)
-sk,Slovak,Slovenský
-sk-SK,Slovak (Slovakia),Slovenský (Slovensko)
-skr,Saraiki,سرائیکی
+sk,Slovak,Slovenčina
+sk-SK,Slovak (Slovakia),Slovenčina (Slovensko)
+skr,Saraiki,سرائيكى
 skr-PK,Saraiki (Pakistan),سرائیکی (پاکستان)
 sl,Slovene,Slovenščina
 sl-SI,Slovene (Slovenia),Slovenščina (Slovenija)
@@ -799,11 +799,11 @@ sms,Skolt Sami,Sääʹmǩiõll
 sms-FI,Skolt Sami (Finland),Sääʹmǩiõll (Lääʹddjânnam)
 sn,Shona,chiShona
 sn-ZW,Shona (Zimbabwe),chiShona (Zimbabwe)
-so,Somali,Soomaali
-so-DJ,Somali (Djibouti),Soomaali (Jabuuti)
-so-ET,Somali (Ethiopia),Soomaali (Itoobiya)
-so-KE,Somali (Kenya),Soomaali (Kenya)
-so-SO,Somali (Somalia),Soomaali (Soomaaliya)
+so,Somali,Af Soomaali
+so-DJ,Somali (Djibouti),Af Soomaali (Jabuuti)
+so-ET,Somali (Ethiopia),Af Soomaali (Itoobiya)
+so-KE,Somali (Kenya),Af Soomaali (Kenya)
+so-SO,Somali (Somalia),Af Soomaali (Soomaaliya)
 sq,Albanian,Shqip
 sq-AL,Albanian (Albania),Shqip (Shqipëri)
 sq-MK,Albanian (North Macedonia),Shqip (Maqedonia e Veriut)
@@ -814,11 +814,11 @@ sr-RS,Serbian (Serbia),Српски (Србија)
 ss,Swazi,siSwati
 ss-SZ,Swazi (Eswatini),siSwati (eSwatini)
 ss-ZA,Swazi (South Africa),siSwati (eMzansi)
-ssy,Saho,Saho
-ssy-ER,Saho (Eritrea),Saho (Eritrea)
-st,Southern Sotho,Sesotho
-st-LS,Southern Sotho (Lesotho),Sesotho (Lesotho)
-st-ZA,Southern Sotho (South Africa),Sesotho (Afrika Borwa)
+ssy,Saho,Saahot Af
+ssy-ER,Saho (Eritrea),Saahot Af (Eritrea)
+st,Sotho,Sesotho
+st-LS,Sotho (Lesotho),Sesotho (Lesotho)
+st-ZA,Sotho (South Africa),Sesotho (Afrika Borwa)
 su,Sundanese,Basa Sunda
 su-ID,Sundanese (Indonesia),Basa Sunda (Indonesia)
 sv,Swedish,Svenska
@@ -830,11 +830,11 @@ sw-CD,Swahili (DR Congo),Kiswahili (Jamhuri ya Kidemokrasia ya Kongo)
 sw-KE,Swahili (Kenya),Kiswahili (Kenya)
 sw-TZ,Swahili (Tanzania),Kiswahili (Tanzania)
 sw-UG,Swahili (Uganda),Kiswahili (Uganda)
-syr,Syriac,ܣܘܪܝܝܐ
-syr-IQ,Syriac (Iraq),ܣܘܪܝܝܐ (ܥܝܪܐܩ)
-syr-SY,Syriac (Syria),ܣܘܪܝܝܐ (ܣܘܪܝܐ)
-szl,Silesian,Ślōnski
-szl-PL,Silesian (Poland),Ślōnski (Polska)
+syr,Syriac,ܐܣܛܪܢܓܠܐ
+syr-IQ,Syriac (Iraq),ܐܣܛܪܢܓܠܐ (ܥܝܪܐܩ)
+syr-SY,Syriac (Syria),ܐܣܛܪܢܓܠܐ (ܣܘܪܝܐ)
+szl,Silesian,Ślůnsko godka
+szl-PL,Silesian (Poland),Ślůnsko godka (Polska)
 ta,Tamil,தமிழ்
 ta-IN,Tamil (India),தமிழ் (இந்தியா)
 ta-LK,Tamil (Sri Lanka),தமிழ் (இலங்கை)
@@ -842,55 +842,55 @@ ta-MY,Tamil (Malaysia),தமிழ் (மலேசியா)
 ta-SG,Tamil (Singapore),தமிழ் (சிங்கப்பூர்)
 te,Telugu,తెలుగు
 te-IN,Telugu (India),తెలుగు (భారతదేశం)
-teo,Teso,Kiteso
-teo-KE,Teso (Kenya),Kiteso (Kenia)
-teo-UG,Teso (Uganda),Kiteso (Uganda)
+teo,Teso,Ateso
+teo-KE,Teso (Kenya),Ateso (Kenia)
+teo-UG,Teso (Uganda),Ateso (Uganda)
 tg,Tajik,Тоҷикӣ
 tg-TJ,Tajik (Tajikistan),Тоҷикӣ (Тоҷикистон)
-th,Thai,ไทย
-th-TH,Thai (Thailand),ไทย (ไทย)
+th,Thai,ภาษาไทย
+th-TH,Thai (Thailand),ภาษาไทย (ไทย)
 ti,Tigrinya,ትግርኛ
 ti-ER,Tigrinya (Eritrea),ትግርኛ (ኤርትራ)
 ti-ET,Tigrinya (Ethiopia),ትግርኛ (ኢትዮጵያ)
 tig,Tigre,ትግረ
 tig-ER,Tigre (Eritrea),ትግረ (ኤርትራ)
-tk,Turkmen,Türkmençe
-tk-TM,Turkmen (Turkmenistan),Türkmençe (Türkmenistan)
+tk,Turkmen,Türkmen dili
+tk-TM,Turkmen (Turkmenistan),Türkmen dili (Türkmenistan)
 tn,Tswana,Setswana
 tn-BW,Tswana (Botswana),Setswana (Botswana)
 tn-ZA,Tswana (South Africa),Setswana (Aforika Borwa)
-to,Tongan,Lea Fakatonga
-to-TO,Tongan (Tonga),Lea Fakatonga (Tonga)
+to,Tongan,lea faka-Tonga
+to-TO,Tongan (Tonga),lea faka-Tonga (Tonga)
 tok,Toki Pona,Toki Pona
 tpi,Tok Pisin,Tok Pisin
 tpi-PG,Tok Pisin (Papua New Guinea),Tok Pisin (Papua Niugini)
 tr,Turkish,Türkçe
 tr-CY,Turkish (Cyprus),Türkçe (Kıbrıs)
 tr-TR,Turkish (Turkey),Türkçe (Türkiye)
-trv,Taroko,Patas Taroko
-trv-TW,Taroko (Taiwan),Patas Taroko (Taiwan)
-trw,Torwali,توروالی
-trw-PK,Torwali (Pakistan),توروالی (پاکستان)
+trv,Seediq,Sediq Taroko
+trv-TW,Seediq (Taiwan),Sediq Taroko (Taiwan)
+trw,Torwali,توروالى
+trw-PK,Torwali (Pakistan),توروالى (پاکستان)
 ts,Tsonga,Xitsonga
 ts-ZA,Tsonga (South Africa),Xitsonga (Afrika-Dzonga)
-tt,Tatar,Татар
-tt-RU,Tatar (Russia),Татар (Россия)
-twq,Tasawaq,Tasawaq senni
-twq-NE,Tasawaq (Niger),Tasawaq senni (Nižer)
-tyv,Tuvinian,Тыва дыл
-tyv-RU,Tuvinian (Russia),Тыва дыл (Россия)
-tzm,Central Atlas Tamazight,Tamaziɣt n laṭlaṣ
-tzm-MA,Central Atlas Tamazight (Morocco),Tamaziɣt n laṭlaṣ (Meṛṛuk)
+tt,Tatar,Татар теле
+tt-RU,Tatar (Russia),Татар теле (Россия)
+twq,Tasawaq,Tesăwăq
+twq-NE,Tasawaq (Niger),Tesăwăq (Nižer)
+tyv,Tuvan,Тыва дыл
+tyv-RU,Tuvan (Russia),Тыва дыл (Россия)
+tzm,Central Atlas Tamazight,ⵜⴰⵎⴰⵣⵉⵖⵜ
+tzm-MA,Central Atlas Tamazight (Morocco),ⵜⴰⵎⴰⵣⵉⵖⵜ (Meṛṛuk)
 ug,Uyghur,ئۇيغۇرچە
 ug-CN,Uyghur (China),ئۇيغۇرچە (جۇڭگو)
 uk,Ukrainian,Українська
 uk-UA,Ukrainian (Ukraine),Українська (Україна)
-ur,Urdu,اردو
-ur-IN,Urdu (India),اردو (بھارت)
-ur-PK,Urdu (Pakistan),اردو (پاکستان)
-uz,Uzbek,O‘zbek
-uz-AF,Uzbek (Afghanistan),O‘zbek (Афғонистон)
-uz-UZ,Uzbek (Uzbekistan),O‘zbek (Oʻzbekiston)
+ur,Urdu,اُردُو
+ur-IN,Urdu (India),اُردُو (بھارت)
+ur-PK,Urdu (Pakistan),اُردُو (پاکستان)
+uz,Uzbek,Oʻzbekcha
+uz-AF,Uzbek (Afghanistan),Oʻzbekcha ()
+uz-UZ,Uzbek (Uzbekistan),Oʻzbekcha ()
 vai,Vai,ꕙꔤ
 vai-LR,Vai (Liberia),ꕙꔤ (ꕞꔤꔫꕩ)
 ve,Venda,Tshivenḓa
