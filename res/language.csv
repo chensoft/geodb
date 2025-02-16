@@ -626,9 +626,9 @@ mzn,Mazanderani,مازرونی
 mzn-IR,Mazanderani (Iran),مازرونی (ایران)
 naq,Khoekhoe,Khoekhoegowab
 naq-NA,Khoekhoe (Namibia),Khoekhoegowab (Namibiab)
-nb,Norwegian Bokmål,Bokmål
-nb-NO,Norwegian Bokmål (Norway),Bokmål (Norge)
-nb-SJ,Norwegian Bokmål (Svalbard and Jan Mayen),Bokmål (Svalbard og Jan Mayen)
+nb,Bokmål,Bokmål
+nb-NO,Bokmål (Norway),Bokmål (Norge)
+nb-SJ,Bokmål (Svalbard and Jan Mayen),Bokmål (Svalbard og Jan Mayen)
 nd,North Ndebele,isiNdebele
 nd-ZW,North Ndebele (Zimbabwe),isiNdebele (Zimbabwe)
 nds,Low German,Plattdüütsch
@@ -674,9 +674,9 @@ om-ET,Oromo (Ethiopia),Afaan Oromoo (Itoophiyaa)
 om-KE,Oromo (Kenya),Afaan Oromoo (Keeniyaa)
 or,Odia,ଓଡ଼ିଆ
 or-IN,Odia (India),ଓଡ଼ିଆ (ଭାରତ)
-os,Ossetic,Ирон æвзаг
-os-GE,Ossetic (Georgia),Ирон æвзаг (Гуырдзыстон)
-os-RU,Ossetic (Russia),Ирон æвзаг (Уӕрӕсе)
+os,Ossetian,Ирон æвзаг
+os-GE,Ossetian (Georgia),Ирон æвзаг (Гуырдзыстон)
+os-RU,Ossetian (Russia),Ирон æвзаг (Уӕрӕсе)
 osa,Osage,𐓏𐒰𐓓𐒰𐓓𐒷 𐒻𐒷
 osa-US,Osage (United States),𐓏𐒰𐓓𐒰𐓓𐒷 𐒻𐒷 ()
 pa,Punjabi,ਪੰਜਾਬੀ
@@ -811,9 +811,9 @@ sr,Serbian,Српски
 sr-BA,Serbian (Bosnia and Herzegovina),Српски (Босна и Херцеговина)
 sr-ME,Serbian (Montenegro),Српски (Црна Гора)
 sr-RS,Serbian (Serbia),Српски (Србија)
-ss,Swazi,siSwati
-ss-SZ,Swazi (Eswatini),siSwati (eSwatini)
-ss-ZA,Swazi (South Africa),siSwati (eMzansi)
+ss,Swati,siSwati
+ss-SZ,Swati (Eswatini),siSwati (eSwatini)
+ss-ZA,Swati (South Africa),siSwati (eMzansi)
 ssy,Saho,Saahot Af
 ssy-ER,Saho (Eritrea),Saahot Af (Eritrea)
 st,Sotho,Sesotho
