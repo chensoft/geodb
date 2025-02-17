@@ -9,6 +9,7 @@ documentation = "https://docs.rs/geodb"
 repository = "https://github.com/chensoft/geodb"
 readme = "README.md"
 keywords = ["iso3166-1", "iso3166-2", "iso4217", "bcp47"]
+publish = false
 
 [build-dependencies]
 csv = "1.3"
