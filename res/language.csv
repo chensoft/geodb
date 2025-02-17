@@ -315,8 +315,8 @@ es-SV,Spanish (El Salvador),Español (El Salvador)
 es-US,Spanish (United States),Español (Estados Unidos)
 es-UY,Spanish (Uruguay),Español (Uruguay)
 es-VE,Spanish (Venezuela),Español (Venezuela)
-et,Estonian,Eesti keel
-et-EE,Estonian (Estonia),Eesti keel (Eesti)
+et,Estonian,Eesti
+et-EE,Estonian (Estonia),Eesti (Eesti)
 eu,Basque,Euskara
 eu-ES,Basque (Spain),Euskara (Espainia)
 ewo,Ewondo,Ewondo
@@ -661,7 +661,7 @@ nso-ZA,Northern Sotho (South Africa),Sesotho sa Leboa (Afrika Borwa)
 nus,Nuer,Thok Nath
 nus-SS,Nuer (South Sudan),Thok Nath (Thuɔŋjäŋ)
 nv,Navajo,Diné Bizaad
-nv-US,Navajo (United States),Diné Bizaad (United States)
+nv-US,Navajo (United States),Diné Bizaad (Wááshindoon)
 ny,Chewa,Chichewa
 ny-MW,Chewa (Malawi),Chichewa (Malawi)
 nyn,Nyankole,Runyankore
@@ -669,19 +669,19 @@ nyn-UG,Nyankole (Uganda),Runyankore (Uganda)
 oc,Occitan,Occitan
 oc-ES,Occitan (Spain),Occitan (Espanha)
 oc-FR,Occitan (France),Occitan (França)
-om,Oromo,Afaan Oromoo
-om-ET,Oromo (Ethiopia),Afaan Oromoo (Itoophiyaa)
-om-KE,Oromo (Kenya),Afaan Oromoo (Keeniyaa)
+om,Oromo,Oromoo
+om-ET,Oromo (Ethiopia),Oromoo (Itoophiyaa)
+om-KE,Oromo (Kenya),Oromoo (Keeniyaa)
 or,Odia,ଓଡ଼ିଆ
 or-IN,Odia (India),ଓଡ଼ିଆ (ଭାରତ)
-os,Ossetian,Ирон æвзаг
-os-GE,Ossetian (Georgia),Ирон æвзаг (Гуырдзыстон)
-os-RU,Ossetian (Russia),Ирон æвзаг (Уӕрӕсе)
-osa,Osage,𐓏𐒰𐓓𐒰𐓓𐒷 𐒻𐒷
-osa-US,Osage (United States),𐓏𐒰𐓓𐒰𐓓𐒷 𐒻𐒷 ()
+os,Ossetian,Ирон
+os-GE,Ossetian (Georgia),Ирон (Гуырдзыстон)
+os-RU,Ossetian (Russia),Ирон (Уӕрӕсе)
+osa,Osage,𐓏𐓘𐓻𐓘𐓻𐓟
+osa-US,Osage (United States),𐓏𐓘𐓻𐓘𐓻𐓟 (United States)
 pa,Punjabi,ਪੰਜਾਬੀ
 pa-IN,Punjabi (India),ਪੰਜਾਬੀ (ਭਾਰਤ)
-pa-PK,Punjabi (Pakistan),ਪੰਜਾਬੀ (پاکستان)
+pa-PK,Punjabi (Pakistan),ਪੰਜਾਬੀ (ਪਾਕਿਸਤਾਨ)
 pap,Papiamento,Papiamentu
 pap-AW,Papiamento (Aruba),Papiamentu (Aruba)
 pap-CW,Papiamento (Curaçao),Papiamentu (Curaçao)
@@ -721,7 +721,7 @@ rhg,Rohingya,𐴌𐴗𐴥𐴝𐴙𐴚𐴒𐴙𐴝
 rhg-BD,Rohingya (Bangladesh),𐴌𐴗𐴥𐴝𐴙𐴚𐴒𐴙𐴝 (𐴊𐴝𐴀𐴞𐴝𐴓𐴨𐴡𐴥𐴝)
 rhg-MM,Rohingya (Myanmar),𐴌𐴗𐴥𐴝𐴙𐴚𐴒𐴙𐴝 (𐴓𐴙𐴝𐴀𐴓𐴝)
 rif,Tarifit,Tmaziɣt
-rif-MA,Tarifit (Morocco),Tmaziɣt (Merruk)
+rif-MA,Tarifit (Morocco),Tmaziɣt (Lmuɣrib)
 rm,Romansh,Rumantsch
 rm-CH,Romansh (Switzerland),Rumantsch (Svizra)
 rn,Rundi,Ikirundi
@@ -740,8 +740,8 @@ ru-RU,Russian (Russia),Pусский (Россия)
 ru-UA,Russian (Ukraine),Pусский (Украина)
 rw,Kinyarwanda,Ikinyarwanda
 rw-RW,Kinyarwanda (Rwanda),Ikinyarwanda (Rwanda)
-rwk,Rwa,Rwa
-rwk-TZ,Rwa (Tanzania),Rwa (Tanzania)
+rwk,Rwa,Kiruwa
+rwk-TZ,Rwa (Tanzania),Kiruwa (Tanzania)
 sa,Sanskrit,संस्कृतम्
 sa-IN,Sanskrit (India),संस्कृतम् (भारत)
 sah,Yakut,Саха Тыла
@@ -799,11 +799,11 @@ sms,Skolt Sami,Sääʹmǩiõll
 sms-FI,Skolt Sami (Finland),Sääʹmǩiõll (Lääʹddjânnam)
 sn,Shona,chiShona
 sn-ZW,Shona (Zimbabwe),chiShona (Zimbabwe)
-so,Somali,Af Soomaali
-so-DJ,Somali (Djibouti),Af Soomaali (Jabuuti)
-so-ET,Somali (Ethiopia),Af Soomaali (Itoobiya)
-so-KE,Somali (Kenya),Af Soomaali (Kenya)
-so-SO,Somali (Somalia),Af Soomaali (Soomaaliya)
+so,Somali,Soomaali
+so-DJ,Somali (Djibouti),Soomaali (Jabuuti)
+so-ET,Somali (Ethiopia),Soomaali (Itoobiya)
+so-KE,Somali (Kenya),Soomaali (Kenya)
+so-SO,Somali (Somalia),Soomaali (Soomaaliya)
 sq,Albanian,Shqip
 sq-AL,Albanian (Albania),Shqip (Shqipëri)
 sq-MK,Albanian (North Macedonia),Shqip (Maqedonia e Veriut)
@@ -814,8 +814,8 @@ sr-RS,Serbian (Serbia),Српски (Србија)
 ss,Swati,siSwati
 ss-SZ,Swati (Eswatini),siSwati (eSwatini)
 ss-ZA,Swati (South Africa),siSwati (eMzansi)
-ssy,Saho,Saahot Af
-ssy-ER,Saho (Eritrea),Saahot Af (Eritrea)
+ssy,Saho,Saho
+ssy-ER,Saho (Eritrea),Saho (Eritrea)
 st,Sotho,Sesotho
 st-LS,Sotho (Lesotho),Sesotho (Lesotho)
 st-ZA,Sotho (South Africa),Sesotho (Afrika Borwa)
@@ -830,9 +830,9 @@ sw-CD,Swahili (DR Congo),Kiswahili (Jamhuri ya Kidemokrasia ya Kongo)
 sw-KE,Swahili (Kenya),Kiswahili (Kenya)
 sw-TZ,Swahili (Tanzania),Kiswahili (Tanzania)
 sw-UG,Swahili (Uganda),Kiswahili (Uganda)
-syr,Syriac,ܐܣܛܪܢܓܠܐ
-syr-IQ,Syriac (Iraq),ܐܣܛܪܢܓܠܐ (ܥܝܪܐܩ)
-syr-SY,Syriac (Syria),ܐܣܛܪܢܓܠܐ (ܣܘܪܝܐ)
+syr,Syriac,ܣܘܪܝܝܐ
+syr-IQ,Syriac (Iraq),ܣܘܪܝܝܐ (ܥܝܪܩ)
+syr-SY,Syriac (Syria),ܣܘܪܝܝܐ (ܣܘܪܝܐ)
 szl,Silesian,Ślůnsko godka
 szl-PL,Silesian (Poland),Ślůnsko godka (Polska)
 ta,Tamil,தமிழ்
@@ -859,8 +859,8 @@ tk-TM,Turkmen (Turkmenistan),Türkmen dili (Türkmenistan)
 tn,Tswana,Setswana
 tn-BW,Tswana (Botswana),Setswana (Botswana)
 tn-ZA,Tswana (South Africa),Setswana (Aforika Borwa)
-to,Tongan,lea faka-Tonga
-to-TO,Tongan (Tonga),lea faka-Tonga (Tonga)
+to,Tongan,lea fakatonga
+to-TO,Tongan (Tonga),lea fakatonga (Tonga)
 tok,Toki Pona,Toki Pona
 tpi,Tok Pisin,Tok Pisin
 tpi-PG,Tok Pisin (Papua New Guinea),Tok Pisin (Papua Niugini)
@@ -873,8 +873,8 @@ trw,Torwali,توروالى
 trw-PK,Torwali (Pakistan),توروالى (پاکستان)
 ts,Tsonga,Xitsonga
 ts-ZA,Tsonga (South Africa),Xitsonga (Afrika-Dzonga)
-tt,Tatar,Татар теле
-tt-RU,Tatar (Russia),Татар теле (Россия)
+tt,Tatar,Татар
+tt-RU,Tatar (Russia),Татар (Россия)
 twq,Tasawaq,Tesăwăq
 twq-NE,Tasawaq (Niger),Tesăwăq (Nižer)
 tyv,Tuvan,Тыва дыл
@@ -889,8 +889,8 @@ ur,Urdu,اُردُو
 ur-IN,Urdu (India),اُردُو (بھارت)
 ur-PK,Urdu (Pakistan),اُردُو (پاکستان)
 uz,Uzbek,Oʻzbekcha
-uz-AF,Uzbek (Afghanistan),Oʻzbekcha ()
-uz-UZ,Uzbek (Uzbekistan),Oʻzbekcha ()
+uz-AF,Uzbek (Afghanistan),Oʻzbekcha (Afgʻoniston)
+uz-UZ,Uzbek (Uzbekistan),Oʻzbekcha (Oʻzbekiston)
 vai,Vai,ꕙꔤ
 vai-LR,Vai (Liberia),ꕙꔤ (ꕞꔤꔫꕩ)
 ve,Venda,Tshivenḓa
@@ -908,12 +908,12 @@ wa,Walloon,Walon
 wa-BE,Walloon (Belgium),Walon (Beldjike)
 wae,Walser,Walser
 wae-CH,Walser (Switzerland),Walser (Schwiz)
-wal,Wolaytta,Wolayttatto Doonaa
-wal-ET,Wolaytta (Ethiopia),Wolayttatto Doonaa ()
+wal,Wolaytta,ወላይታቱ
+wal-ET,Wolaytta (Ethiopia),ወላይታቱ (ኢትዮጵያ)
 wbp,Warlpiri,Warlpiri
 wbp-AU,Warlpiri (Australia),Warlpiri (Australia)
-wo,Wolof,Wolof làkk
-wo-SN,Wolof (Senegal),Wolof làkk (Senegaal)
+wo,Wolof,Wolof
+wo-SN,Wolof (Senegal),Wolof (Senegaal)
 xh,Xhosa,isiXhosa
 xh-ZA,Xhosa (South Africa),isiXhosa (eMzantsi Afrika)
 xnr,Kangri,कांगड़ी
