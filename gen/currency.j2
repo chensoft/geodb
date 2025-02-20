@@ -1,0 +1,94 @@
+// WARNING: THIS FILE IS AUTO GENERATED. DO NOT EDIT.
+
+/// Currency
+#[derive(Debug, Clone, Copy, Hash, Eq, PartialEq, Ord, PartialOrd, Serialize, Deserialize, EnumIter)]
+pub enum Currency {
+{%- for obj in vec %}
+    {{ obj.code }},
+{%- endfor %}
+}
+
+impl Currency {
+    /// Get currency from code
+    pub fn from_code(code: &str) -> Option<Self> {
+        match code {
+        {%- for obj in vec %}
+            "{{ obj.code }}" => Some(Self::{{ obj.code }}),
+        {%- endfor %}
+            _ => None,
+        }
+    }
+
+    /// Get currency from numeric
+    pub fn from_numeric(numeric: i32) -> Option<Self> {
+        match numeric {
+        {%- for obj in vec %}
+            {{ obj.numeric }} => Some(Self::{{ obj.code }}),
+        {%- endfor %}
+            _ => None,
+        }
+    }
+
+    /// ISO 4217 currency code
+    pub const fn code(&self) -> &'static str {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code }} => "{{ obj.code }}",
+        {%- endfor %}
+        }
+    }
+
+    /// The numeric code is the same as the numeric country code where possible
+    pub const fn numeric(&self) -> i32 {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code }} => {{ obj.numeric }},
+        {%- endfor %}
+        }
+    }
+
+    /// For currencies having minor units, ISO 4217:2015 also shows the relationship between the minor unit and the currency itself
+    pub const fn minor(&self) -> i32 {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code }} => {{ obj.minor }},
+        {%- endfor %}
+        }
+    }
+
+    /// Currency symbol
+    pub const fn symbol(&self) -> &'static str {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code }} => "{{ obj.symbol }}",
+        {%- endfor %}
+        }
+    }
+
+    /// Unit refers to the standard currency measure
+    pub const fn unit(&self) -> &'static str {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code }} => "{{ obj.unit }}",
+        {%- endfor %}
+        }
+    }
+
+    /// ISO 4217 currency english name
+    pub const fn name(&self) -> &'static str {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code }} => "{{ obj.name }}",
+        {%- endfor %}
+        }
+    }
+
+    /// The form of the currency name used when referring to more than one unit
+    pub const fn plural(&self) -> &'static str {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code }} => "{{ obj.plural }}",
+        {%- endfor %}
+        }
+    }
+}

@@ -1,20 +1,22 @@
-mod gen;
+#![deny(clippy::unwrap_used,clippy::expect_used,clippy::let_underscore_future)]
 
+mod gen;
 use gen::*;
 
-#[macro_use] extern crate indexmap;
-#[macro_use] extern crate handlebars;
+#[macro_use] extern crate serde;
+#[macro_use] extern crate anyhow;
 
 fn main() -> anyhow::Result<()> {
+    println!("cargo::rerun-if-changed=gen");
     println!("cargo::rerun-if-changed=res");
 
     std::fs::create_dir_all("out")?;
 
-    continent::generate()?;
-    country::generate()?;
-    currency::generate()?;
-    language::generate()?;
-    subdivision::generate()?;
+    continent::codegen()?;
+    country::codegen()?;
+    currency::codegen()?;
+    language::codegen()?;
+    subdivision::codegen()?;
 
     Ok(())
 }

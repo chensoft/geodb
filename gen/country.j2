@@ -1,0 +1,171 @@
+// WARNING: THIS FILE IS AUTO GENERATED. DO NOT EDIT.
+
+/// Country
+#[derive(Debug, Clone, Copy, Hash, Eq, PartialEq, Ord, PartialOrd, Serialize, Deserialize, EnumIter)]
+pub enum Country {
+{%- for obj in vec %}
+    {{ obj.code2 }},
+{%- endfor %}
+}
+
+impl Country {
+    /// Get country from code
+    pub fn from_code(code: &str) -> Option<Self> {
+        match code {
+        {%- for obj in vec %}
+            "{{ obj.code2 }}" => Some(Self::{{ obj.code2 }}),
+        {%- endfor %}
+
+        {%- for obj in vec %}
+            "{{ obj.code3 }}" => Some(Self::{{ obj.code2 }}),
+        {%- endfor %}
+
+            _ => None,
+        }
+    }
+
+    /// Get country from numeric
+    pub fn from_numeric(numeric: i32) -> Option<Self> {
+        match numeric {
+        {%- for obj in vec %}
+            {{ obj.numeric }} => Some(Self::{{ obj.code2 }}),
+        {%- endfor %}
+            _ => None,
+        }
+    }
+
+    /// ISO 3166-1 alpha2 code
+    pub const fn code2(&self) -> &'static str {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code2 }} => "{{ obj.code2 }}",
+        {%- endfor %}
+        }
+    }
+
+    /// ISO 3166-1 alpha3 code
+    pub const fn code3(&self) -> &'static str {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code2 }} => "{{ obj.code3 }}",
+        {%- endfor %}
+        }
+    }
+
+    /// ISO 3166-1 numeric code
+    pub const fn numeric(&self) -> i32 {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code2 }} => {{ obj.numeric }},
+        {%- endfor %}
+        }
+    }
+
+    /// Two-letter continent code
+    pub const fn continent(&self) -> crate::Continent {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code2 }} => crate::Continent::{{ obj.continent }},
+        {%- endfor %}
+        }
+    }
+
+    /// Is it an EU member state?
+    pub const fn is_eu(&self) -> bool {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code2 }} => {{ obj.is_eu }},
+        {%- endfor %}
+        }
+    }
+
+    /// Is it a member of European Economic Area?
+    pub const fn is_eea(&self) -> bool {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code2 }} => {{ obj.is_eea }},
+        {%- endfor %}
+        }
+    }
+
+    /// Is it a formal member of the United Nations?
+    pub const fn is_un(&self) -> bool {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code2 }} => {{ obj.is_un }},
+        {%- endfor %}
+        }
+    }
+
+    /// Main official language codes
+    pub const fn languages(&self) -> &'static [crate::Language] {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code2 }} => {{ obj.languages | languages }},
+        {%- endfor %}
+        }
+    }
+
+    /// Two-letter currency code
+    pub const fn currency(&self) -> crate::Currency {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code2 }} => crate::Currency::{{ obj.currency }},
+        {%- endfor %}
+        }
+    }
+
+    /// International calling code
+    pub const fn dial(&self) -> &'static str {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code2 }} => "{{ obj.dial }}",
+        {%- endfor %}
+        }
+    }
+
+    /// ccTLD of the country
+    pub const fn tld(&self) -> &'static str {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code2 }} => "{{ obj.tld }}",
+        {%- endfor %}
+        }
+    }
+
+    /// Country's emoji flag
+    pub const fn flag(&self) -> &'static str {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code2 }} => "{{ obj.flag }}",
+        {%- endfor %}
+        }
+    }
+
+    /// Country's abbreviated name
+    pub const fn name(&self) -> &'static str {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code2 }} => "{{ obj.name }}",
+        {%- endfor %}
+        }
+    }
+
+    /// Country's official name
+    pub const fn official(&self) -> &'static str {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code2 }} => "{{ obj.official }}",
+        {%- endfor %}
+        }
+    }
+
+    /// Capital name, may be empty as some islands have no capital
+    pub const fn capital(&self) -> &'static str {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code2 }} => "{{ obj.capital }}",
+        {%- endfor %}
+        }
+    }
+}

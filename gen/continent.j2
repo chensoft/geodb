@@ -1,0 +1,39 @@
+// WARNING: THIS FILE IS AUTO GENERATED. DO NOT EDIT.
+
+/// Continent
+#[derive(Debug, Clone, Copy, Hash, Eq, PartialEq, Ord, PartialOrd, Serialize, Deserialize, EnumIter)]
+pub enum Continent {
+{%- for obj in vec %}
+    {{ obj.code }},
+{%- endfor %}
+}
+
+impl Continent {
+    /// Get continent from code
+    pub fn from_code(code: &str) -> Option<Self> {
+        match code {
+        {%- for obj in vec %}
+            "{{ obj.code }}" => Some(Self::{{ obj.code }}),
+        {%- endfor %}
+            _ => None,
+        }
+    }
+
+    /// Continent code
+    pub const fn code(&self) -> &'static str {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code }} => "{{ obj.code }}",
+        {%- endfor %}
+        }
+    }
+
+    /// Continent name
+    pub const fn name(&self) -> &'static str {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code }} => "{{ obj.name }}",
+        {%- endfor %}
+        }
+    }
+}

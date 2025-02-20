@@ -1,0 +1,48 @@
+// WARNING: THIS FILE IS AUTO GENERATED. DO NOT EDIT.
+
+/// Language
+#[derive(Debug, Clone, Copy, Hash, Eq, PartialEq, Ord, PartialOrd, Serialize, Deserialize, EnumIter)]
+pub enum Language {
+{%- for obj in vec %}
+    {{ obj.code | underscore | upper }},
+{%- endfor %}
+}
+
+impl Language {
+    /// Get language from code
+    pub fn from_code(code: &str) -> Option<Self> {
+        match code {
+        {%- for obj in vec %}
+            "{{ obj.code }}" => Some(Self::{{ obj.code | underscore | upper }}),
+        {%- endfor %}
+            _ => None,
+        }
+    }
+
+    /// Language code
+    pub const fn code(&self) -> &'static str {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code | underscore | upper }} => "{{ obj.code }}",
+        {%- endfor %}
+        }
+    }
+
+    /// Language name
+    pub const fn name(&self) -> &'static str {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code | underscore | upper }} => "{{ obj.name }}",
+        {%- endfor %}
+        }
+    }
+
+    /// Language native name
+    pub const fn native(&self) -> &'static str {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code | underscore | upper }} => "{{ obj.native }}",
+        {%- endfor %}
+        }
+    }
+}

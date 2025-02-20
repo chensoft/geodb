@@ -1,0 +1,75 @@
+// WARNING: THIS FILE IS AUTO GENERATED. DO NOT EDIT.
+
+/// Subdivision
+#[derive(Debug, Clone, Copy, Hash, Eq, PartialEq, Ord, PartialOrd, Serialize, Deserialize, EnumIter)]
+pub enum Subdivision {
+{%- for obj in vec %}
+    {{ obj.code | underscore }},
+{%- endfor %}
+}
+
+impl Subdivision {
+    /// Get subdivision from code
+    pub fn from_code(code: &str) -> Option<Self> {
+        match code {
+        {%- for obj in vec %}
+            "{{ obj.code }}" => Some(Self::{{ obj.code | underscore }}),
+        {%- endfor %}
+            _ => None,
+        }
+    }
+
+    /// Subdivision code
+    pub const fn code(&self) -> &'static str {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code | underscore }} => "{{ obj.code }}",
+        {%- endfor %}
+        }
+    }
+
+    /// Country code
+    pub const fn country(&self) -> crate::Country {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code | underscore }} => crate::Country::{{ obj.country }},
+        {%- endfor %}
+        }
+    }
+
+    /// Subdivision category
+    pub const fn category(&self) -> &'static str {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code | underscore }} => "{{ obj.category }}",
+        {%- endfor %}
+        }
+    }
+
+    /// Subdivision parent subdivision
+    pub const fn parent(&self) -> Option<Self> {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code | underscore }} => {{ obj.parent | parent }},
+        {%- endfor %}
+        }
+    }
+
+    /// Subdivision english name
+    pub const fn name(&self) -> &'static str {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code | underscore }} => "{{ obj.name }}",
+        {%- endfor %}
+        }
+    }
+
+    /// Subdivision native name
+    pub const fn native(&self) -> &'static str {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code | underscore }} => "{{ obj.native }}",
+        {%- endfor %}
+        }
+    }
+}
