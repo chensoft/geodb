@@ -1,13 +1,13 @@
 #![deny(clippy::unwrap_used,clippy::expect_used,clippy::let_underscore_future)]
 
-mod gen;
-use gen::*;
+mod pre;
+use pre::*;
 
 #[macro_use] extern crate serde;
 #[macro_use] extern crate anyhow;
 
 fn main() -> anyhow::Result<()> {
-    println!("cargo::rerun-if-changed=gen");
+    println!("cargo::rerun-if-changed=pre");
     println!("cargo::rerun-if-changed=res");
 
     std::fs::create_dir_all("out")?;

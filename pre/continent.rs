@@ -27,7 +27,7 @@ fn import() -> Result<IndexMap<String, Continent>> {
 pub fn codegen() -> Result<()> {
     let map = import()?;
     let vec = map.values().collect::<Vec<_>>();
-    let tpl = Tera::new("gen/*.j2")?;
+    let tpl = Tera::new("pre/*.j2")?;
 
     let mut ctx = Context::new();
     ctx.insert("vec", &vec);

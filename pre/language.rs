@@ -48,7 +48,7 @@ pub fn codegen() -> Result<()> {
     let map = import()?;
     let vec = map.values().collect::<Vec<_>>();
 
-    let mut tpl = Tera::new("gen/*.j2")?;
+    let mut tpl = Tera::new("pre/*.j2")?;
     tpl.register_filter("underscore", filter::underscore);
 
     let mut ctx = Context::new();
