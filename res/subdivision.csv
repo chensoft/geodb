@@ -2000,41 +2000,41 @@ IL-M,IL,District,,Central,מחוז המרכז
 IL-TA,IL,District,,Tel Aviv,מחוז תל אביב
 IL-Z,IL,District,,Northern,מחוז הצפון
 IN-AN,IN,Union Territory,,Andaman and Nicobar Islands,Andaman and Nicobar Islands
-IN-AP,IN,State,,Andhra Pradesh,Andhra Pradesh
-IN-AR,IN,State,,Arunachal Pradesh,Arunāchal Pradesh
-IN-AS,IN,State,,Assam,Assam
-IN-BR,IN,State,,Bihar,Bihār
-IN-CG,IN,State,,Chhattisgarh,Chhattīsgarh
-IN-CH,IN,Union Territory,,Chandigarh,Chandigarh
-IN-DH,IN,Union Territory,,Dadra and Nagar Haveli and Daman and Diu,Dādra and Nagar Haveli and Damān and Diu
-IN-DL,IN,Union Territory,,Delhi,Delhi
-IN-GA,IN,State,,Goa,Goa
-IN-GJ,IN,State,,Gujarat,Gujarāt
-IN-HP,IN,State,,Himachal Pradesh,Himāchal Pradesh
-IN-HR,IN,State,,Haryana,Haryāna
-IN-JH,IN,State,,Jharkhand,Jhārkhand
-IN-JK,IN,Union Territory,,Jammu and Kashmīr,Jammu and Kashmīr
-IN-KA,IN,State,,Karnataka,Karnātaka
-IN-KL,IN,State,,Kerala,Kerala
-IN-LA,IN,Union Territory,,Ladākh,Ladākh
-IN-LD,IN,Union Territory,,Lakshadweep,Lakshadweep
-IN-MH,IN,State,,Maharashtra,Mahārāshtra
-IN-ML,IN,State,,Meghalaya,Meghālaya
-IN-MN,IN,State,,Manipur,Manipur
-IN-MP,IN,State,,Madhya Pradesh,Madhya Pradesh
+IN-AP,IN,State,,Andhra Pradesh,ఆంధ్ర ప్రదేశ్
+IN-AR,IN,State,,Arunachal Pradesh,Arunachal Pradesh
+IN-AS,IN,State,,Assam,অসম
+IN-BR,IN,State,,Bihar,बिहार
+IN-CG,IN,State,,Chhattisgarh,छत्तीसगढ़
+IN-CH,IN,Union Territory,,Chandigarh,ਚੰਡੀਗੜ੍ਹ
+IN-DH,IN,Union Territory,,Dadra and Nagar Haveli and Daman and Diu,Dadra and Nagar Haveli and Daman and Diu
+IN-DL,IN,Union Territory,,Delhi,दिल्ली
+IN-GA,IN,State,,Goa,गोआ
+IN-GJ,IN,State,,Gujarat,ગુજરાત
+IN-HP,IN,State,,Himachal Pradesh,हिमाचल प्रदेश
+IN-HR,IN,State,,Haryana,हरियाणा
+IN-JH,IN,State,,Jharkhand,झारखंड
+IN-JK,IN,Union Territory,,Jammu and Kashmir,Jammu and Kashmir
+IN-KA,IN,State,,Karnataka,ಕರ್ನಾಟಕ
+IN-KL,IN,State,,Kerala,കേരള
+IN-LA,IN,Union Territory,,Ladakh,Ladakh
+IN-LD,IN,Union Territory,,Lakshadweep,ലക്ഷദ്വീപ്
+IN-MH,IN,State,,Maharashtra,महाराष्ट्र
+IN-ML,IN,State,,Meghalaya,Meghalaya
+IN-MN,IN,State,,Manipur,মণিপুৰ
+IN-MP,IN,State,,Madhya Pradesh,मध्य प्रदेश
 IN-MZ,IN,State,,Mizoram,Mizoram
-IN-NL,IN,State,,Nagaland,Nāgāland
-IN-OD,IN,State,,Odisha,Odisha
-IN-PB,IN,State,,Punjab,Punjab
-IN-PY,IN,Union TerritoryPondicherry,,Puducherry,Puducherry
-IN-RJ,IN,State,,Rajasthan,Rājasthān
-IN-SK,IN,State,,Sikkim,Sikkim
-IN-TN,IN,State,,Tamil Nadu,Tamil Nādu
-IN-TR,IN,State,,Tripura,Tripura
-IN-TS,IN,State,,Telangana,Telangāna
-IN-UK,IN,State,,Uttarakhand,Uttarākhand
-IN-UP,IN,State,,Uttar Pradesh,Uttar Pradesh
-IN-WB,IN,State,,West Bengal,West Bengal
+IN-NL,IN,State,,Nagaland,Nagaland
+IN-OD,IN,State,,Odisha,ଓଡ଼ିଶା
+IN-PB,IN,State,,Punjab,ਪੰਜਾਬ
+IN-PY,IN,Union Territory,,Puducherry,பாண்டிச்சேரி
+IN-RJ,IN,State,,Rajasthan,राजस्थान
+IN-SK,IN,State,,Sikkim,सिक्किम
+IN-TN,IN,State,,Tamil Nadu,தமிழ் நாடு
+IN-TR,IN,State,,Tripura,ত্রিপুরা
+IN-TS,IN,State,,Telangana,తెలంగాణ
+IN-UK,IN,State,,Uttarakhand,उत्तराखंड
+IN-UP,IN,State,,Uttar Pradesh,उत्तर प्रदेश
+IN-WB,IN,State,,West Bengal,ওয়েস্ট বেঙ্গল
 IQ-AN,IQ,Governorate,,Anbar,الأنبار
 IQ-AR,IQ,Governorate,IQ-KR,Erbil,أربيل
 IQ-BA,IQ,Governorate,,Basra,البصرة
@@ -2158,9 +2158,9 @@ IS-VEM,IS,Municipality,IS-8,Vestmannaeyja,Vestmannaeyjabær
 IS-VER,IS,Municipality,IS-4,Western,Vesturbyggð
 IS-VOP,IS,Municipality,IS-7,Vopnafjordur,Vopnafjarðarhreppur
 IT-21,IT,Region,,Piedmont,Piemonte
-IT-23,IT,Autonomous Region,,Val d'Aoste,Valle d'Aosta
+IT-23,IT,Autonomous Region,,Aosta Valley,Valle d'Aosta
 IT-25,IT,Region,,Lombardy,Lombardia
-IT-32,IT,Autonomous Region,,Trentino-Südtirol,Trentino-Alto Adige
+IT-32,IT,Autonomous Region,,Trentino-South Tyrol,Trentino-Alto Adige
 IT-34,IT,Region,,Veneto,Veneto
 IT-36,IT,Autonomous Region,,Friuli Venezia Giulia,Friuli Venezia Giulia
 IT-42,IT,Region,,Liguria,Liguria
@@ -2412,35 +2412,35 @@ KG-N,KG,Region,,Naryn,Нарын
 KG-O,KG,Region,,Osh Region,Ош областы
 KG-T,KG,Region,,Talas,Талас
 KG-Y,KG,Region,,Issyk-Kul,Ысык-Көл
-KH-1,KH,Province,,Banteay Mean Choăy,បន្ទាយមានជ័យ
-KH-2,KH,Province,,Baat Dambang,បាត់ដំបង
-KH-3,KH,Province,,Kampong Chaam,កំពង់ចាម
+KH-1,KH,Province,,Banteay Meanchey,បន្ទាយមានជ័យ
+KH-2,KH,Province,,Battambang,បាត់ដំបង
+KH-3,KH,Province,,Kampong Cham,កំពង់ចាម
 KH-4,KH,Province,,Kampong Chhnang,កំពង់ឆ្នាំង
-KH-5,KH,Province,,Kampong Spueu,កំពង់ស្ពឺ
-KH-6,KH,Province,,Kampong Thum,កំពង់ធំ
+KH-5,KH,Province,,Kampong Speu,កំពង់ស្ពឺ
+KH-6,KH,Province,,Kampong Thom,កំពង់ធំ
 KH-7,KH,Province,,Kampot,កំពត
-KH-8,KH,Province,,Kandaal,កណ្ដាល
-KH-9,KH,Province,,Kaoh Kong,កោះកុង
-KH-10,KH,Province,,Kracheh,ក្រចេះ
-KH-11,KH,Province,,Mondol Kiri,មណ្ឌលគិរី
+KH-8,KH,Province,,Kandal,កណ្ដាល
+KH-9,KH,Province,,Koh Kong,កោះកុង
+KH-10,KH,Province,,Kratie,ក្រចេះ
+KH-11,KH,Province,,Mondolkiri,មណ្ឌលគិរី
 KH-12,KH,Autonomous Municipality,,Phnom Penh,ភ្នំពេញ
 KH-13,KH,Province,,Preah Vihear,ព្រះវិហារ
-KH-14,KH,Province,,Prey Veaeng,ព្រៃវែង
-KH-15,KH,Province,,Pousaat,ពោធិ៍សាត់
-KH-16,KH,Province,,Rotanak Kiri,រតនគិរី
-KH-17,KH,Province,,Siem Reab,សៀមរាប
-KH-18,KH,Province,,Preah Sihanouk,ព្រះសីហនុ
-KH-19,KH,Province,,Stueng Traeng,ស្ទឹងត្រែង
-KH-20,KH,Province,,Svaay Rieng,ស្វាយរៀង
-KH-21,KH,Province,,Taakaev,តាកែវ
-KH-22,KH,Province,,Otdar Mean Chey,ឧត្តរមានជ័យ
-KH-23,KH,Province,,Kaeb,ខេត្តកែប
+KH-14,KH,Province,,Prey Veng,ព្រៃវែង
+KH-15,KH,Province,,Pursat,ពោធិ៍សាត់
+KH-16,KH,Province,,Ratanakiri,រតនគិរី
+KH-17,KH,Province,,Siem Reap,សៀមរាប
+KH-18,KH,Province,,Sihanoukville,ព្រះសីហនុ
+KH-19,KH,Province,,Stung Treng,ស្ទឹងត្រែង
+KH-20,KH,Province,,Svay Rieng,ស្វាយរៀង
+KH-21,KH,Province,,Takeo,តាកែវ
+KH-22,KH,Province,,Oddar Meanchey,ឧត្តរមានជ័យ
+KH-23,KH,Province,,Kep,ខេត្តកែប
 KH-24,KH,Province,,Pailin,ប៉ៃលិន
 KH-25,KH,Province,,Tbong Khmum,ត្បូងឃ្មុំ
 KI-G,KI,Group of Islands,,Gilbert Islands,Gilbert Islands
 KI-L,KI,Group of Islands,,Line Islands,Line Islands
 KI-P,KI,Group of Islands,,Phoenix Islands,Phoenix Islands
-KM-A,KM,Island,,Ndzuwani,Anjouan
+KM-A,KM,Island,,Nzwani,Anjouan
 KM-G,KM,Island,,Ngazidja,Grande Comore
 KM-M,KM,Island,,Mwali,Mohéli
 KN-K,KN,State,,Saint Kitts,Saint Kitts
@@ -2459,36 +2459,36 @@ KN-11,KN,Parish,KN-K,Saint Peter Basseterre,Saint Peter Basseterre
 KN-12,KN,Parish,KN-N,Saint Thomas Lowland,Saint Thomas Lowland
 KN-13,KN,Parish,KN-K,Saint Thomas Middle Island,Saint Thomas Middle Island
 KN-15,KN,Parish,KN-K,Trinity Palmetto Point,Trinity Palmetto Point
-KP-01,KP,Capital City,,Pyongyang,평양시
-KP-02,KP,Province,,South Pyongan,평안남도
-KP-03,KP,Province,,North Pyongan,평안북도
+KP-01,KP,Capital City,,Pyongyang,평양 직할시
+KP-02,KP,Province,,South Pyongan,평안 남도
+KP-03,KP,Province,,North Pyongan,평안 북도
 KP-04,KP,Province,,Chagang,자강도
 KP-05,KP,Province,,South Hwanghae,황해남도
 KP-06,KP,Province,,North Hwanghae,황해북도
 KP-07,KP,Province,,Kangwon,강원도
-KP-08,KP,Province,,South Hamgyong,함경남도
-KP-09,KP,Province,,North Hamgyong,함경북도
+KP-08,KP,Province,,South Hamgyong,함경 남도
+KP-09,KP,Province,,North Hamgyong,함경 북도
 KP-10,KP,Province,,Ryanggang,량강도
-KP-13,KP,Special City,,Rason,라선시
-KP-14,KP,Metropolitan City,,Nampo,남포시
+KP-13,KP,Special City,,Rason,라선 특별시
+KP-14,KP,Metropolitan City,,Nampho,남포시
 KP-15,KP,Metropolitan City,,Kaesong,개성시
-KR-11,KR,Special City,,Seoul-teukbyeolsi,서울
-KR-26,KR,Metropolitan City,,Busan-gwangyeoksi,부산시
-KR-27,KR,Metropolitan City,,Daegu-gwangyeoksi,대구
-KR-28,KR,Metropolitan City,,Incheon-gwangyeoksi,인천
-KR-29,KR,Metropolitan City,,Gwangju-gwangyeoksi,광주광역시
-KR-30,KR,Metropolitan City,,Daejeon-gwangyeoksi,대전
-KR-31,KR,Metropolitan City,,Ulsan-gwangyeoksi,울산시
+KR-11,KR,Special City,,Seoul,서울특별시
+KR-26,KR,Metropolitan City,,Busan,부산광역시
+KR-27,KR,Metropolitan City,,Daegu,대구광역시
+KR-28,KR,Metropolitan City,,Incheon,인천광역시
+KR-29,KR,Metropolitan City,,Gwangju,광주광역시
+KR-30,KR,Metropolitan City,,Daejeon,대전광역시
+KR-31,KR,Metropolitan City,,Ulsan,울산광역시
 KR-41,KR,Province,,Gyeonggi-do,경기도
-KR-42,KR,Special Self Governing Province,,Gangwon-teukbyeoljachido,강원특별자치도
+KR-42,KR,Special Self Governing Province,,Gangwon-do,강원특별자치도
 KR-43,KR,Province,,Chungcheongbuk-do,충청북도
 KR-44,KR,Province,,Chungcheongnam-do,충청남도
 KR-45,KR,Province,,Jeollabuk-do,전북특별자치도
 KR-46,KR,Province,,Jeollanam-do,전라남도
 KR-47,KR,Province,,Gyeongsangbuk-do,경상북도
 KR-48,KR,Province,,Gyeongsangnam-do,경상남도
-KR-49,KR,Special Self Governing Province,,Jeju-teukbyeoljachido,제주도
-KR-50,KR,Special Self Governing City,,Sejong,세종
+KR-49,KR,Special Self Governing Province,,Jeju-do,제주특별자치도
+KR-50,KR,Special Self Governing City,,Sejong-si,세종특별자치시
 KW-AH,KW,Governorate,,Ahmadi,الأحمدي
 KW-FA,KW,Governorate,,Farwaniya,الفروانية
 KW-HA,KW,Governorate,,Hawalli,حولي
@@ -2515,24 +2515,24 @@ KZ-63,KZ,Region,,East Kazakhstan,Шығыс Қазақстан облысы
 KZ-71,KZ,City,,Astana,Астана
 KZ-75,KZ,City,,Almaty,Алматы
 KZ-79,KZ,City,,Shymkent,Шымкент
-LA-AT,LA,ProvinceAttapeu,,Attapu,ອັດຕະປື
-LA-BK,LA,Province,,Bokèo,ບໍ່ແກ້ວ
-LA-BL,LA,ProvinceBorikhamxay,,Bolikhamxai,ບໍລິຄໍາໄຊ
-LA-CH,LA,ProvinceChampasack,,Champasak,ຈຳປາສັກ
-LA-HO,LA,ProvinceHuaphanh,,Houaphan,ຫົວພັນ
-LA-KH,LA,ProvinceKhammuane,,Khammouan,ຄໍາມ່ວນ
-LA-LM,LA,ProvinceLuangnamtha,,Louang Namtha,ຫລວງນໍ້າທາ
-LA-LP,LA,ProvinceLuangprabang,,Louangphabang,ຫລວງພະບາງ
-LA-OU,LA,ProvinceOudomxay,,Oudômxai,ອຸດົມໄຊ
-LA-PH,LA,ProvincePhongsaly,,Phôngsali,ຜົ້ງສາລີ
-LA-SL,LA,ProvinceSaravane,,Salavan,ສາລະວັນ
-LA-SV,LA,ProvinceSavannakhet,,Savannakhét,ສະຫວັນນະເຂດ
-LA-VI,LA,ProvinceVientiane,,Viangchan,ວຽງຈັນ
-LA-VT,LA,PrefectureVientiane,,Viangchan,ວຽງຈັນ
-LA-XA,LA,ProvinceXayabury,,Xaignabouli,ໄຊຍະບູລີ
-LA-XE,LA,ProvinceSekong,,Xékong,ເຊກອງ
-LA-XI,LA,ProvinceXiengkhuang,,Xiangkhouang,ຊຽງຂວາງ
-LA-XS,LA,ProvinceXaysomboon,,Xaisômboun,ໄຊສົມບູນ
+LA-AT,LA,Province,,Attapeu,ອັດຕະປື
+LA-BK,LA,Province,,Bokeo,ບໍ່ແກ້ວ
+LA-BL,LA,Province,,Borikhamxay,ບໍລິຄໍາໄຊ
+LA-CH,LA,Province,,Champasack,ຈຳປາສັກ
+LA-HO,LA,Province,,Huaphanh,ຫົວພັນ
+LA-KH,LA,Province,,Khammuane,ຄໍາມ່ວນ
+LA-LM,LA,Province,,Luangnamtha,ຫລວງນໍ້າທາ
+LA-LP,LA,Province,,Luangprabang,ຫລວງພະບາງ
+LA-OU,LA,Province,,Oudomxay,ອຸດົມໄຊ
+LA-PH,LA,Province,,Phongsaly,ຜົ້ງສາລີ
+LA-SL,LA,Province,,Saravane,ສາລະວັນ
+LA-SV,LA,Province,,Savannakhet,ສະຫວັນນະເຂດ
+LA-VI,LA,Province,,Vientiane,ວຽງຈັນ
+LA-VT,LA,Prefecture,,Vientiane,ວຽງຈັນ
+LA-XA,LA,Province,,Xayabury,ໄຊຍະບູລີ
+LA-XE,LA,Province,,Sekong,ເຊກອງ
+LA-XI,LA,Province,,Xiengkhuang,ຊຽງຂວາງ
+LA-XS,LA,Province,,Xaysomboon,ໄຊສົມບູນ
 LB-AK,LB,Governorate,,Akkar,عكار
 LB-AS,LB,Governorate,,North Lebanon,محافظة الشمال
 LB-BA,LB,Governorate,,Beirut,بيروت
@@ -2609,10 +2609,10 @@ LR-MO,LR,County,,Montserrado,Montserrado
 LR-MY,LR,County,,Maryland,Maryland
 LR-NI,LR,County,,Nimba,Nimba
 LR-RG,LR,County,,River Gee,River Gee
-LR-RI,LR,CountyRivercess,,River Cess,River Cess
+LR-RI,LR,County,,River Cess,River Cess
 LR-SI,LR,County,,Sinoe,Sinoe
 LS-A,LS,District,,Maseru,Maseru
-LS-B,LS,DistrictButha-Buthe,,Botha-Bothe,Botha-Bothe
+LS-B,LS,District,,Botha-Bothe,Botha-Bothe
 LS-C,LS,District,,Leribe,Leribe
 LS-D,LS,District,,Berea,Berea
 LS-E,LS,District,,Mafeteng,Mafeteng
@@ -2703,42 +2703,42 @@ LU-RD,LU,Canton,,Redange,Redange
 LU-RM,LU,Canton,,Remich,Remich
 LU-VD,LU,Canton,,Vianden,Vianden
 LU-WI,LU,Canton,,Wiltz,Wiltz
-LV-002,LV,Municipality,,Aizkraukles novads,Aizkraukles novads
-LV-007,LV,Municipality,,Alūksnes novads,Alūksnes novads
-LV-011,LV,Municipality,,Ādažu novads,Ādažu novads
-LV-015,LV,Municipality,,Balvu novads,Balvu novads
-LV-016,LV,Municipality,,Bauskas novads,Bauskas novads
-LV-022,LV,Municipality,,Cēsu novads,Cēsu novads
-LV-026,LV,Municipality,,Dobeles novads,Dobeles novads
-LV-033,LV,Municipality,,Gulbenes novads,Gulbenes novads
-LV-041,LV,Municipality,,Jelgavas novads,Jelgavas novads
-LV-042,LV,Municipality,,Jēkabpils novads,Jēkabpils novads
-LV-047,LV,Municipality,,Krāslavas novads,Krāslavas novads
-LV-050,LV,Municipality,,Kuldīgas novads,Kuldīgas novads
-LV-052,LV,Municipality,,Ķekavas novads,Ķekavas novads
-LV-054,LV,Municipality,,Limbažu novads,Limbažu novads
-LV-056,LV,Municipality,,Līvānu novads,Līvānu novads
-LV-058,LV,Municipality,,Ludzas novads,Ludzas novads
-LV-059,LV,Municipality,,Madonas novads,Madonas novads
-LV-062,LV,Municipality,,Mārupes novads,Mārupes novads
-LV-067,LV,Municipality,,Ogres novads,Ogres novads
-LV-068,LV,Municipality,,Olaines novads,Olaines novads
-LV-073,LV,Municipality,,Preiļu novads,Preiļu novads
-LV-077,LV,Municipality,,Rēzeknes novads,Rēzeknes novads
-LV-080,LV,Municipality,,Ropažu novads,Ropažu novads
-LV-087,LV,Municipality,,Salaspils novads,Salaspils novads
-LV-088,LV,Municipality,,Saldus novads,Saldus novads
-LV-089,LV,Municipality,,Saulkrastu novads,Saulkrastu novads
-LV-091,LV,Municipality,,Siguldas novads,Siguldas novads
-LV-094,LV,Municipality,,Smiltenes novads,Smiltenes novads
-LV-097,LV,Municipality,,Talsu novads,Talsu novads
-LV-099,LV,Municipality,,Tukuma novads,Tukuma novads
-LV-101,LV,Municipality,,Valkas novads,Valkas novads
-LV-102,LV,Municipality,,Varakļānu novads,Varakļānu novads
-LV-106,LV,Municipality,,Ventspils novads,Ventspils novads
-LV-111,LV,Municipality,,Augšdaugavas novads,Augšdaugavas novads
-LV-112,LV,Municipality,,Dienvidkurzemes Novads,Dienvidkurzemes Novads
-LV-113,LV,Municipality,,Valmieras Novads,Valmieras Novads
+LV-002,LV,Municipality,,Aizkraukle,Aizkraukles novads
+LV-007,LV,Municipality,,Alūksne,Alūksnes novads
+LV-011,LV,Municipality,,Ādaži,Ādažu novads
+LV-015,LV,Municipality,,Balvi,Balvu novads
+LV-016,LV,Municipality,,Bauska,Bauskas novads
+LV-022,LV,Municipality,,Cēsis,Cēsu novads
+LV-026,LV,Municipality,,Dobele,Dobeles novads
+LV-033,LV,Municipality,,Gulbene,Gulbenes novads
+LV-041,LV,Municipality,,Jelgava,Jelgavas novads
+LV-042,LV,Municipality,,Jēkabpils,Jēkabpils novads
+LV-047,LV,Municipality,,Krāslava,Krāslavas novads
+LV-050,LV,Municipality,,Kuldīga,Kuldīgas novads
+LV-052,LV,Municipality,,Ķekava,Ķekavas novads
+LV-054,LV,Municipality,,Limbaži,Limbažu novads
+LV-056,LV,Municipality,,Līvāni,Līvānu novads
+LV-058,LV,Municipality,,Ludza,Ludzas novads
+LV-059,LV,Municipality,,Madona,Madonas novads
+LV-062,LV,Municipality,,Mārupe,Mārupes novads
+LV-067,LV,Municipality,,Ogre,Ogres novads
+LV-068,LV,Municipality,,Olaine,Olaines novads
+LV-073,LV,Municipality,,Preiļi,Preiļu novads
+LV-077,LV,Municipality,,Rēzekne,Rēzeknes novads
+LV-080,LV,Municipality,,Ropaži,Ropažu novads
+LV-087,LV,Municipality,,Salaspils,Salaspils novads
+LV-088,LV,Municipality,,Saldus,Saldus novads
+LV-089,LV,Municipality,,Saulkrasti,Saulkrastu novads
+LV-091,LV,Municipality,,Sigulda,Siguldas novads
+LV-094,LV,Municipality,,Smiltene,Smiltenes novads
+LV-097,LV,Municipality,,Talsi,Talsu novads
+LV-099,LV,Municipality,,Tukums,Tukuma novads
+LV-101,LV,Municipality,,Valka,Valkas novads
+LV-102,LV,Municipality,,Varakļāni,Varakļānu novads
+LV-106,LV,Municipality,,Ventspils,Ventspils novads
+LV-111,LV,Municipality,,Augšdaugava,Augšdaugavas novads
+LV-112,LV,Municipality,,Dienvidkurzeme,Dienvidkurzemes Novads
+LV-113,LV,Municipality,,Valmiera,Valmieras Novads
 LV-DGV,LV,State City,,Daugavpils,Daugavpils
 LV-JEL,LV,State City,,Jelgava,Jelgava
 LV-JUR,LV,State City,,Jūrmala,Jūrmala
@@ -2768,11 +2768,11 @@ LY-WA,LY,Popularate,,Oases,الواحات
 LY-WD,LY,Popularate,,Wadi al Hayaa,وادي الحياة
 LY-WS,LY,Popularate,,Wadi ash Shati,وادي الشاطئ
 LY-ZA,LY,Popularate,,Zawiya,الزاوية
-MA-01,MA,Region,,Tanger-Tétouan-Al Hoceïma,طنجة - تطوان - الحسيمة
-MA-02,MA,Region,,L'Oriental,جهة الشرق
-MA-03,MA,Region,,Fès-Meknès,جهة فاس مكناس
+MA-01,MA,Region,,Tangier-Tétouan-Al Hoceima,طنجة - تطوان - الحسيمة
+MA-02,MA,Region,,Oriental,جهة الشرق
+MA-03,MA,Region,,Fez-Meknès,جهة فاس مكناس
 MA-04,MA,Region,,Rabat-Salé-Kénitra,الرباط-سلا-القنيطرة
-MA-05,MA,Region,,Béni Mellal-Khénifra,بني ملال - خنيفرة
+MA-05,MA,Region,,Béni Mellal-Khenifra,بني ملال - خنيفرة
 MA-06,MA,Region,,Casablanca-Settat,الدار البيضاء - سطات
 MA-07,MA,Region,,Marrakech-Safi,مراكش آسفي
 MA-08,MA,Region,,Drâa-Tafilalet,درعة - تافيلالت
