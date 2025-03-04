@@ -82,10 +82,10 @@ AO-BGO,AO,Province,,Bengo,Bengo
 AO-BGU,AO,Province,,Benguela,Benguela
 AO-BIE,AO,Province,,Bie,Bié
 AO-CAB,AO,Province,,Cabinda,Cabinda
-AO-CCU,AO,ProvinceKuando Kubango,,Cuando Cubango,Cuando Cubango
+AO-CCU,AO,Province,,Cuando Cubango,Cuando Cubango
 AO-CNN,AO,Province,,Cunene,Cunene
-AO-CNO,AO,ProvinceKwanza Norte,,North Cuanza,Cuanza-Norte
-AO-CUS,AO,ProvinceKwanza Sul,,South Cuanza,Cuanza-Sul
+AO-CNO,AO,Province,,North Cuanza,Cuanza-Norte
+AO-CUS,AO,Province,,South Cuanza,Cuanza-Sul
 AO-HUA,AO,Province,,Huambo,Huambo
 AO-HUI,AO,Province,,Huila,Huíla
 AO-LNO,AO,Province,,North Lunda,Lunda-Norte
@@ -488,7 +488,7 @@ BS-CO,BS,District,,Central Abaco,Central Abaco
 BS-CS,BS,District,,Central Andros,Central Andros
 BS-EG,BS,District,,East Grand Bahama,East Grand Bahama
 BS-EX,BS,District,,Exuma,Exuma
-BS-FP,BS,District,,City of Freeport,City of Freeport
+BS-FP,BS,District,,Freeport,Freeport
 BS-GC,BS,District,,Grand Cay,Grand Cay
 BS-HI,BS,District,,Harbour Island,Harbour Island
 BS-HT,BS,District,,Hope Town,Hope Town
@@ -692,40 +692,40 @@ CM-NW,CM,Region,,North-West,Nord-Ouest
 CM-OU,CM,Region,,West,Ouest
 CM-SU,CM,Region,,South,Sud
 CM-SW,CM,Region,,South-West,Sud-Ouest
-CN-AH,CN,Province,,Anhui,安徽省
-CN-BJ,CN,Municipality,,Beijing,北京市
-CN-CQ,CN,Municipality,,Chongqing,重庆市
-CN-FJ,CN,Province,,Fujian,福建省
-CN-GD,CN,Province,,Guangdong,广东省
-CN-GS,CN,Province,,Gansu,甘肃省
-CN-GX,CN,Autonomous Region,,Guangxi,广西壮族自治区
-CN-GZ,CN,Province,,Guizhou,贵州省
-CN-HA,CN,Province,,Henan,河南省
-CN-HB,CN,Province,,Hubei,湖北省
-CN-HE,CN,Province,,Hebei,河北省
-CN-HI,CN,Province,,Hainan,海南省
-CN-HK,CN,Special Administrative Region,,Hong Kong,香港特别行政区
-CN-HL,CN,Province,,Heilongjiang,黑龙江省
-CN-HN,CN,Province,,Hunan,湖南省
-CN-JL,CN,Province,,Jilin,吉林省
-CN-JS,CN,Province,,Jiangsu,江苏省
-CN-JX,CN,Province,,Jiangxi,江西省
-CN-LN,CN,Province,,Liaoning,辽宁省
-CN-MO,CN,Special Administrative Region,,Macao,澳门特别行政区
-CN-NM,CN,Autonomous Region,,Inner Mongolia,内蒙古自治区
-CN-NX,CN,Autonomous Region,,Ningxia,宁夏回族自治区
-CN-QH,CN,Province,,Qinghai,青海省
-CN-SC,CN,Province,,Sichuan,四川省
-CN-SD,CN,Province,,Shandong,山东省
-CN-SH,CN,Municipality,,Shanghai,上海市
-CN-SN,CN,Province,,Shaanxi,陕西省
-CN-SX,CN,Province,,Shanxi,山西省
-CN-TJ,CN,Municipality,,Tianjin,天津市
-CN-TW,CN,Province,,Taiwan,台湾省
-CN-XJ,CN,Autonomous Region,,Xinjiang,新疆维吾尔自治区
-CN-XZ,CN,Autonomous Region,,Tibet,西藏自治区
-CN-YN,CN,Province,,Yunnan,云南省
-CN-ZJ,CN,Province,,Zhejiang,浙江省
+CN-AH,CN,Province,,Anhui,安徽
+CN-BJ,CN,Municipality,,Beijing,北京
+CN-CQ,CN,Municipality,,Chongqing,重庆
+CN-FJ,CN,Province,,Fujian,福建
+CN-GD,CN,Province,,Guangdong,广东
+CN-GS,CN,Province,,Gansu,甘肃
+CN-GX,CN,Autonomous Region,,Guangxi,广西
+CN-GZ,CN,Province,,Guizhou,贵州
+CN-HA,CN,Province,,Henan,河南
+CN-HB,CN,Province,,Hubei,湖北
+CN-HE,CN,Province,,Hebei,河北
+CN-HI,CN,Province,,Hainan,海南
+CN-HK,CN,Special Administrative Region,,Hong Kong,香港
+CN-HL,CN,Province,,Heilongjiang,黑龙江
+CN-HN,CN,Province,,Hunan,湖南
+CN-JL,CN,Province,,Jilin,吉林
+CN-JS,CN,Province,,Jiangsu,江苏
+CN-JX,CN,Province,,Jiangxi,江西
+CN-LN,CN,Province,,Liaoning,辽宁
+CN-MO,CN,Special Administrative Region,,Macao,澳门
+CN-NM,CN,Autonomous Region,,Inner Mongolia,内蒙古
+CN-NX,CN,Autonomous Region,,Ningxia,宁夏
+CN-QH,CN,Province,,Qinghai,青海
+CN-SC,CN,Province,,Sichuan,四川
+CN-SD,CN,Province,,Shandong,山东
+CN-SH,CN,Municipality,,Shanghai,上海
+CN-SN,CN,Province,,Shaanxi,陕西
+CN-SX,CN,Province,,Shanxi,山西
+CN-TJ,CN,Municipality,,Tianjin,天津
+CN-TW,CN,Province,,Taiwan,台湾
+CN-XJ,CN,Autonomous Region,,Xinjiang,新疆
+CN-XZ,CN,Autonomous Region,,Tibet,西藏
+CN-YN,CN,Province,,Yunnan,云南
+CN-ZJ,CN,Province,,Zhejiang,浙江
 CO-AMA,CO,Department,,Amazonia,Amazonas
 CO-ANT,CO,Department,,Antioquia,Antioquia
 CO-ARA,CO,Department,,Arauca,Arauca
@@ -2947,10 +2947,10 @@ MH-ALL,MH,Municipality,MH-L,Ailinglaplap,Ailinglaplap
 MH-ARN,MH,Municipality,MH-T,Arno,Arno
 MH-AUR,MH,Municipality,MH-T,Aur,Aur
 MH-EBO,MH,Municipality,MH-L,Ebon,Ebon
-MH-ENI,MH,Municipality,MH-L,Enewetak & Ujelang,Enewetak & Ujelang
+MH-ENI,MH,Municipality,MH-L,Enewetak Atoll,Enewetak Atoll
 MH-JAB,MH,Municipality,MH-L,Jabat,Jabat
 MH-JAL,MH,Municipality,MH-L,Jaluit,Jaluit
-MH-KIL,MH,Municipality,MH-L,Bikini & Kili,Bikini & Kili
+MH-KIL,MH,Municipality,MH-L,Kili Atoll,Kili Atoll
 MH-KWA,MH,Municipality,MH-L,Kwajalein,Kwajalein
 MH-LAE,MH,Municipality,MH-L,Lae,Lae
 MH-LIB,MH,Municipality,MH-L,Lib,Lib
@@ -3147,14 +3147,14 @@ MT-35,MT,Local Council,,Mtarfa,L-Imtarfa
 MT-36,MT,Local Council,,Munxar,Il-Munxar
 MT-37,MT,Local Council,,Nadur,In-Nadur
 MT-38,MT,Local Council,,Naxxar,In-Naxxar
-MT-39,MT,Local Council,,Paola,Paola or Raħal Ġdid
+MT-39,MT,Local Council,,Paola,Raħal Ġdid
 MT-40,MT,Local Council,,Pembroke,Pembroke
 MT-41,MT,Local Council,,Pietà,Tal-Pietà
 MT-42,MT,Local Council,,Qala,Il-Qala
 MT-43,MT,Local Council,,Qormi,Ħal Qormi
 MT-44,MT,Local Council,,Qrendi,Il-Qrendi
-MT-45,MT,Local Council,,Rabat Gozo,"Ir-Rabat, Għawdex"
-MT-46,MT,Local Council,,Rabat Malta,"Ir-Rabat, Malta"
+MT-45,MT,Local Council,,Rabat Gozo,Ir-Rabat Għawdex
+MT-46,MT,Local Council,,Rabat Malta,Ir-Rabat Malta
 MT-47,MT,Local Council,,Safi,Ħal Safi
 MT-48,MT,Local Council,,Saint Julian's,San Ġiljan
 MT-49,MT,Local Council,,Saint John,San Ġwann
@@ -3248,7 +3248,7 @@ MX-CAM,MX,State,,Campeche,Campeche
 MX-CHH,MX,State,,Chihuahua,Chihuahua
 MX-CHP,MX,State,,Chiapas,Chiapas
 MX-CMX,MX,Federal Entity,,Ciudad de México,Ciudad de México
-MX-COA,MX,StateCoahuila,,Coahuila de Zaragoza,Coahuila de Zaragoza
+MX-COA,MX,State,,Coahuila,Coahuila de Zaragoza
 MX-COL,MX,State,,Colima,Colima
 MX-DUR,MX,State,,Durango,Durango
 MX-GRO,MX,State,,Guerrero,Guerrero
@@ -3256,7 +3256,7 @@ MX-GUA,MX,State,,Guanajuato,Guanajuato
 MX-HID,MX,State,,Hidalgo,Hidalgo
 MX-JAL,MX,State,,Jalisco,Jalisco
 MX-MEX,MX,State,,México,México
-MX-MIC,MX,StateMichoacán,,Michoacán de Ocampo,Michoacán de Ocampo
+MX-MIC,MX,State,,Michoacán,Michoacán de Ocampo
 MX-MOR,MX,State,,Morelos,Morelos
 MX-NAY,MX,State,,Nayarit,Nayarit
 MX-NLE,MX,State,,Nuevo León,Nuevo León
@@ -3270,7 +3270,7 @@ MX-SON,MX,State,,Sonora,Sonora
 MX-TAB,MX,State,,Tabasco,Tabasco
 MX-TAM,MX,State,,Tamaulipas,Tamaulipas
 MX-TLA,MX,State,,Tlaxcala,Tlaxcala
-MX-VER,MX,StateVeracruz,,Veracruz de Ignacio de la Llave,Veracruz de Ignacio de la Llave
+MX-VER,MX,State,,Veracruz,Veracruz de Ignacio de la Llave
 MX-YUC,MX,State,,Yucatán,Yucatán
 MX-ZAC,MX,State,,Zacatecas,Zacatecas
 MY-01,MY,State,,Johor,Johor
@@ -3303,7 +3303,7 @@ MZ-T,MZ,Province,,Tete,Tete
 NA-CA,NA,Region,,Zambezi,Zambezi
 NA-ER,NA,Region,,Erongo,Erongo
 NA-HA,NA,Region,,Hardap,Hardap
-NA-KA,NA,RegionKaras; !Karas,,Karas,Karas
+NA-KA,NA,Region,,Karas,Karas
 NA-KE,NA,Region,,Kavango East,Kavango East
 NA-KH,NA,Region,,Khomas,Khomas
 NA-KU,NA,Region,,Kunene,Kunene
@@ -3418,7 +3418,7 @@ NR-01,NR,District,,Aiwo,Aiwo
 NR-02,NR,District,,Anabar,Anabar
 NR-03,NR,District,,Anetan,Anetan
 NR-04,NR,District,,Anibare,Anibare
-NR-05,NR,DistrictBaiti,,Baitsi,Baitsi
+NR-05,NR,District,,Baitsi,Baitsi
 NR-06,NR,District,,Boe,Boe
 NR-07,NR,District,,Buada,Buada
 NR-08,NR,District,,Denigomodu,Denigomodu
@@ -3618,9 +3618,9 @@ PH-ZAS,PH,Province,PH-09,Zamboanga del Sur,Timog Sambuwangga
 PH-ZMB,PH,Province,PH-03,Zambales,Sambales
 PH-ZSI,PH,Province,PH-09,Zamboanga Sibugay,Sambuwangga Sibugay
 PK-BA,PK,Province,,Balochistan,بلوچستان
-PK-GB,PK,Pakistan Administered Area,,Gilgit-Baltistan,گلگت بلتستان
+PK-GB,PK,Administered Area,,Gilgit-Baltistan,گلگت بلتستان
 PK-IS,PK,Federal Capital Territory,,Islamabad,وفاقی دارالحکومت
-PK-JK,PK,Pakistan Administered Area,,Azad Jammu and Kashmir,آزاد جموں و کشمیر
+PK-JK,PK,Administered Area,,Azad Jammu and Kashmir,آزاد جموں و کشمیر
 PK-KP,PK,Province,,Khyber Pakhtunkhwa,خیبر پختونخوا
 PK-PB,PK,Province,,Punjab,پنجاب
 PK-SD,PK,Province,,Sindh,سِنْدھ
@@ -3692,15 +3692,15 @@ PW-227,PW,State,,Ngeremlengui,Ngeremlengui
 PW-228,PW,State,,Ngiwal,Ngiwal
 PW-350,PW,State,,Peleliu,Peleliu
 PW-370,PW,State,,Sonsorol,Sonsorol
-PY-1,PY,Department,,Concepcion,oncepción
-PY-2,PY,Department,,Saint Peter,an Pedro
-PY-3,PY,Department,,Cordillera,ordillera
-PY-4,PY,Department,,Guaira,uairá
-PY-5,PY,Department,,Caaguazu,aaguazú
-PY-6,PY,Department,,Caazapa,aazapá
-PY-7,PY,Department,,Itapua,tapúa
-PY-8,PY,Department,,Misiones,isiones
-PY-9,PY,Department,,Paraguari,araguarí
+PY-1,PY,Department,,Concepcion,Concepción
+PY-2,PY,Department,,Saint Peter,San Pedro
+PY-3,PY,Department,,Cordillera,Cordillera
+PY-4,PY,Department,,Guaira,Guairá
+PY-5,PY,Department,,Caaguazu,Caaguazú
+PY-6,PY,Department,,Caazapa,Caazapá
+PY-7,PY,Department,,Itapua,Itapúa
+PY-8,PY,Department,,Misiones,Misiones
+PY-9,PY,Department,,Paraguari,Paraguarí
 PY-10,PY,Department,,Upper Parana,Alto Paraná
 PY-11,PY,Department,,Central,Central
 PY-12,PY,Department,,Neembucu,Ñeembucú
@@ -3875,7 +3875,7 @@ RU-YAN,RU,Autonomous District,,Yamalia,Ямало-Ненецкий автоно�
 RU-YAR,RU,Administrative Region,,Yaroslavl,Ярославская область
 RU-YEV,RU,Autonomous Region,,Jewish Autonomous Oblast,Еврейская автономная область
 RU-ZAB,RU,Administrative Territory,,Transbaikalia,Забайкальский край
-RW-01,RW,City,,City of Kigali,City of Kigali
+RW-01,RW,City,,Kigali,Kigali
 RW-02,RW,Province,,Eastern,Eastern
 RW-03,RW,Province,,Northern,Northern
 RW-04,RW,Province,,Western,Western
@@ -3969,7 +3969,7 @@ SE-W,SE,County,,Dalarna,Dalarnas län
 SE-X,SE,County,,Gävleborg,Gävleborgs län
 SE-Y,SE,County,,Western Northland,Västernorrlands län
 SE-Z,SE,County,,Jämtland,Jämtlands län
-SG-01,SG,District,,Central Singapore,Central Singapore
+SG-01,SG,District,,Central,Central
 SG-02,SG,District,,North East,North East
 SG-03,SG,District,,North West,North West
 SG-04,SG,District,,South East,South East
@@ -4016,7 +4016,7 @@ SI-036,SI,Municipality,,Idrija,Idrija
 SI-037,SI,Municipality,,Ig,Ig
 SI-038,SI,Municipality,,Ilirska Bistrica,Ilirska Bistrica
 SI-039,SI,Municipality,,Ivančna Gorica,Ivančna Gorica
-SI-040,SI,MunicipalityIsola,,Izola,Izola
+SI-040,SI,Municipality,,Izola,Izola
 SI-041,SI,Municipality,,Jesenice,Jesenice
 SI-042,SI,Municipality,,Juršinci,Juršinci
 SI-043,SI,Municipality,,Kamnik,Kamnik
@@ -4026,7 +4026,7 @@ SI-046,SI,Municipality,,Kobarid,Kobarid
 SI-047,SI,Municipality,,Kobilje,Kobilje
 SI-048,SI,Municipality,,Kočevje,Kočevje
 SI-049,SI,Municipality,,Komen,Komen
-SI-050,SI,Urban MunicipalityCapodistria,,Koper,Koper
+SI-050,SI,Urban Municipality,,Koper,Koper
 SI-051,SI,Municipality,,Kozje,Kozje
 SI-052,SI,Urban Municipality,,Kranj,Kranj
 SI-053,SI,Municipality,,Kranjska Gora,Kranjska Gora
@@ -4035,7 +4035,7 @@ SI-055,SI,Municipality,,Kungota,Kungota
 SI-056,SI,Municipality,,Kuzma,Kuzma
 SI-057,SI,Municipality,,Laško,Laško
 SI-058,SI,Municipality,,Lenart,Lenart
-SI-059,SI,MunicipalityLendva,,Lendava,Lendava
+SI-059,SI,Municipality,,Lendava,Lendava
 SI-060,SI,Municipality,,Litija,Litija
 SI-061,SI,Urban Municipality,,Ljubljana,Ljubljana
 SI-062,SI,Municipality,,Ljubno,Ljubno
@@ -4066,7 +4066,7 @@ SI-086,SI,Municipality,,Odranci,Odranci
 SI-087,SI,Municipality,,Ormož,Ormož
 SI-088,SI,Municipality,,Osilnica,Osilnica
 SI-089,SI,Municipality,,Pesnica,Pesnica
-SI-090,SI,MunicipalityPirano,,Piran,Piran
+SI-090,SI,Municipality,,Piran,Piran
 SI-091,SI,Municipality,,Pivka,Pivka
 SI-092,SI,Municipality,,Podčetrtek,Podčetrtek
 SI-093,SI,Municipality,,Podvelka,Podvelka
@@ -4131,12 +4131,12 @@ SI-152,SI,Municipality,,Cankova,Cankova
 SI-153,SI,Municipality,,Cerkvenjak,Cerkvenjak
 SI-154,SI,Municipality,,Dobje,Dobje
 SI-155,SI,Municipality,,Dobrna,Dobrna
-SI-156,SI,MunicipalityDobronak,,Dobrovnik,Dobrovnik
+SI-156,SI,Municipality,,Dobrovnik,Dobrovnik
 SI-157,SI,Municipality,,Dolenjske Toplice,Dolenjske Toplice
 SI-158,SI,Municipality,,Grad,Grad
 SI-159,SI,Municipality,,Hajdina,Hajdina
 SI-160,SI,Municipality,,Hoče-Slivnica,Hoče-Slivnica
-SI-161,SI,MunicipalityHodos,,Hodoš,Hodoš
+SI-161,SI,Municipality,,Hodoš,Hodoš
 SI-162,SI,Municipality,,Horjul,Horjul
 SI-163,SI,Municipality,,Jezersko,Jezersko
 SI-164,SI,Municipality,,Komenda,Komenda
@@ -4208,7 +4208,7 @@ SM-03,SM,Municipality,,Domagnano,Domagnano
 SM-04,SM,Municipality,,Faetano,Faetano
 SM-05,SM,Municipality,,Fiorentino,Fiorentino
 SM-06,SM,Municipality,,Borgo Maggiore,Borgo Maggiore
-SM-07,SM,MunicipalitySan Marino,,Città di San Marino,Città di San Marino
+SM-07,SM,Municipality,,San Marino,Città di San Marino
 SM-08,SM,Municipality,,Montegiardino,Montegiardino
 SM-09,SM,Municipality,,Serravalle,Serravalle
 SN-DB,SN,Region,,Diourbel,Diourbel
@@ -4456,7 +4456,7 @@ TN-73,TN,Governorate,,Kébili,ڨبلي
 TN-81,TN,Governorate,,Gabès,ڨابس
 TN-82,TN,Governorate,,Médenine,مدنين
 TN-83,TN,Governorate,,Tataouine,تطاوين
-TO-01,TO,Division,,'Eua,'Eua
+TO-01,TO,Division,,"'Eua","'Eua"
 TO-02,TO,Division,,Ha'apai,Ha'apai
 TO-03,TO,Division,,Niuas,Niuas
 TO-04,TO,Division,,Tongatapu,Tongatapu
@@ -4618,33 +4618,33 @@ TZ-28,TZ,Region,,Katavi,Katavi
 TZ-29,TZ,Region,,Njombe,Njombe
 TZ-30,TZ,Region,,Simiyu,Simiyu
 TZ-31,TZ,Region,,Songwe,Songwe
-UA-05,UA,Region,,Вінницька область,Vinnytsia
-UA-07,UA,Region,,Волинська область,Volyn
-UA-09,UA,Region,,Луганська область,Luhansk
-UA-12,UA,Region,,Дніпропетровська область,Dnipropetrovsk
-UA-14,UA,Region,,Донецька область,Donetsk
-UA-18,UA,Region,,Житомирська область,Zhytomyr
-UA-21,UA,Region,,Закарпатська область,Transcarpathia
-UA-23,UA,Region,,Запорізька область,Zaporizhzhia
-UA-26,UA,Region,,Івано-Франківська область,Ivano-Frankivsk
-UA-30,UA,City,,Київ,Kyiv
-UA-32,UA,Region,,Київська область,Kyiv
-UA-35,UA,Region,,Кіровоградська область,Kirovohrad
-UA-40,UA,City,,Севастополь,Sevastopol
-UA-43,UA,Republic,,Автономна Республіка Крим,Crimea
-UA-46,UA,Region,,Львівська область,Lviv
-UA-48,UA,Region,,Миколаївська область,Mykolaiv
-UA-51,UA,Region,,Одеська область,Odesa
-UA-53,UA,Region,,Полтавська область,Poltava
-UA-56,UA,Region,,Рівненська область,Rivne
-UA-59,UA,Region,,Сумська область,Sumy
-UA-61,UA,Region,,Тернопільська область,Ternopil
-UA-63,UA,Region,,Харківська область,Kharkiv
-UA-65,UA,Region,,Херсонська область,Kherson
-UA-68,UA,Region,,Хмельницька область,Khmelnytskyi
-UA-71,UA,Region,,Черкаська область,Cherkasy
-UA-74,UA,Region,,Чернігівська область,Chernihiv
-UA-77,UA,Region,,Чернівецька область,Chernivtsi
+UA-05,UA,Region,,Vinnytsia,Вінницька область
+UA-07,UA,Region,,Volyn,Волинська область
+UA-09,UA,Region,,Luhansk,Луганська область
+UA-12,UA,Region,,Dnipropetrovsk,Дніпропетровська область
+UA-14,UA,Region,,Donetsk,Донецька область
+UA-18,UA,Region,,Zhytomyr,Житомирська область
+UA-21,UA,Region,,Transcarpathia,Закарпатська область
+UA-23,UA,Region,,Zaporizhzhia,Запорізька область
+UA-26,UA,Region,,Ivano-Frankivsk,Івано-Франківська область
+UA-30,UA,City,,Kyiv,Київ
+UA-32,UA,Region,,Kyiv Oblast,Київська область
+UA-35,UA,Region,,Kirovohrad,Кіровоградська область
+UA-40,UA,City,,Sevastopol,Севастополь
+UA-43,UA,Republic,,Crimea,Автономна Республіка Крим
+UA-46,UA,Region,,Lviv,Львівська область
+UA-48,UA,Region,,Mykolaiv,Миколаївська область
+UA-51,UA,Region,,Odesa,Одеська область
+UA-53,UA,Region,,Poltava,Полтавська область
+UA-56,UA,Region,,Rivne,Рівненська область
+UA-59,UA,Region,,Sumy,Сумська область
+UA-61,UA,Region,,Ternopil,Тернопільська область
+UA-63,UA,Region,,Kharkiv,Харківська область
+UA-65,UA,Region,,Kherson,Херсонська область
+UA-68,UA,Region,,Khmelnytskyi,Хмельницька область
+UA-71,UA,Region,,Cherkasy,Черкаська область
+UA-74,UA,Region,,Chernihiv,Чернігівська область
+UA-77,UA,Region,,Chernivtsi,Чернівецька область
 UG-C,UG,Geographical Region,,Central,Central
 UG-E,UG,Geographical Region,,Eastern,Eastern
 UG-N,UG,Geographical Region,,Northern,Northern
@@ -4784,15 +4784,15 @@ UG-432,UG,District,UG-W,Kikuube,Kikuube
 UG-433,UG,District,UG-W,Kazo,Kazo
 UG-434,UG,District,UG-W,Kitagwenda,Kitagwenda
 UG-435,UG,District,UG-W,Rwampara,Rwampara
-UM-67,UM,"Islands, Groups of Islands",,Johnston Atoll,Johnston Atoll
-UM-71,UM,"Islands, Groups of Islands",,Midway Islands,Midway Islands
-UM-76,UM,"Islands, Groups of Islands",,Navassa Island,Navassa Island
-UM-79,UM,"Islands, Groups of Islands",,Wake Island,Wake Island
-UM-81,UM,"Islands, Groups of Islands",,Baker Island,Baker Island
-UM-84,UM,"Islands, Groups of Islands",,Howland Island,Howland Island
-UM-86,UM,"Islands, Groups of Islands",,Jarvis Island,Jarvis Island
-UM-89,UM,"Islands, Groups of Islands",,Kingman Reef,Kingman Reef
-UM-95,UM,"Islands, Groups of Islands",,Palmyra Atoll,Palmyra Atoll
+UM-67,UM,Islands,,Johnston Atoll,Johnston Atoll
+UM-71,UM,Islands,,Midway Islands,Midway Islands
+UM-76,UM,Islands,,Navassa Island,Navassa Island
+UM-79,UM,Islands,,Wake Island,Wake Island
+UM-81,UM,Islands,,Baker Island,Baker Island
+UM-84,UM,Islands,,Howland Island,Howland Island
+UM-86,UM,Islands,,Jarvis Island,Jarvis Island
+UM-89,UM,Islands,,Kingman Reef,Kingman Reef
+UM-95,UM,Islands,,Palmyra Atoll,Palmyra Atoll
 US-AK,US,State,,Alaska,Alaska
 US-AL,US,State,,Alabama,Alabama
 US-AR,US,State,,Arkansas,Arkansas
@@ -4914,69 +4914,69 @@ VE-W,VE,Federal Dependency,,Federal Dependencies,Dependencias Federales
 VE-X,VE,State,,La Guaira,La Guaira
 VE-Y,VE,State,,Amacuro Delta,Delta Amacuro
 VE-Z,VE,State,,Amazonia,Amazonas
-VN-01,VN,Province,,Lai Châu,Lai Châu
-VN-02,VN,Province,,Lào Cai,Lào Cai
-VN-03,VN,Province,,Hà Giang,Hà Giang
-VN-04,VN,Province,,Cao Bằng,Cao Bằng
-VN-05,VN,Province,,Sơn La,Sơn La
-VN-06,VN,Province,,Yên Bái,Yên Bái
-VN-07,VN,Province,,Tuyên Quang,Tuyên Quang
-VN-09,VN,Province,,Lạng Sơn,Lạng Sơn
-VN-13,VN,Province,,Quảng Ninh,Quảng Ninh
-VN-14,VN,Province,,Hòa Bình,Hòa Bình
-VN-18,VN,Province,,Ninh Bình,Ninh Bình
-VN-20,VN,Province,,Thái Bình,Thái Bình
-VN-21,VN,Province,,Thanh Hóa,Thanh Hóa
-VN-22,VN,Province,,Nghệ An,Nghệ An
-VN-23,VN,Province,,Hà Tĩnh,Hà Tĩnh
-VN-24,VN,Province,,Quảng Bình,Quảng Bình
-VN-25,VN,Province,,Quảng Trị,Quảng Trị
-VN-26,VN,Province,,Thừa Thiên-Huế,Thừa Thiên-Huế
-VN-27,VN,Province,,Quảng Nam,Quảng Nam
+VN-01,VN,Province,,Lai Chau,Lai Châu
+VN-02,VN,Province,,Lao Cai,Lào Cai
+VN-03,VN,Province,,Ha Giang,Hà Giang
+VN-04,VN,Province,,Cao Bang,Cao Bằng
+VN-05,VN,Province,,Son La,Sơn La
+VN-06,VN,Province,,Yen Bai,Yên Bái
+VN-07,VN,Province,,Tuyen Quang,Tuyên Quang
+VN-09,VN,Province,,Lang Son,Lạng Sơn
+VN-13,VN,Province,,Quang Ninh,Quảng Ninh
+VN-14,VN,Province,,Hoa Binh,Hòa Bình
+VN-18,VN,Province,,Ninh Binh,Ninh Bình
+VN-20,VN,Province,,Thai Binh,Thái Bình
+VN-21,VN,Province,,Thanh Hoa,Thanh Hóa
+VN-22,VN,Province,,Nghe an,Nghệ An
+VN-23,VN,Province,,Ha Tinh,Hà Tĩnh
+VN-24,VN,Province,,Quang Binh,Quảng Bình
+VN-25,VN,Province,,Quang Tri,Quảng Trị
+VN-26,VN,Province,,Thua Thien-Hue,Thừa Thiên-Huế
+VN-27,VN,Province,,Quang Nam,Quảng Nam
 VN-28,VN,Province,,Kon Tum,Kon Tum
-VN-29,VN,Province,,Quảng Ngãi,Quảng Ngãi
+VN-29,VN,Province,,Quang Ngai,Quảng Ngãi
 VN-30,VN,Province,,Gia Lai,Gia Lai
-VN-31,VN,Province,,Bình Định,Bình Định
-VN-32,VN,Province,,Phú Yên,Phú Yên
-VN-33,VN,Province,,Đắk Lắk,Đắk Lắk
-VN-34,VN,Province,,Khánh Hòa,Khánh Hòa
-VN-35,VN,Province,,Lâm Đồng,Lâm Đồng
-VN-36,VN,Province,,Ninh Thuận,Ninh Thuận
-VN-37,VN,Province,,Tây Ninh,Tây Ninh
-VN-39,VN,Province,,Đồng Nai,Đồng Nai
-VN-40,VN,Province,,Bình Thuận,Bình Thuận
-VN-41,VN,Province,,Long An,Long An
-VN-43,VN,Province,,Bà Rịa - Vũng Tàu,Bà Rịa - Vũng Tàu
-VN-44,VN,Province,,An Giang,An Giang
-VN-45,VN,Province,,Đồng Tháp,Đồng Tháp
-VN-46,VN,Province,,Tiền Giang,Tiền Giang
-VN-47,VN,Province,,Kiến Giang,Kiến Giang
-VN-49,VN,Province,,Vĩnh Long,Vĩnh Long
-VN-50,VN,Province,,Bến Tre,Bến Tre
-VN-51,VN,Province,,Trà Vinh,Trà Vinh
-VN-52,VN,Province,,Sóc Trăng,Sóc Trăng
-VN-53,VN,Province,,Bắc Kạn,Bắc Kạn
-VN-54,VN,Province,,Bắc Giang,Bắc Giang
-VN-55,VN,Province,,Bạc Liêu,Bạc Liêu
-VN-56,VN,Province,,Bắc Ninh,Bắc Ninh
-VN-57,VN,Province,,Bình Dương,Bình Dương
-VN-58,VN,Province,,Bình Phước,Bình Phước
-VN-59,VN,Province,,Cà Mau,Cà Mau
-VN-61,VN,Province,,Hải Dương,Hải Dương
-VN-63,VN,Province,,Hà Nam,Hà Nam
-VN-66,VN,Province,,Hưng Yên,Hưng Yên
-VN-67,VN,Province,,Nam Định,Nam Định
-VN-68,VN,Province,,Phú Thọ,Phú Thọ
-VN-69,VN,Province,,Thái Nguyên,Thái Nguyên
-VN-70,VN,Province,,Vĩnh Phúc,Vĩnh Phúc
-VN-71,VN,Province,,Điện Biên,Điện Biên
-VN-72,VN,Province,,Đắk Nông,Đắk Nông
-VN-73,VN,Province,,Hậu Giang,Hậu Giang
-VN-CT,VN,Municipality,,Cần Thơ,Cần Thơ
-VN-DN,VN,Municipality,,Đà Nẵng,Đà Nẵng
-VN-HN,VN,Municipality,,Hà Nội,Hà Nội
-VN-HP,VN,Municipality,,Hải Phòng,Hải Phòng
-VN-SG,VN,MunicipalitySai Gon,,Hồ Chí Minh,Hồ Chí Minh
+VN-31,VN,Province,,Binh Dinh,Bình Định
+VN-32,VN,Province,,Phu Yen,Phú Yên
+VN-33,VN,Province,,Dak Lak,Đắk Lắk
+VN-34,VN,Province,,Khanh Hoa,Khánh Hòa
+VN-35,VN,Province,,Lam Dong,Lâm Đồng
+VN-36,VN,Province,,Ninh Thuan,Ninh Thuận
+VN-37,VN,Province,,Tay Ninh,Tây Ninh
+VN-39,VN,Province,,Dong Nai,Đồng Nai
+VN-40,VN,Province,,Binh Thuan,Bình Thuận
+VN-41,VN,Province,,Long an,Long An
+VN-43,VN,Province,,Ba Ria - Vung Tau,Bà Rịa - Vũng Tàu
+VN-44,VN,Province,,an Giang,An Giang
+VN-45,VN,Province,,Dong Thap,Đồng Tháp
+VN-46,VN,Province,,Tien Giang,Tiền Giang
+VN-47,VN,Province,,Kien Giang,Kiến Giang
+VN-49,VN,Province,,Vinh Long,Vĩnh Long
+VN-50,VN,Province,,Ben Tre,Bến Tre
+VN-51,VN,Province,,Tra Vinh,Trà Vinh
+VN-52,VN,Province,,Soc Trang,Sóc Trăng
+VN-53,VN,Province,,Bac Kan,Bắc Kạn
+VN-54,VN,Province,,Bac Giang,Bắc Giang
+VN-55,VN,Province,,Bac Lieu,Bạc Liêu
+VN-56,VN,Province,,Bac Ninh,Bắc Ninh
+VN-57,VN,Province,,Binh Duong,Bình Dương
+VN-58,VN,Province,,Binh Phuoc,Bình Phước
+VN-59,VN,Province,,Ca Mau,Cà Mau
+VN-61,VN,Province,,Hai Duong,Hải Dương
+VN-63,VN,Province,,Ha Nam,Hà Nam
+VN-66,VN,Province,,Hung Yen,Hưng Yên
+VN-67,VN,Province,,Nam Dinh,Nam Định
+VN-68,VN,Province,,Phu Tho,Phú Thọ
+VN-69,VN,Province,,Thai Nguyen,Thái Nguyên
+VN-70,VN,Province,,Vinh Phuc,Vĩnh Phúc
+VN-71,VN,Province,,Dien Bien,Điện Biên
+VN-72,VN,Province,,Dak Nong,Đắk Nông
+VN-73,VN,Province,,Hau Giang,Hậu Giang
+VN-CT,VN,Municipality,,Can Tho,Cần Thơ
+VN-DN,VN,Municipality,,Da Nang,Đà Nẵng
+VN-HN,VN,Municipality,,Ha Noi,Hà Nội
+VN-HP,VN,Municipality,,Hai Phong,Hải Phòng
+VN-SG,VN,Municipality,,Ho Chi Minh,Hồ Chí Minh
 VU-MAP,VU,Province,,Malampa,Malampa
 VU-PAM,VU,Province,,Pénama,Pénama
 VU-SAM,VU,Province,,Sanma,Sanma
