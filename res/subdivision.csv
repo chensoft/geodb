@@ -5,7 +5,7 @@ AD-04,AD,Parish,,La Massana,La Massana
 AD-05,AD,Parish,,Ordino,Ordino
 AD-06,AD,Parish,,Sant Julià de Lòria,Sant Julià de Lòria
 AD-07,AD,Parish,,Andorra la Vella,Andorra la Vella
-AD-08,AD,Parish,,Escaldes-Engordany,Escaldes-Engordany
+AD-08,AD,Parish,,Les Escaldes,Escaldes-Engordany
 AE-AJ,AE,Emirate,,Ajman,عجمانّ
 AE-AZ,AE,Emirate,,Abu Dhabi,أبو ظبي
 AE-DU,AE,Emirate,,Dubai,دبي
@@ -22,7 +22,7 @@ AF-DAY,AF,Province,,Daykundi,دایکندی
 AF-FRA,AF,Province,,Farah,فراه
 AF-FYB,AF,Province,,Faryab,فاریاب
 AF-GHA,AF,Province,,Ghazni,غزني
-AF-GHO,AF,Province,,Ghōr,غور
+AF-GHO,AF,Province,,Ghor,غور
 AF-HEL,AF,Province,,Helmand,هلمند
 AF-HER,AF,Province,,Herat,هرات
 AF-JOW,AF,Province,,Jowzjan,جوزجان
@@ -97,8 +97,8 @@ AO-NAM,AO,Province,,Namibe,Namibe
 AO-UIG,AO,Province,,Uige,Uíge
 AO-ZAI,AO,Province,,Zaire,Zaire
 AR-A,AR,Province,,Salta,Salta
-AR-B,AR,Province,,Buenos Aires,Buenos Aires
-AR-C,AR,City,,Ciudad Autónoma de Buenos Aires,Ciudad Autónoma de Buenos Aires
+AR-B,AR,Province,,Buenos Aires Province,Provincia de Buenos Aires
+AR-C,AR,City,,Buenos Aires,Buenos Aires
 AR-D,AR,Province,,San Luis,San Luis
 AR-E,AR,Province,,Entre Ríos,Entre Ríos
 AR-F,AR,Province,,La Rioja,La Rioja
@@ -167,7 +167,7 @@ AZ-ISM,AZ,Rayon,,Ismayilli,İsmayıllı
 AZ-KAL,AZ,Rayon,,Kalbajar,Kəlbəcər
 AZ-KAN,AZ,Rayon,AZ-NX,Kangarli,Kǝngǝrli
 AZ-KUR,AZ,Rayon,,Kurdamir,Kürdəmir
-AZ-LA,AZ,Municipality,,Lankaran City,Lənkəran
+AZ-LA,AZ,Municipality,,Lankaran,Lənkəran
 AZ-LAC,AZ,Rayon,,Lachin,Laçın
 AZ-LAN,AZ,Rayon,,Lankaran,Lənkəran
 AZ-LER,AZ,Rayon,,Lerik,Lerik
@@ -175,7 +175,7 @@ AZ-MAS,AZ,Rayon,,Masally,Masallı
 AZ-MI,AZ,Municipality,,Mingachevir,Mingəçevir
 AZ-NA,AZ,Municipality,,Naftalan,Naftalan
 AZ-NEF,AZ,Rayon,,Neftchala,Neftçala
-AZ-NV,AZ,Municipality,AZ-NX,Nakhchivan City,Naxçıvan
+AZ-NV,AZ,Municipality,AZ-NX,Nakhchivan,Naxçıvan
 AZ-OGU,AZ,Rayon,,Oghuz,Oğuz
 AZ-ORD,AZ,Rayon,AZ-NX,Ordubad,Ordubad
 AZ-QAB,AZ,Rayon,,Gabala,Qəbələ
@@ -185,7 +185,7 @@ AZ-QBA,AZ,Rayon,,Guba,Quba
 AZ-QBI,AZ,Rayon,,Gubadlı,Qubadlı
 AZ-QOB,AZ,Rayon,,Gobustan,Qobustan
 AZ-QUS,AZ,Rayon,,Gusar,Qusar
-AZ-SA,AZ,Municipality,,Shaki City,Şəki
+AZ-SA,AZ,Municipality,,Shaki,Şəki
 AZ-SAB,AZ,Rayon,,Sabirabad,Sabirabad
 AZ-SAD,AZ,Rayon,AZ-NX,Sadarak,Sədərək
 AZ-SAH,AZ,Rayon,AZ-NX,Shahbuz,Şahbuz
@@ -210,13 +210,13 @@ AZ-XCI,AZ,Rayon,,Khojaly,Xocalı
 AZ-XIZ,AZ,Rayon,,Khizi,Xızı
 AZ-XVD,AZ,Rayon,,Khojavend,Xocavənd
 AZ-YAR,AZ,Rayon,,Yardimli,Yardımlı
-AZ-YE,AZ,Municipality,,Yevlakh City,Yevlax
+AZ-YE,AZ,Municipality,,Yevlakh,Yevlax
 AZ-YEV,AZ,Rayon,,Yevlakh,Yevlax
 AZ-ZAN,AZ,Rayon,,Zangilan,Zəngilan
 AZ-ZAQ,AZ,Rayon,,Zagatala,Zaqatala
 AZ-ZAR,AZ,Rayon,,Zardab,Zərdab
 BA-BIH,BA,Entity,,Federation of Bosnia and Herzegovina,Federacija Bosne i Hercegovine
-BA-BRC,BA,District with Special Status,,Brčko District,Brčko distrikt
+BA-BRC,BA,District,,Brčko,Brčko
 BA-SRP,BA,Entity,,Republika Srpska,Republika Srpska
 BB-01,BB,Parish,,Christ Church,Christ Church
 BB-02,BB,Parish,,Saint Andrew,Saint Andrew
@@ -327,28 +327,28 @@ BF-10,BF,Region,,Nord,Nord
 BF-11,BF,Region,,Plateau-Central,Plateau-Central
 BF-12,BF,Region,,Sahel,Sahel
 BF-13,BF,Region,,Sud-Ouest,Sud-Ouest
-BF-BAL,BF,Province,BF-01,Balé,Balé
+BF-BAL,BF,Province,BF-01,Bale,Balé
 BF-BAM,BF,Province,BF-05,Bam,Bam
 BF-BAN,BF,Province,BF-01,Banwa,Banwa
-BF-BAZ,BF,Province,BF-07,Bazèga,Bazèga
+BF-BAZ,BF,Province,BF-07,Bazega,Bazèga
 BF-BGR,BF,Province,BF-13,Bougouriba,Bougouriba
 BF-BLG,BF,Province,BF-04,Boulgou,Boulgou
-BF-BLK,BF,Province,BF-06,Boulkiemdé,Boulkiemdé
-BF-COM,BF,Province,BF-02,Comoé,Comoé
+BF-BLK,BF,Province,BF-06,Boulkiemde,Boulkiemdé
+BF-COM,BF,Province,BF-02,Comoe,Comoé
 BF-GAN,BF,Province,BF-11,Ganzourgou,Ganzourgou
 BF-GNA,BF,Province,BF-08,Gnagna,Gnagna
 BF-GOU,BF,Province,BF-08,Gourma,Gourma
 BF-HOU,BF,Province,BF-09,Houet,Houet
 BF-IOB,BF,Province,BF-13,Ioba,Ioba
 BF-KAD,BF,Province,BF-03,Kadiogo,Kadiogo
-BF-KEN,BF,Province,BF-09,Kénédougou,Kénédougou
+BF-KEN,BF,Province,BF-09,Kenedougou,Kénédougou
 BF-KMD,BF,Province,BF-08,Komondjari,Komondjari
 BF-KMP,BF,Province,BF-08,Kompienga,Kompienga
 BF-KOP,BF,Province,BF-04,Kossi,Kossi
-BF-KOS,BF,Province,BF-01,Koulpélogo,Koulpélogo
+BF-KOS,BF,Province,BF-01,Koulpelogo,Koulpélogo
 BF-KOT,BF,Province,BF-04,Kouritenga,Kouritenga
-BF-KOW,BF,Province,BF-11,Kourwéogo,Kourwéogo
-BF-LER,BF,Province,BF-02,Léraba,Léraba
+BF-KOW,BF,Province,BF-11,Kourweogo,Kourwéogo
+BF-LER,BF,Province,BF-02,Leraba,Léraba
 BF-LOR,BF,Province,BF-10,Loroum,Loroum
 BF-MOU,BF,Province,BF-01,Mouhoun,Mouhoun
 BF-NAM,BF,Province,BF-05,Nahouri,Nahouri
@@ -357,11 +357,11 @@ BF-NAY,BF,Province,BF-01,Nayala,Nayala
 BF-NOU,BF,Province,BF-13,Noumbiel,Noumbiel
 BF-OUB,BF,Province,BF-11,Oubritenga,Oubritenga
 BF-OUD,BF,Province,BF-12,Oudalan,Oudalan
-BF-PAS,BF,Province,BF-10,Passoré,Passoré
+BF-PAS,BF,Province,BF-10,Passore,Passoré
 BF-PON,BF,Province,BF-13,Poni,Poni
-BF-SEN,BF,Province,BF-12,Sanguié,Sanguié
+BF-SEN,BF,Province,BF-12,Sanguie,Sanguié
 BF-SIS,BF,Province,BF-06,Sanmatenga,Sanmatenga
-BF-SMT,BF,Province,BF-05,Séno,Séno
+BF-SMT,BF,Province,BF-05,Seno,Séno
 BF-SNG,BF,Province,BF-06,Sissili,Sissili
 BF-SOM,BF,Province,BF-12,Soum,Soum
 BF-SOR,BF,Province,BF-01,Sourou,Sourou
@@ -371,7 +371,7 @@ BF-YAG,BF,Province,BF-12,Yagha,Yagha
 BF-YAT,BF,Province,BF-10,Yatenga,Yatenga
 BF-ZIR,BF,Province,BF-06,Ziro,Ziro
 BF-ZON,BF,Province,BF-10,Zondoma,Zondoma
-BF-ZOU,BF,Province,BF-07,Zoundwéogo,Zoundwéogo
+BF-ZOU,BF,Province,BF-07,Zoundweogo,Zoundwéogo
 BG-01,BG,District,,Blagoevgrad,Благоевград
 BG-02,BG,District,,Burgas,Бургас
 BG-03,BG,District,,Varna,Варна
@@ -456,7 +456,7 @@ BR-AM,BR,State,,Amazonas,Amazonas
 BR-AP,BR,State,,Amapá,Amapá
 BR-BA,BR,State,,Bahia,Bahia
 BR-CE,BR,State,,Ceará,Ceará
-BR-DF,BR,Federal District,,Distrito Federal,Distrito Federal
+BR-DF,BR,Federal District,,Federal District,Distrito Federal
 BR-ES,BR,State,,Espírito Santo,Espírito Santo
 BR-GO,BR,State,,Goiás,Goiás
 BR-MA,BR,State,,Maranhão,Maranhão
@@ -545,13 +545,13 @@ BW-SE,BW,District,,South East,South East
 BW-SO,BW,District,,Southern,Southern
 BW-SP,BW,Town,,Selibe Phikwe,Selibe Phikwe
 BW-ST,BW,Town,,Sowa Town,Sowa Town
-BY-BR,BY,Oblast,,Брэсцкая вобласць,Brest
-BY-HM,BY,City,,Горад Мінск,Minsk City
-BY-HO,BY,Oblast,,Гомельская вобласць,Gomel
-BY-HR,BY,Oblast,,Гродзенская вобласць,Grodno
-BY-MA,BY,Oblast,,Магілёўская вобласць,Mogilev
-BY-MI,BY,Oblast,,Мінская вобласць,Minsk
-BY-VI,BY,Oblast,,Віцебская вобласць,Vitebsk
+BY-BR,BY,Oblast,,Brest,Брэст
+BY-HM,BY,City,,Minsk,Мінск
+BY-HO,BY,Oblast,,Homieĺ,Гомель
+BY-HR,BY,Oblast,,Hrodna,Гродна
+BY-MA,BY,Oblast,,Mogilev,Магілёў
+BY-MI,BY,Oblast,,Minsk Region,Мінская вобласць
+BY-VI,BY,Oblast,,Vitebsk,Віцебск
 BZ-BZ,BZ,District,,Belize,Belize
 BZ-CY,BZ,District,,Cayo,Cayo
 BZ-CZL,BZ,District,,Corozal,Corozal
@@ -633,15 +633,15 @@ CH-BE,CH,Canton,,Bern,Bern
 CH-BL,CH,Canton,,Basel-Landschaft,Basel-Landschaft
 CH-BS,CH,Canton,,Basel-Stadt,Basel-Stadt
 CH-FR,CH,Canton,,Fribourg,Fribourg
-CH-GE,CH,Canton,,Genève,Genève
+CH-GE,CH,Canton,,Geneva,Genève
 CH-GL,CH,Canton,,Glarus,Glarus
-CH-GR,CH,Canton,,Graubünden,Graubünden
+CH-GR,CH,Canton,,Grisons,Graubünden
 CH-JU,CH,Canton,,Jura,Jura
 CH-LU,CH,Canton,,Luzern,Luzern
 CH-NE,CH,Canton,,Neuchâtel,Neuchâtel
 CH-NW,CH,Canton,,Nidwalden,Nidwalden
 CH-OW,CH,Canton,,Obwalden,Obwalden
-CH-SG,CH,Canton,,Sankt Gallen,Sankt Gallen
+CH-SG,CH,Canton,,St Gallen,St Gallen
 CH-SH,CH,Canton,,Schaffhausen,Schaffhausen
 CH-SO,CH,Canton,,Solothurn,Solothurn
 CH-SZ,CH,Canton,,Schwyz,Schwyz
@@ -740,7 +740,7 @@ CO-CES,CO,Department,,Cesar,Cesar
 CO-CHO,CO,Department,,Choco,Chocó
 CO-COR,CO,Department,,Cordoba,Córdoba
 CO-CUN,CO,Department,,Cundinamarca,Cundinamarca
-CO-DC,CO,Capital DistrictDistrito Capital,,Bogota,Distrito Capital de Bogotá
+CO-DC,CO,Capital District,,Bogota,Bogotá
 CO-GUA,CO,Department,,Guainia,Guainía
 CO-GUV,CO,Department,,Guaviare,Guaviare
 CO-HUI,CO,Department,,Huila,Huila
@@ -753,10 +753,10 @@ CO-PUT,CO,Department,,Putumayo,Putumayo
 CO-QUI,CO,Department,,Quindio,Quindío
 CO-RIS,CO,Department,,Risaralda,Risaralda
 CO-SAN,CO,Department,,Santander,Santander
-CO-SAP,CO,DepartmentSan Andrés,,San Andrés,San Andrés
+CO-SAP,CO,Department,,San Andres,San Andrés
 CO-SUC,CO,Department,,Sucre,Sucre
 CO-TOL,CO,Department,,Tolima,Tolima
-CO-VAC,CO,DepartmentValle,,Cauca Valley,Valle del Cauca
+CO-VAC,CO,Department,,Cauca Valley,Valle del Cauca
 CO-VAU,CO,Department,,Vaupes,Vaupés
 CO-VID,CO,Department,,Vichada,Vichada
 CR-A,CR,Province,,Alajuela,Alajuela
@@ -769,7 +769,7 @@ CR-SJ,CR,Province,,San José,San José
 CU-01,CU,Province,,Pinar del Rio,Pinar del Río
 CU-03,CU,Province,,Havana,La Habana
 CU-04,CU,Province,,Matanzas,Matanzas
-CU-05,CU,Province,,Clara City,Villa Clara
+CU-05,CU,Province,,Villa Clara,Villa Clara
 CU-06,CU,Province,,Cienfuegos,Cienfuegos
 CU-07,CU,Province,,Holy Spirit,Sancti Spíritus
 CU-08,CU,Province,,Ciego de Avila,Ciego de Ávila
@@ -812,44 +812,44 @@ CY-03,CY,District,,Larnaca,Λάρνακα
 CY-04,CY,District,,Famagusta,Αμμόχωστος
 CY-05,CY,District,,Paphos,Πάφος
 CY-06,CY,District,,Kyrenia,Κερύvεια
-CZ-10,CZ,Capital City,,Prague,"Praha, Hlavní město"
+CZ-10,CZ,Capital City,,Prague,Praha
 CZ-20,CZ,Region,,Central Bohemia,Středočeský kraj
 CZ-31,CZ,Region,,South Bohemia,Jihočeský kraj
-CZ-32,CZ,Region,,Plzeň,Plzeňský kraj
+CZ-32,CZ,Region,,Pilsen,Plzeňský kraj
 CZ-41,CZ,Region,,Karlovy Vary,Karlovarský kraj
 CZ-42,CZ,Region,,Ústí nad Labem,Ústecký kraj
 CZ-51,CZ,Region,,Liberec,Liberecký kraj
-CZ-52,CZ,Region,,Hradec Králové,Královéhradecký kraj
+CZ-52,CZ,Region,,Hradec Kralove,Královéhradecký kraj
 CZ-53,CZ,Region,,Pardubice,Pardubický kraj
 CZ-63,CZ,Region,,Vysočina,Kraj Vysočina
 CZ-64,CZ,Region,,South Moravia,Jihomoravský kraj
 CZ-71,CZ,Region,,Olomouc,Olomoucký kraj
 CZ-72,CZ,Region,,Zlín,Zlínský kraj
-CZ-80,CZ,Region,,Moravia-Silesia,Moravskoslezský kraj
-CZ-20A,CZ,District,CZ-20,Praha-západ,Praha-západ
+CZ-80,CZ,Region,,Moravian-Silesian,Moravskoslezský kraj
+CZ-20A,CZ,District,CZ-20,Prague-West,Praha-západ
 CZ-20B,CZ,District,CZ-20,Příbram,Příbram
-CZ-20C,CZ,District,CZ-20,Rakovník,Rakovník
+CZ-20C,CZ,District,CZ-20,Rakovnik,Rakovník
 CZ-201,CZ,District,CZ-20,Benešov,Benešov
 CZ-202,CZ,District,CZ-20,Beroun,Beroun
 CZ-203,CZ,District,CZ-20,Kladno,Kladno
 CZ-204,CZ,District,CZ-20,Kolín,Kolín
-CZ-205,CZ,District,CZ-20,Kutná Hora,Kutná Hora
+CZ-205,CZ,District,CZ-20,Kutna Hora,Kutná Hora
 CZ-206,CZ,District,CZ-20,Mělník,Mělník
 CZ-207,CZ,District,CZ-20,Mladá Boleslav,Mladá Boleslav
 CZ-208,CZ,District,CZ-20,Nymburk,Nymburk
-CZ-209,CZ,District,CZ-20,Praha-východ,Praha-východ
+CZ-209,CZ,District,CZ-20,Prague-East,Praha-východ
 CZ-311,CZ,District,CZ-31,České Budějovice,České Budějovice
 CZ-312,CZ,District,CZ-31,Český Krumlov,Český Krumlov
 CZ-313,CZ,District,CZ-31,Jindřichův Hradec,Jindřichův Hradec
 CZ-314,CZ,District,CZ-31,Písek,Písek
 CZ-315,CZ,District,CZ-31,Prachatice,Prachatice
 CZ-316,CZ,District,CZ-31,Strakonice,Strakonice
-CZ-317,CZ,District,CZ-31,Tábor,Tábor
+CZ-317,CZ,District,CZ-31,Tabor,Tábor
 CZ-321,CZ,District,CZ-32,Domažlice,Domažlice
 CZ-322,CZ,District,CZ-32,Klatovy,Klatovy
-CZ-323,CZ,District,CZ-32,Plzeň-město,Plzeň-město
-CZ-324,CZ,District,CZ-32,Plzeň-jih,Plzeň-jih
-CZ-325,CZ,District,CZ-32,Plzeň-sever,Plzeň-sever
+CZ-323,CZ,District,CZ-32,Plzeň-City,Plzeň-město
+CZ-324,CZ,District,CZ-32,Plzeň-South,Plzeň-jih
+CZ-325,CZ,District,CZ-32,Plzeň-North,Plzeň-sever
 CZ-326,CZ,District,CZ-32,Rokycany,Rokycany
 CZ-327,CZ,District,CZ-32,Tachov,Tachov
 CZ-411,CZ,District,CZ-41,Cheb,Cheb
@@ -862,11 +862,11 @@ CZ-424,CZ,District,CZ-42,Louny,Louny
 CZ-425,CZ,District,CZ-42,Most,Most
 CZ-426,CZ,District,CZ-42,Teplice,Teplice
 CZ-427,CZ,District,CZ-42,Ústí nad Labem,Ústí nad Labem
-CZ-511,CZ,District,CZ-51,Česká Lípa,Česká Lípa
+CZ-511,CZ,District,CZ-51,Ceska Lipa,Česká Lípa
 CZ-512,CZ,District,CZ-51,Jablonec nad Nisou,Jablonec nad Nisou
 CZ-513,CZ,District,CZ-51,Liberec,Liberec
 CZ-514,CZ,District,CZ-51,Semily,Semily
-CZ-521,CZ,District,CZ-52,Hradec Králové,Hradec Králové
+CZ-521,CZ,District,CZ-52,Hradec Kralove,Hradec Králové
 CZ-522,CZ,District,CZ-52,Jičín,Jičín
 CZ-523,CZ,District,CZ-52,Náchod,Náchod
 CZ-524,CZ,District,CZ-52,Rychnov nad Kněžnou,Rychnov nad Kněžnou
@@ -877,13 +877,13 @@ CZ-533,CZ,District,CZ-53,Svitavy,Svitavy
 CZ-534,CZ,District,CZ-53,Ústí nad Orlicí,Ústí nad Orlicí
 CZ-631,CZ,District,CZ-63,Havlíčkův Brod,Havlíčkův Brod
 CZ-632,CZ,District,CZ-63,Jihlava,Jihlava
-CZ-633,CZ,District,CZ-63,Pelhřimov,Pelhřimov
+CZ-633,CZ,District,CZ-63,Pelhrimov,Pelhřimov
 CZ-634,CZ,District,CZ-63,Třebíč,Třebíč
 CZ-635,CZ,District,CZ-63,Žďár nad Sázavou,Žďár nad Sázavou
 CZ-641,CZ,District,CZ-64,Blansko,Blansko
-CZ-642,CZ,District,CZ-64,Brno-město,Brno-město
-CZ-643,CZ,District,CZ-64,Brno-venkov,Brno-venkov
-CZ-644,CZ,District,CZ-64,Břeclav,Břeclav
+CZ-642,CZ,District,CZ-64,Brno-City,Brno-město
+CZ-643,CZ,District,CZ-64,Brno-Country,Brno-venkov
+CZ-644,CZ,District,CZ-64,Breclav,Břeclav
 CZ-645,CZ,District,CZ-64,Hodonín,Hodonín
 CZ-646,CZ,District,CZ-64,Vyškov,Vyškov
 CZ-647,CZ,District,CZ-64,Znojmo,Znojmo
@@ -899,9 +899,9 @@ CZ-724,CZ,District,CZ-72,Zlín,Zlín
 CZ-801,CZ,District,CZ-80,Bruntál,Bruntál
 CZ-802,CZ,District,CZ-80,Frýdek-Místek,Frýdek-Místek
 CZ-803,CZ,District,CZ-80,Karviná,Karviná
-CZ-804,CZ,District,CZ-80,Nový Jičín,Nový Jičín
+CZ-804,CZ,District,CZ-80,Novy Jicin,Nový Jičín
 CZ-805,CZ,District,CZ-80,Opava,Opava
-CZ-806,CZ,District,CZ-80,Ostrava-město,Ostrava-město
+CZ-806,CZ,District,CZ-80,Ostrava-City,Ostrava-město
 DE-BB,DE,Land,,Brandenburg,Brandenburg
 DE-BE,DE,Land,,Berlin,Berlin
 DE-BW,DE,Land,,Baden-Württemberg,Baden-Württemberg
@@ -918,12 +918,12 @@ DE-SL,DE,Land,,Saarland,Saarland
 DE-SN,DE,Land,,Saxony,Sachsen
 DE-ST,DE,Land,,Saxony-Anhalt,Sachsen-Anhalt
 DE-TH,DE,Land,,Thuringia,Thüringen
-DJ-AR,DJ,Region,,Arta,Arta
-DJ-AS,DJ,Region,,Ali Sabieh,Ali Sabieh
-DJ-DI,DJ,Region,,Dikhil,Dikhil
-DJ-DJ,DJ,City,,Djibouti,Djibouti
-DJ-OB,DJ,Region,,Obock,Obock
-DJ-TA,DJ,Region,,Tadjourah,Tadjourah
+DJ-AR,DJ,Region,,Arta,ارتا
+DJ-AS,DJ,Region,,Ali Sabieh,علي صابح
+DJ-DI,DJ,Region,,Dikhil,دخيل
+DJ-DJ,DJ,City,,Djibouti,جيبوتي
+DJ-OB,DJ,Region,,Obock,أوبوك
+DJ-TA,DJ,Region,,Tadjoura,تاجورة
 DK-81,DK,Region,,North Denmark,Nordjylland
 DK-82,DK,Region,,Central Denmark,Midtjylland
 DK-83,DK,Region,,Southern Denmark,Syddanmark
@@ -949,7 +949,7 @@ DO-39,DO,Region,,Higuamo,Higuamo
 DO-40,DO,Region,,Ozama,Ozama
 DO-41,DO,Region,,Valdesia,Valdesia
 DO-42,DO,Region,,Yuma,Yuma
-DO-01,DO,District,DO-40,Santo Domingo City,Distrito Nacional
+DO-01,DO,District,DO-40,Santo Domingo,Santo Domingo
 DO-02,DO,Province,DO-41,Azua,Azua
 DO-03,DO,Province,DO-38,Baoruco,Baoruco
 DO-04,DO,Province,DO-38,Barahona,Barahona
@@ -1192,37 +1192,37 @@ ER-MA,ER,Region,,Central,ማእከል
 ER-SK,ER,Region,,Northern Red Sea,ሰሜናዊ ቀይሕ ባሕሪ
 ES-AN,ES,Autonomous Community,,Andalusia,Andalucía
 ES-AR,ES,Autonomous Community,,Aragon,Aragón
-ES-AS,ES,Autonomous Community,,Principality of Asturias,"Asturias, Principado de"
+ES-AS,ES,Autonomous Community,,Asturias,Principado de Asturias
 ES-CB,ES,Autonomous Community,,Cantabria,Cantabria
-ES-CE,ES,Autonomous City In North Africa,,Ceuta,Ceuta
+ES-CE,ES,Autonomous City,,Ceuta,Ceuta
 ES-CL,ES,Autonomous Community,,Castile and León,Castilla y León
 ES-CM,ES,Autonomous Community,,Castile-La Mancha,Castilla-La Mancha
 ES-CN,ES,Autonomous Community,,Canary Islands,Canarias
-ES-CT,ES,Autonomous Community,,Catalonia,Catalunya
+ES-CT,ES,Autonomous Community,,Catalonia,Catalonia
 ES-EX,ES,Autonomous Community,,Extremadura,Extremadura
 ES-GA,ES,Autonomous Community,,Galicia,Galicia
 ES-IB,ES,Autonomous Community,,Balearic Islands,Illes Balears
-ES-MC,ES,Autonomous Community,,Region of Murcia,"Murcia, Región de"
-ES-MD,ES,Autonomous Community,,Community of Madrid,"Madrid, Comunidad de"
-ES-ML,ES,Autonomous City In North Africa,,Melilla,Melilla
-ES-NC,ES,Autonomous Community,,Chartered Community of Navarre,"Navarra, Comunidad Foral de"
-ES-PV,ES,Autonomous Community,,Basque Country,País Vasco
+ES-MC,ES,Autonomous Community,,Murcia,Murcia
+ES-MD,ES,Autonomous Community,,Madrid,Madrid
+ES-ML,ES,Autonomous City,,Melilla,Melilla
+ES-NC,ES,Autonomous Community,,Navarre,Navarra
+ES-PV,ES,Autonomous Community,,Basque Country,Euskadi
 ES-RI,ES,Autonomous Community,,La Rioja,La Rioja
-ES-VC,ES,Autonomous Community,,Valencian Community,"Valenciana, Comunidad"
-ES-A,ES,Province,ES-VC,Alicante Alacant,Alicante Alacant
+ES-VC,ES,Autonomous Community,,Valencian Community,Comunidad Valenciana
+ES-A,ES,Province,ES-VC,Alicante,Alicante
 ES-AB,ES,Province,ES-CM,Albacete,Albacete
 ES-AL,ES,Province,ES-AN,Almería,Almería
 ES-AV,ES,Province,ES-CL,Ávila,Ávila
 ES-B,ES,Province,ES-CT,Barcelona,Barcelona
 ES-BA,ES,Province,ES-EX,Badajoz,Badajoz
-ES-BI,ES,Province,ES-PV,Bizkaia,Bizkaia
+ES-BI,ES,Province,ES-PV,Biscay,Bizkaia
 ES-BU,ES,Province,ES-CL,Burgos,Burgos
 ES-C,ES,Province,ES-GA,A Coruña,A Coruña
 ES-CA,ES,Province,ES-AN,Cádiz,Cádiz
 ES-CC,ES,Province,ES-EX,Cáceres,Cáceres
 ES-CO,ES,Province,ES-AN,Córdoba,Córdoba
 ES-CR,ES,Province,ES-CM,Ciudad Real,Ciudad Real
-ES-CS,ES,Province,ES-VC,Castellón Castelló,Castellón Castelló
+ES-CS,ES,Province,ES-VC,Grau de Castelló,Castellón
 ES-CU,ES,Province,ES-CM,Cuenca,Cuenca
 ES-GC,ES,Province,ES-CN,Las Palmas,Las Palmas
 ES-GI,ES,Province,ES-CT,Girona,Girona
@@ -1238,7 +1238,7 @@ ES-LU,ES,Province,ES-GA,Lugo,Lugo
 ES-M,ES,Province,ES-MD,Madrid,Madrid
 ES-MA,ES,Province,ES-AN,Málaga,Málaga
 ES-MU,ES,Province,ES-MC,Murcia,Murcia
-ES-NA,ES,Province,ES-NC,Navarra Nafarroa,Navarra Nafarroa
+ES-NA,ES,Province,ES-NC,Navarre,Navarra
 ES-O,ES,Province,ES-AS,Asturias,Asturias
 ES-OR,ES,Province,ES-GA,Ourense,Ourense
 ES-P,ES,Province,ES-CL,Palencia,Palencia
@@ -1254,9 +1254,9 @@ ES-T,ES,Province,ES-CT,Tarragona,Tarragona
 ES-TE,ES,Province,ES-AR,Teruel,Teruel
 ES-TF,ES,Province,ES-CN,Santa Cruz de Tenerife,Santa Cruz de Tenerife
 ES-TO,ES,Province,ES-CM,Toledo,Toledo
-ES-V,ES,Province,ES-VC,Valencia València,Valencia València
+ES-V,ES,Province,ES-VC,Valencia,Valencia
 ES-VA,ES,Province,ES-CL,Valladolid,Valladolid
-ES-VI,ES,Province,ES-PV,Álava Araba,Álava Araba
+ES-VI,ES,Province,ES-PV,Álava,Araba
 ES-Z,ES,Province,ES-AR,Zaragoza,Zaragoza
 ES-ZA,ES,Province,ES-CL,Zamora,Zamora
 ET-AA,ET,Administration,,Addis Ababa,አዲስ አበባ
@@ -1314,7 +1314,7 @@ FM-KSA,FM,State,,Kosrae,Kosrae
 FM-PNI,FM,State,,Pohnpei,Pohnpei
 FM-TRK,FM,State,,Chuuk,Chuuk
 FM-YAP,FM,State,,Yap,Yap
-FR-20R,FR,Metropolitan Collectivity with Special Status,,Corsica,Corse
+FR-20R,FR,Metropolitan Collectivity,,Corsica,Corse
 FR-ARA,FR,Metropolitan Region,,Auvergne-Rhone-Alps,Auvergne-Rhône-Alpes
 FR-BFC,FR,Metropolitan Region,,Burgundy-Free County,Bourgogne-Franche-Comté
 FR-BRE,FR,Metropolitan Region,,Brittany,Bretagne
@@ -1396,13 +1396,13 @@ FR-64,FR,Metropolitan Department,FR-NAQ,Atlantic Pyrenees,Pyrénées-Atlantiques
 FR-65,FR,Metropolitan Department,FR-OCC,Upper Pyrenees,Hautes-Pyrénées
 FR-66,FR,Metropolitan Department,FR-OCC,Oriental Pyrenees,Pyrénées-Orientales
 FR-69,FR,Metropolitan Department,FR-ARA,Rhone,Rhône
-FR-69M,FR,Metropolitan Collectivity with Special Status,FR-ARA,Lyon,Métropole de Lyon
+FR-69M,FR,Metropolitan Collectivity,FR-ARA,Lyon,Métropole de Lyon
 FR-70,FR,Metropolitan Department,FR-BFC,Upper Saone,Haute-Saône
 FR-71,FR,Metropolitan Department,FR-BFC,Saone and Loire,Saône-et-Loire
 FR-72,FR,Metropolitan Department,FR-PDL,Sarthe,Sarthe
 FR-73,FR,Metropolitan Department,FR-ARA,Savoy,Savoie
 FR-74,FR,Metropolitan Department,FR-ARA,Upper Savoy,Haute-Savoie
-FR-75C,FR,Metropolitan Collectivity with Special Status,FR-IDF,Paris City,Paris
+FR-75C,FR,Metropolitan Collectivity,FR-IDF,Paris,Paris
 FR-76,FR,Metropolitan Department,FR-NOR,Maritime Seine,Seine-Maritime
 FR-77,FR,Metropolitan Department,FR-IDF,Seine and Marne,Seine-et-Marne
 FR-78,FR,Metropolitan Department,FR-IDF,Yvelines,Yvelines
@@ -1433,7 +1433,7 @@ FR-68,FR,Metropolitan Department,FR-6AE,Upper Rhine,Haut-Rhin
 FR-BL,FR,Overseas Collectivity,,Saint Barthélemy,Saint-Barthélemy
 FR-CP,FR,Dependency,,Clipperton,Clipperton
 FR-MF,FR,Overseas Collectivity,,Saint Martin,Saint-Martin
-FR-NC,FR,Overseas collectivity with Special Status,,New Caledonia,Nouvelle-Calédonie
+FR-NC,FR,Overseas collectivity,,New Caledonia,Nouvelle-Calédonie
 FR-PF,FR,Overseas Collectivity,,French Polynesia,Polynésie française
 FR-PM,FR,Overseas Collectivity,,Saint Peter and Miquelon,Saint-Pierre-et-Miquelon
 FR-TF,FR,Overseas Territory,,French Southern Territories,Terres australes françaises
@@ -1456,7 +1456,7 @@ GB-GBN,GB,Country,,Great Britain,Great Britain
 GB-UKM,GB,Country,,United Kingdom,United Kingdom
 GB-ABC,GB,District,GB-NIR,"Armagh City, Banbridge and Craigavon","Armagh City, Banbridge and Craigavon"
 GB-ABD,GB,Council Area,GB-SCT,Aberdeenshire,Aberdeenshire
-GB-ABE,GB,Council Area,GB-SCT,Aberdeen City,Aberdeen City
+GB-ABE,GB,Council Area,GB-SCT,Aberdeen,Aberdeen
 GB-AGB,GB,Council Area,GB-SCT,Argyll and Bute,Argyll and Bute
 GB-AGY,GB,Unitary Authority,GB-WLS,Isle of Anglesey,Isle of Anglesey
 GB-AND,GB,District,GB-NIR,Ards and North Down,Ards and North Down
@@ -1469,7 +1469,7 @@ GB-BDF,GB,Unitary Authority,GB-ENG,Bedford,Bedford
 GB-BDG,GB,London Borough,GB-ENG,Barking and Dagenham,Barking and Dagenham
 GB-BEN,GB,London Borough,GB-ENG,Brent,Brent
 GB-BEX,GB,London Borough,GB-ENG,Bexley,Bexley
-GB-BFS,GB,District,GB-NIR,Belfast City,Belfast City
+GB-BFS,GB,District,GB-NIR,Belfast,Belfast
 GB-BGE,GB,Unitary Authority,GB-WLS,Bridgend,Bridgend
 GB-BGW,GB,Unitary Authority,GB-WLS,Blaenau Gwent,Blaenau Gwent
 GB-BIR,GB,Metropolitan District,GB-ENG,Birmingham,Birmingham
@@ -1508,7 +1508,7 @@ GB-DER,GB,Unitary Authority,GB-ENG,Derby,Derby
 GB-DEV,GB,Two-tier County,GB-ENG,Devon,Devon
 GB-DGY,GB,Council Area,GB-SCT,Dumfries and Galloway,Dumfries and Galloway
 GB-DNC,GB,Metropolitan District,GB-ENG,Doncaster,Doncaster
-GB-DND,GB,Council Area,GB-SCT,Dundee City,Dundee City
+GB-DND,GB,Council Area,GB-SCT,Dundee,Dundee
 GB-DOR,GB,Two-tier County,GB-ENG,Dorset,Dorset
 GB-DRS,GB,District,GB-NIR,Derry and Strabane,Derry and Strabane
 GB-DUD,GB,Metropolitan District,GB-ENG,Dudley,Dudley
@@ -1529,7 +1529,7 @@ GB-FIF,GB,Council Area,GB-SCT,Fife,Fife
 GB-FLN,GB,Unitary Authority,GB-WLS,Flintshire,Flintshire
 GB-FMO,GB,District,GB-NIR,Fermanagh and Omagh,Fermanagh and Omagh
 GB-GAT,GB,Metropolitan District,GB-ENG,Gateshead,Gateshead
-GB-GLG,GB,Council Area,GB-SCT,Glasgow City,Glasgow City
+GB-GLG,GB,Council Area,GB-SCT,Glasgow,Glasgow
 GB-GLS,GB,Two-tier County,GB-ENG,Gloucestershire,Gloucestershire
 GB-GRE,GB,London Borough,GB-ENG,Greenwich,Greenwich
 GB-GWN,GB,Unitary Authority,GB-WLS,Gwynedd,Gwynedd
@@ -1717,46 +1717,46 @@ GM-M,GM,Division,,Central River,Central River
 GM-N,GM,Division,,North Bank,North Bank
 GM-U,GM,Division,,Upper River,Upper River
 GM-W,GM,Division,,Western,Western
-GN-B,GN,Administrative Region,,Boké,Boké
+GN-B,GN,Administrative Region,,Boke,Boké
 GN-C,GN,Governorate,,Conakry,Conakry
 GN-D,GN,Administrative Region,,Kindia,Kindia
 GN-F,GN,Administrative Region,,Faranah,Faranah
 GN-K,GN,Administrative Region,,Kankan,Kankan
-GN-L,GN,Administrative Region,,Labé,Labé
+GN-L,GN,Administrative Region,,Labe,Labé
 GN-M,GN,Administrative Region,,Mamou,Mamou
-GN-N,GN,Administrative Region,,Nzérékoré,Nzérékoré
+GN-N,GN,Administrative Region,,Nzerekore,Nzérékoré
 GN-BE,GN,Prefecture,GN-N,Beyla,Beyla
 GN-BF,GN,Prefecture,GN-B,Boffa,Boffa
-GN-BK,GN,Prefecture,GN-B,Boké,Boké
+GN-BK,GN,Prefecture,GN-B,Boke,Boké
 GN-CO,GN,Prefecture,GN-D,Coyah,Coyah
 GN-DB,GN,Prefecture,GN-F,Dabola,Dabola
 GN-DI,GN,Prefecture,GN-F,Dinguiraye,Dinguiraye
 GN-DL,GN,Prefecture,GN-M,Dalaba,Dalaba
-GN-DU,GN,Prefecture,GN-D,Dubréka,Dubréka
+GN-DU,GN,Prefecture,GN-D,Dubreka,Dubréka
 GN-FA,GN,Prefecture,GN-F,Faranah,Faranah
-GN-FO,GN,Prefecture,GN-D,Forécariah,Forécariah
+GN-FO,GN,Prefecture,GN-D,Forecariah,Forécariah
 GN-FR,GN,Prefecture,GN-B,Fria,Fria
 GN-GA,GN,Prefecture,GN-B,Gaoual,Gaoual
-GN-GU,GN,Prefecture,GN-N,Guékédou,Guékédou
+GN-GU,GN,Prefecture,GN-N,Gueckedou,Guékédou
 GN-KA,GN,Prefecture,GN-K,Kankan,Kankan
 GN-KB,GN,Prefecture,GN-L,Koubia,Koubia
 GN-KD,GN,Prefecture,GN-D,Kindia,Kindia
-GN-KE,GN,Prefecture,GN-K,Kérouané,Kérouané
+GN-KE,GN,Prefecture,GN-K,Kerouane,Kérouané
 GN-KN,GN,Prefecture,GN-B,Koundara,Koundara
 GN-KO,GN,Prefecture,GN-K,Kouroussa,Kouroussa
 GN-KS,GN,Prefecture,GN-F,Kissidougou,Kissidougou
-GN-LA,GN,Prefecture,GN-L,Labé,Labé
-GN-LE,GN,Prefecture,GN-L,Lélouma,Lélouma
+GN-LA,GN,Prefecture,GN-L,Labe,Labé
+GN-LE,GN,Prefecture,GN-L,Lelouma,Lélouma
 GN-LO,GN,Prefecture,GN-N,Lola,Lola
 GN-MC,GN,Prefecture,GN-N,Macenta,Macenta
 GN-MD,GN,Prefecture,GN-K,Mandiana,Mandiana
 GN-ML,GN,Prefecture,GN-L,Mali,Mali
 GN-MM,GN,Prefecture,GN-M,Mamou,Mamou
-GN-NZ,GN,Prefecture,GN-N,Nzérékoré,Nzérékoré
+GN-NZ,GN,Prefecture,GN-N,Nzerekore,Nzérékoré
 GN-PI,GN,Prefecture,GN-M,Pita,Pita
 GN-SI,GN,Prefecture,GN-K,Siguiri,Siguiri
-GN-TE,GN,Prefecture,GN-D,Télimélé,Télimélé
-GN-TO,GN,Prefecture,GN-L,Tougué,Tougué
+GN-TE,GN,Prefecture,GN-D,Telimele,Télimélé
+GN-TO,GN,Prefecture,GN-L,Tougue,Tougué
 GN-YO,GN,Prefecture,GN-N,Yomou,Yomou
 GQ-C,GQ,Region,,Continental,Región Continental
 GQ-I,GQ,Region,,Insular,Región Insular
@@ -1812,7 +1812,7 @@ GW-BL,GW,Region,GW-S,Bolama,Bijagós
 GW-BM,GW,Region,GW-N,Biombo,Biombo
 GW-BS,GW,Autonomous Sector,,Bissau,Bissau
 GW-CA,GW,Region,GW-N,Cacheu,Cacheu
-GW-GA,GW,Region,GW-L,Gabú,Gabú
+GW-GA,GW,Region,GW-L,Gabu,Gabú
 GW-OI,GW,Region,GW-N,Oio,Oio
 GW-QU,GW,Region,GW-S,Quinara,Quinara
 GW-TO,GW,Region,GW-S,Tombali,Tombali
@@ -1864,7 +1864,7 @@ HR-17,HR,County,,Split-Dalmatia,Splitsko-dalmatinska županija
 HR-18,HR,County,,Istria,Istarska županija
 HR-19,HR,County,,Dubrovnik-Neretva,Dubrovačko-neretvanska županija
 HR-20,HR,County,,Međimurje,Međimurska županija
-HR-21,HR,City,,Zagreb City,Grad Zagreb
+HR-21,HR,City,,Zagreb,Zagreb
 HT-AR,HT,Department,,Artibonite,Artibonite
 HT-CE,HT,Department,,Center,Centre
 HT-GA,HT,Department,,Big Cove,Grande’Anse
@@ -1993,12 +1993,12 @@ IE-WD,IE,County,IE-M,Waterford,Port Láirge
 IE-WH,IE,County,IE-L,Westmeath,An Iarmhí
 IE-WW,IE,County,IE-L,Wicklow,Cill Mhantáin
 IE-WX,IE,County,IE-L,Wexford,Loch Garman
-IL-D,IL,District,,HaDarom,מחוז הדרום
-IL-HA,IL,District,,H̱efa,מחוז חיפה
-IL-JM,IL,District,,Yerushalayim,מחוז ירושלים
-IL-M,IL,District,,HaMerkaz,מחוז המרכז
+IL-D,IL,District,,Southern,מחוז הדרום
+IL-HA,IL,District,,Haifa,מחוז חיפה
+IL-JM,IL,District,,Jerusalem,מחוז ירושלים
+IL-M,IL,District,,Central,מחוז המרכז
 IL-TA,IL,District,,Tel Aviv,מחוז תל אביב
-IL-Z,IL,District,,HaTsafon,מחוז הצפון
+IL-Z,IL,District,,Northern,מחוז הצפון
 IN-AN,IN,Union Territory,,Andaman and Nicobar Islands,Andaman and Nicobar Islands
 IN-AP,IN,State,,Andhra Pradesh,Andhra Pradesh
 IN-AR,IN,State,,Arunachal Pradesh,Arunāchal Pradesh
@@ -2385,7 +2385,7 @@ KE-26,KE,County,,Meru,Meru
 KE-27,KE,County,,Migori,Migori
 KE-28,KE,County,,Mombasa,Mombasa
 KE-29,KE,County,,Murang'a,Murang'a
-KE-30,KE,County,,Nairobi City,Nairobi City
+KE-30,KE,County,,Nairobi,Nairobi
 KE-31,KE,County,,Nakuru,Nakuru
 KE-32,KE,County,,Nandi,Nandi
 KE-33,KE,County,,Narok,Narok
@@ -2406,10 +2406,10 @@ KE-47,KE,County,,West Pokot,West Pokot
 KG-B,KG,Region,,Batken,Баткен
 KG-C,KG,Region,,Chuy,Чүй
 KG-GB,KG,City,,Bishkek,Бишкек шаары
-KG-GO,KG,City,,Osh City,Ош шаары
+KG-GO,KG,City,,Osh,Ош
 KG-J,KG,Region,,Jalal-Abad,Жалал-Абад
 KG-N,KG,Region,,Naryn,Нарын
-KG-O,KG,Region,,Osh,Ош
+KG-O,KG,Region,,Osh Region,Ош областы
 KG-T,KG,Region,,Talas,Талас
 KG-Y,KG,Region,,Issyk-Kul,Ысык-Көл
 KH-1,KH,Province,,Banteay Mean Choăy,បន្ទាយមានជ័យ
@@ -2513,7 +2513,7 @@ KZ-61,KZ,Region,,Turkistan,Түркістан облысы
 KZ-62,KZ,Region,,Ulytau,Улытау облысы
 KZ-63,KZ,Region,,East Kazakhstan,Шығыс Қазақстан облысы
 KZ-71,KZ,City,,Astana,Астана
-KZ-75,KZ,City,,Almaty City,Алматы
+KZ-75,KZ,City,,Almaty,Алматы
 KZ-79,KZ,City,,Shymkent,Шымкент
 LA-AT,LA,ProvinceAttapeu,,Attapu,ອັດຕະປື
 LA-BK,LA,Province,,Bokèo,ບໍ່ແກ້ວ
@@ -3833,8 +3833,8 @@ RU-LIP,RU,Administrative Region,,Lipetsk,Липецкая область
 RU-MAG,RU,Administrative Region,,Magadan,Магаданская область
 RU-ME,RU,Republic,,Mari El,Республика Марий Эл
 RU-MO,RU,Republic,,Mordovia,Республика Мордовия
-RU-MOS,RU,Administrative Region,,Moscow,Московская область
-RU-MOW,RU,Autonomous City,,Moscow City,Москва
+RU-MOS,RU,Administrative Region,,Moscow Oblast,Московская область
+RU-MOW,RU,Autonomous City,,Moscow,Москва
 RU-MUR,RU,Administrative Region,,Murmansk,Мурманская область
 RU-NEN,RU,Autonomous District,,Nenetsia,Ненецкий автономный округ
 RU-NGR,RU,Administrative Region,,Novgorod,Новгородская область
@@ -4318,7 +4318,7 @@ TD-MA,TD,Province,,Mandoul,Māndūl
 TD-MC,TD,Province,,Middle Chari,Shārī al Awsaţ
 TD-ME,TD,Province,,East Mayo-Kebbi,Māyū Kībbī ash Sharqī
 TD-MO,TD,Province,,West Mayo-Kebbi,Māyū Kībbī al Gharbī
-TD-ND,TD,Province,,N'Djamena City,Madīnat Injamīnā
+TD-ND,TD,Province,,N'Djamena,Madīnat Injamīnā
 TD-OD,TD,Province,,Wadai,Waddāy
 TD-SA,TD,Province,,Salamat,Salāmāt
 TD-SI,TD,Province,,Sila,Sīlā
@@ -4627,7 +4627,7 @@ UA-18,UA,Region,,Житомирська область,Zhytomyr
 UA-21,UA,Region,,Закарпатська область,Transcarpathia
 UA-23,UA,Region,,Запорізька область,Zaporizhzhia
 UA-26,UA,Region,,Івано-Франківська область,Ivano-Frankivsk
-UA-30,UA,City,,Київ,Kyiv City
+UA-30,UA,City,,Київ,Kyiv
 UA-32,UA,Region,,Київська область,Kyiv
 UA-35,UA,Region,,Кіровоградська область,Kirovohrad
 UA-40,UA,City,,Севастополь,Sevastopol
@@ -4880,7 +4880,7 @@ UZ-QR,UZ,Republic,,Karakalpakstan,Қорақалпоғистон
 UZ-SA,UZ,Region,,Samarqand,Самарқанд
 UZ-SI,UZ,Region,,Sirdaryo,Сирдарё
 UZ-SU,UZ,Region,,Surkhondaryo,Сурхондарё
-UZ-TK,UZ,City,,Tashkent City,Тошкент
+UZ-TK,UZ,City,,Tashkent,Тошкент
 UZ-TO,UZ,Region,,Tashkent,Тошкент
 UZ-XO,UZ,Region,,Khorezm,Xorazm
 VC-01,VC,Parish,,Charlotte,Charlotte
@@ -5013,10 +5013,10 @@ YE-MA,YE,Governorate,,Marib,مَأْرِب
 YE-MR,YE,Governorate,,Mahra,ٱلْمَهْرَة
 YE-MW,YE,Governorate,,Mahwit,ٱلْمَحْوِيْت
 YE-RA,YE,Governorate,,Raymah,ريمة
-YE-SA,YE,Municipality,,Sanaa City,صَنْعَاء
+YE-SA,YE,Municipality,,Sana'a,صَنْعَاء
 YE-SD,YE,Governorate,,Saada,صَعْدَة
 YE-SH,YE,Governorate,,Shabwah,شَبْوَة
-YE-SN,YE,Governorate,,Sanaa,صَنْعَاء
+YE-SN,YE,Governorate,,Sana'a Governorate,محافظة صنعاء
 YE-SU,YE,Governorate,,Socotra,سقطرى
 YE-TA,YE,Governorate,,Taiz,تَعِزّ
 ZA-EC,ZA,Province,,Eastern Cape,Oos-Kaap
