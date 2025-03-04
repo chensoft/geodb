@@ -1,3 +1,10 @@
+## [0.2.1] - 2025-03-04
+
+### Changed
+
+- Update subdivisions
+- Replace template engine
+
 ## [0.2.0] - 2025-02-17
 
 ### Changed
