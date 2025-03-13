@@ -1,3 +1,10 @@
+## [0.2.2] - 2025-03-13
+
+### Added
+
+- Currency unit enums
+- Subdivision category enums
+
 ## [0.2.1] - 2025-03-04
 
 ### Changed

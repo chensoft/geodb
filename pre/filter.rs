@@ -18,6 +18,10 @@ pub fn underscore(val: &Value, _: &HashMap<String, Value>) -> Result<Value> {
     Ok(Value::String(val.as_str().unwrap_or("").replace("-", "_")))
 }
 
+pub fn category(val: &Value, _: &HashMap<String, Value>) -> Result<Value> {
+    Ok(Value::String(val.as_str().unwrap_or("").replace(['-', ' '], "")))
+}
+
 pub fn parent(val: &Value, _: &HashMap<String, Value>) -> Result<Value> {
     let val = val.as_str().unwrap_or("");
     match val.is_empty() {

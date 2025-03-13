@@ -1484,7 +1484,7 @@ GB-BRD,GB,Metropolitan District,GB-ENG,Bradford,Bradford
 GB-BRY,GB,London Borough,GB-ENG,Bromley,Bromley
 GB-BST,GB,Unitary Authority,GB-ENG,Bristol,Bristol
 GB-BUR,GB,Metropolitan District,GB-ENG,Bury,Bury
-GB-CAM,GB,Two-tier County,GB-ENG,Cambridgeshire,Cambridgeshire
+GB-CAM,GB,Two Tier County,GB-ENG,Cambridgeshire,Cambridgeshire
 GB-CAY,GB,Unitary Authority,GB-WLS,Caerphilly,Caerphilly
 GB-CBF,GB,Unitary Authority,GB-ENG,Central Bedfordshire,Central Bedfordshire
 GB-CCG,GB,District,GB-NIR,Causeway Coast and Glens,Causeway Coast and Glens
@@ -1493,7 +1493,7 @@ GB-CHE,GB,Unitary Authority,GB-ENG,Cheshire East,Cheshire East
 GB-CHW,GB,Unitary Authority,GB-ENG,Cheshire West and Chester,Cheshire West and Chester
 GB-CLD,GB,Metropolitan District,GB-ENG,Calderdale,Calderdale
 GB-CLK,GB,Council Area,GB-SCT,Clackmannanshire,Clackmannanshire
-GB-CMA,GB,Two-tier County,GB-ENG,Cumbria,Cumbria
+GB-CMA,GB,Two Tier County,GB-ENG,Cumbria,Cumbria
 GB-CMD,GB,London Borough,GB-ENG,Camden,Camden
 GB-CMN,GB,Unitary Authority,GB-WLS,Carmarthenshire,Carmarthenshire
 GB-CON,GB,Unitary Authority,GB-ENG,Cornwall,Cornwall
@@ -1502,14 +1502,14 @@ GB-CRF,GB,Unitary Authority,GB-WLS,Cardiff,Cardiff
 GB-CRY,GB,London Borough,GB-ENG,Croydon,Croydon
 GB-CWY,GB,Unitary Authority,GB-WLS,Conwy,Conwy
 GB-DAL,GB,Unitary Authority,GB-ENG,Darlington,Darlington
-GB-DBY,GB,Two-tier County,GB-ENG,Derbyshire,Derbyshire
+GB-DBY,GB,Two Tier County,GB-ENG,Derbyshire,Derbyshire
 GB-DEN,GB,Unitary Authority,GB-WLS,Denbighshire,Denbighshire
 GB-DER,GB,Unitary Authority,GB-ENG,Derby,Derby
-GB-DEV,GB,Two-tier County,GB-ENG,Devon,Devon
+GB-DEV,GB,Two Tier County,GB-ENG,Devon,Devon
 GB-DGY,GB,Council Area,GB-SCT,Dumfries and Galloway,Dumfries and Galloway
 GB-DNC,GB,Metropolitan District,GB-ENG,Doncaster,Doncaster
 GB-DND,GB,Council Area,GB-SCT,Dundee,Dundee
-GB-DOR,GB,Two-tier County,GB-ENG,Dorset,Dorset
+GB-DOR,GB,Two Tier County,GB-ENG,Dorset,Dorset
 GB-DRS,GB,District,GB-NIR,Derry and Strabane,Derry and Strabane
 GB-DUD,GB,Metropolitan District,GB-ENG,Dudley,Dudley
 GB-DUR,GB,Unitary Authority,GB-ENG,"Durham, County","Durham, County"
@@ -1522,19 +1522,19 @@ GB-ELS,GB,Council Area,GB-SCT,Eilean Siar,Eilean Siar
 GB-ENF,GB,London Borough,GB-ENG,Enfield,Enfield
 GB-ERW,GB,Council Area,GB-SCT,East Renfrewshire,East Renfrewshire
 GB-ERY,GB,Unitary Authority,GB-ENG,East Riding of Yorkshire,East Riding of Yorkshire
-GB-ESS,GB,Two-tier County,GB-ENG,Essex,Essex
-GB-ESX,GB,Two-tier County,GB-ENG,East Sussex,East Sussex
+GB-ESS,GB,Two Tier County,GB-ENG,Essex,Essex
+GB-ESX,GB,Two Tier County,GB-ENG,East Sussex,East Sussex
 GB-FAL,GB,Council Area,GB-SCT,Falkirk,Falkirk
 GB-FIF,GB,Council Area,GB-SCT,Fife,Fife
 GB-FLN,GB,Unitary Authority,GB-WLS,Flintshire,Flintshire
 GB-FMO,GB,District,GB-NIR,Fermanagh and Omagh,Fermanagh and Omagh
 GB-GAT,GB,Metropolitan District,GB-ENG,Gateshead,Gateshead
 GB-GLG,GB,Council Area,GB-SCT,Glasgow,Glasgow
-GB-GLS,GB,Two-tier County,GB-ENG,Gloucestershire,Gloucestershire
+GB-GLS,GB,Two Tier County,GB-ENG,Gloucestershire,Gloucestershire
 GB-GRE,GB,London Borough,GB-ENG,Greenwich,Greenwich
 GB-GWN,GB,Unitary Authority,GB-WLS,Gwynedd,Gwynedd
 GB-HAL,GB,Unitary Authority,GB-ENG,Halton,Halton
-GB-HAM,GB,Two-tier County,GB-ENG,Hampshire,Hampshire
+GB-HAM,GB,Two Tier County,GB-ENG,Hampshire,Hampshire
 GB-HAV,GB,London Borough,GB-ENG,Havering,Havering
 GB-HCK,GB,London Borough,GB-ENG,Hackney,Hackney
 GB-HEF,GB,Unitary Authority,GB-ENG,Herefordshire,Herefordshire
@@ -1543,7 +1543,7 @@ GB-HLD,GB,Council Area,GB-SCT,Highland,Highland
 GB-HMF,GB,London Borough,GB-ENG,Hammersmith and Fulham,Hammersmith and Fulham
 GB-HNS,GB,London Borough,GB-ENG,Hounslow,Hounslow
 GB-HPL,GB,Unitary Authority,GB-ENG,Hartlepool,Hartlepool
-GB-HRT,GB,Two-tier County,GB-ENG,Hertfordshire,Hertfordshire
+GB-HRT,GB,Two Tier County,GB-ENG,Hertfordshire,Hertfordshire
 GB-HRW,GB,London Borough,GB-ENG,Harrow,Harrow
 GB-HRY,GB,London Borough,GB-ENG,Haringey,Haringey
 GB-IOS,GB,Unitary Authority,GB-ENG,Isles of Scilly,Isles of Scilly
@@ -1551,19 +1551,19 @@ GB-IOW,GB,Unitary Authority,GB-ENG,Isle of Wight,Isle of Wight
 GB-ISL,GB,London Borough,GB-ENG,Islington,Islington
 GB-IVC,GB,Council Area,GB-SCT,Inverclyde,Inverclyde
 GB-KEC,GB,London Borough,GB-ENG,Kensington and Chelsea,Kensington and Chelsea
-GB-KEN,GB,Two-tier County,GB-ENG,Kent,Kent
+GB-KEN,GB,Two Tier County,GB-ENG,Kent,Kent
 GB-KHL,GB,Unitary Authority,GB-ENG,Kingston upon Hull,Kingston upon Hull
 GB-KIR,GB,Metropolitan District,GB-ENG,Kirklees,Kirklees
 GB-KTT,GB,London Borough,GB-ENG,Kingston upon Thames,Kingston upon Thames
 GB-KWL,GB,Metropolitan District,GB-ENG,Knowsley,Knowsley
-GB-LAN,GB,Two-tier County,GB-ENG,Lancashire,Lancashire
+GB-LAN,GB,Two Tier County,GB-ENG,Lancashire,Lancashire
 GB-LBC,GB,District,GB-NIR,Lisburn and Castlereagh,Lisburn and Castlereagh
 GB-LBH,GB,London Borough,GB-ENG,Lambeth,Lambeth
 GB-LCE,GB,Unitary Authority,GB-ENG,Leicester,Leicester
 GB-LDS,GB,Metropolitan District,GB-ENG,Leeds,Leeds
-GB-LEC,GB,Two-tier County,GB-ENG,Leicestershire,Leicestershire
+GB-LEC,GB,Two Tier County,GB-ENG,Leicestershire,Leicestershire
 GB-LEW,GB,London Borough,GB-ENG,Lewisham,Lewisham
-GB-LIN,GB,Two-tier County,GB-ENG,Lincolnshire,Lincolnshire
+GB-LIN,GB,Two Tier County,GB-ENG,Lincolnshire,Lincolnshire
 GB-LIV,GB,Metropolitan District,GB-ENG,Liverpool,Liverpool
 GB-LND,GB,city corporation,GB-ENG,London,London
 GB-LUT,GB,Unitary Authority,GB-ENG,Luton,Luton
@@ -1582,7 +1582,7 @@ GB-NAY,GB,Council Area,GB-SCT,North Ayrshire,North Ayrshire
 GB-NBL,GB,Unitary Authority,GB-ENG,Northumberland,Northumberland
 GB-NEL,GB,Unitary Authority,GB-ENG,North East Lincolnshire,North East Lincolnshire
 GB-NET,GB,Metropolitan District,GB-ENG,Newcastle upon Tyne,Newcastle upon Tyne
-GB-NFK,GB,Two-tier County,GB-ENG,Norfolk,Norfolk
+GB-NFK,GB,Two Tier County,GB-ENG,Norfolk,Norfolk
 GB-NGM,GB,Unitary Authority,GB-ENG,Nottingham,Nottingham
 GB-NLK,GB,Council Area,GB-SCT,North Lanarkshire,North Lanarkshire
 GB-NLN,GB,Unitary Authority,GB-ENG,North Lincolnshire,North Lincolnshire
@@ -1590,14 +1590,14 @@ GB-NMD,GB,District,GB-NIR,"Newry, Mourne and Down","Newry, Mourne and Down"
 GB-NNH,GB,Unitary Authority,GB-ENG,North Northamptonshire,North Northamptonshire
 GB-NSM,GB,Unitary Authority,GB-ENG,North Somerset,North Somerset
 GB-NTL,GB,Unitary Authority,GB-WLS,Neath Port Talbot,Neath Port Talbot
-GB-NTT,GB,Two-tier County,GB-ENG,Nottinghamshire,Nottinghamshire
+GB-NTT,GB,Two Tier County,GB-ENG,Nottinghamshire,Nottinghamshire
 GB-NTY,GB,Metropolitan District,GB-ENG,North Tyneside,North Tyneside
 GB-NWM,GB,London Borough,GB-ENG,Newham,Newham
 GB-NWP,GB,Unitary Authority,GB-WLS,Newport,Newport
-GB-NYK,GB,Two-tier County,GB-ENG,North Yorkshire,North Yorkshire
+GB-NYK,GB,Two Tier County,GB-ENG,North Yorkshire,North Yorkshire
 GB-OLD,GB,Metropolitan District,GB-ENG,Oldham,Oldham
 GB-ORK,GB,Council Area,GB-SCT,Orkney Islands,Orkney Islands
-GB-OXF,GB,Two-tier County,GB-ENG,Oxfordshire,Oxfordshire
+GB-OXF,GB,Two Tier County,GB-ENG,Oxfordshire,Oxfordshire
 GB-PEM,GB,Unitary Authority,GB-WLS,Pembrokeshire,Pembrokeshire
 GB-PKN,GB,Council Area,GB-SCT,Perth and Kinross,Perth and Kinross
 GB-PLY,GB,Unitary Authority,GB-ENG,Plymouth,Plymouth
@@ -1616,7 +1616,7 @@ GB-RUT,GB,Unitary Authority,GB-ENG,Rutland,Rutland
 GB-SAW,GB,Metropolitan District,GB-ENG,Sandwell,Sandwell
 GB-SAY,GB,Council Area,GB-SCT,South Ayrshire,South Ayrshire
 GB-SCB,GB,Council Area,GB-SCT,Scottish Borders,Scottish Borders
-GB-SFK,GB,Two-tier County,GB-ENG,Suffolk,Suffolk
+GB-SFK,GB,Two Tier County,GB-ENG,Suffolk,Suffolk
 GB-SFT,GB,Metropolitan District,GB-ENG,Sefton,Sefton
 GB-SGC,GB,Unitary Authority,GB-ENG,South Gloucestershire,South Gloucestershire
 GB-SHF,GB,Metropolitan District,GB-ENG,Sheffield,Sheffield
@@ -1628,14 +1628,14 @@ GB-SLG,GB,Unitary Authority,GB-ENG,Slough,Slough
 GB-SLK,GB,Council Area,GB-SCT,South Lanarkshire,South Lanarkshire
 GB-SND,GB,Metropolitan District,GB-ENG,Sunderland,Sunderland
 GB-SOL,GB,Metropolitan District,GB-ENG,Solihull,Solihull
-GB-SOM,GB,Two-tier County,GB-ENG,Somerset,Somerset
+GB-SOM,GB,Two Tier County,GB-ENG,Somerset,Somerset
 GB-SOS,GB,Unitary Authority,GB-ENG,Southend-on-Sea,Southend-on-Sea
-GB-SRY,GB,Two-tier County,GB-ENG,Surrey,Surrey
+GB-SRY,GB,Two Tier County,GB-ENG,Surrey,Surrey
 GB-STE,GB,Unitary Authority,GB-ENG,Stoke-on-Trent,Stoke-on-Trent
 GB-STG,GB,Council Area,GB-SCT,Stirling,Stirling
 GB-STH,GB,Unitary Authority,GB-ENG,Southampton,Southampton
 GB-STN,GB,London Borough,GB-ENG,Sutton,Sutton
-GB-STS,GB,Two-tier County,GB-ENG,Staffordshire,Staffordshire
+GB-STS,GB,Two Tier County,GB-ENG,Staffordshire,Staffordshire
 GB-STT,GB,Unitary Authority,GB-ENG,Stockton-on-Tees,Stockton-on-Tees
 GB-STY,GB,Metropolitan District,GB-ENG,South Tyneside,South Tyneside
 GB-SWA,GB,Unitary Authority,GB-WLS,Swansea,Swansea
@@ -1649,7 +1649,7 @@ GB-TOF,GB,Unitary Authority,GB-WLS,Torfaen,Torfaen
 GB-TRF,GB,Metropolitan District,GB-ENG,Trafford,Trafford
 GB-TWH,GB,London Borough,GB-ENG,Tower Hamlets,Tower Hamlets
 GB-VGL,GB,Unitary Authority,GB-WLS,Vale of Glamorgan,Vale of Glamorgan
-GB-WAR,GB,Two-tier County,GB-ENG,Warwickshire,Warwickshire
+GB-WAR,GB,Two Tier County,GB-ENG,Warwickshire,Warwickshire
 GB-WBK,GB,Unitary Authority,GB-ENG,West Berkshire,West Berkshire
 GB-WDU,GB,Council Area,GB-SCT,West Dunbartonshire,West Dunbartonshire
 GB-WFT,GB,London Borough,GB-ENG,Waltham Forest,Waltham Forest
@@ -1663,12 +1663,12 @@ GB-WND,GB,London Borough,GB-ENG,Wandsworth,Wandsworth
 GB-WNH,GB,Unitary Authority,GB-ENG,West Northamptonshire,West Northamptonshire
 GB-WNM,GB,Unitary Authority,GB-ENG,Windsor and Maidenhead,Windsor and Maidenhead
 GB-WOK,GB,Unitary Authority,GB-ENG,Wokingham,Wokingham
-GB-WOR,GB,Two-tier County,GB-ENG,Worcestershire,Worcestershire
+GB-WOR,GB,Two Tier County,GB-ENG,Worcestershire,Worcestershire
 GB-WRL,GB,Metropolitan District,GB-ENG,Wirral,Wirral
 GB-WRT,GB,Unitary Authority,GB-ENG,Warrington,Warrington
 GB-WRX,GB,Unitary Authority,GB-WLS,Wrexham,Wrexham
 GB-WSM,GB,London Borough,GB-ENG,Westminster,Westminster
-GB-WSX,GB,Two-tier County,GB-ENG,West Sussex,West Sussex
+GB-WSX,GB,Two Tier County,GB-ENG,West Sussex,West Sussex
 GB-YOR,GB,Unitary Authority,GB-ENG,York,York
 GB-ZET,GB,Council Area,GB-SCT,Shetland Islands,Shetland Islands
 GD-01,GD,Parish,,Saint Andrew,Saint Andrew
@@ -1876,48 +1876,48 @@ HT-OU,HT,Department,,West,Ouest
 HT-SD,HT,Department,,South,Sud
 HT-SE,HT,Department,,Southeast,Sud-Est
 HU-BA,HU,County,,Baranya,Baranya
-HU-BC,HU,City with County Rights,,Békéscsaba,Békéscsaba
+HU-BC,HU,City,,Békéscsaba,Békéscsaba
 HU-BE,HU,County,,Békés,Békés
 HU-BK,HU,County,,Bács-Kiskun,Bács-Kiskun
 HU-BU,HU,Capital City,,Budapest,Budapest
 HU-BZ,HU,County,,Borsod-Abaúj-Zemplén,Borsod-Abaúj-Zemplén
 HU-CS,HU,County,,Csongrád-Csanád,Csongrád-Csanád
-HU-DE,HU,City with County Rights,,Debrecen,Debrecen
-HU-DU,HU,City with County Rights,,Dunaújváros,Dunaújváros
-HU-EG,HU,City with County Rights,,Eger,Eger
-HU-ER,HU,City with County Rights,,Érd,Érd
+HU-DE,HU,City,,Debrecen,Debrecen
+HU-DU,HU,City,,Dunaújváros,Dunaújváros
+HU-EG,HU,City,,Eger,Eger
+HU-ER,HU,City,,Érd,Érd
 HU-FE,HU,County,,Fejér,Fejér
 HU-GS,HU,County,,Győr-Moson-Sopron,Győr-Moson-Sopron
-HU-GY,HU,City with County Rights,,Győr,Győr
+HU-GY,HU,City,,Győr,Győr
 HU-HB,HU,County,,Hajdú-Bihar,Hajdú-Bihar
 HU-HE,HU,County,,Heves,Heves
-HU-HV,HU,City with County Rights,,Hódmezővásárhely,Hódmezővásárhely
+HU-HV,HU,City,,Hódmezővásárhely,Hódmezővásárhely
 HU-JN,HU,County,,Jász-Nagykun-Szolnok,Jász-Nagykun-Szolnok
 HU-KE,HU,County,,Komárom-Esztergom,Komárom-Esztergom
-HU-KM,HU,City with County Rights,,Kecskemét,Kecskemét
-HU-KV,HU,City with County Rights,,Kaposvár,Kaposvár
-HU-MI,HU,City with County Rights,,Miskolc,Miskolc
-HU-NK,HU,City with County Rights,,Nagykanizsa,Nagykanizsa
+HU-KM,HU,City,,Kecskemét,Kecskemét
+HU-KV,HU,City,,Kaposvár,Kaposvár
+HU-MI,HU,City,,Miskolc,Miskolc
+HU-NK,HU,City,,Nagykanizsa,Nagykanizsa
 HU-NO,HU,County,,Nógrád,Nógrád
-HU-NY,HU,City with County Rights,,Nyíregyháza,Nyíregyháza
+HU-NY,HU,City,,Nyíregyháza,Nyíregyháza
 HU-PE,HU,County,,Pest,Pest
-HU-PS,HU,City with County Rights,,Pécs,Pécs
-HU-SD,HU,City with County Rights,,Szeged,Szeged
-HU-SF,HU,City with County Rights,,Székesfehérvár,Székesfehérvár
-HU-SH,HU,City with County Rights,,Szombathely,Szombathely
-HU-SK,HU,City with County Rights,,Szolnok,Szolnok
-HU-SN,HU,City with County Rights,,Sopron,Sopron
+HU-PS,HU,City,,Pécs,Pécs
+HU-SD,HU,City,,Szeged,Szeged
+HU-SF,HU,City,,Székesfehérvár,Székesfehérvár
+HU-SH,HU,City,,Szombathely,Szombathely
+HU-SK,HU,City,,Szolnok,Szolnok
+HU-SN,HU,City,,Sopron,Sopron
 HU-SO,HU,County,,Somogy,Somogy
-HU-SS,HU,City with County Rights,,Szekszárd,Szekszárd
-HU-ST,HU,City with County Rights,,Salgótarján,Salgótarján
+HU-SS,HU,City,,Szekszárd,Szekszárd
+HU-ST,HU,City,,Salgótarján,Salgótarján
 HU-SZ,HU,County,,Szabolcs-Szatmár-Bereg,Szabolcs-Szatmár-Bereg
-HU-TB,HU,City with County Rights,,Tatabánya,Tatabánya
+HU-TB,HU,City,,Tatabánya,Tatabánya
 HU-TO,HU,County,,Tolna,Tolna
 HU-VA,HU,County,,Vas,Vas
 HU-VE,HU,County,,Veszprém,Veszprém
-HU-VM,HU,City with County Rights,,Veszprém,Veszprém
+HU-VM,HU,City,,Veszprém,Veszprém
 HU-ZA,HU,County,,Zala,Zala
-HU-ZE,HU,City with County Rights,,Zalaegerszeg,Zalaegerszeg
+HU-ZE,HU,City,,Zalaegerszeg,Zalaegerszeg
 ID-JW,ID,Geographical Unit,,Java,Jawa
 ID-KA,ID,Geographical Unit,,Kalimantan,Kalimantan
 ID-ML,ID,Geographical Unit,,Moluccas,Maluku

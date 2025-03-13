@@ -1,6 +1,6 @@
 use tera::{Tera, Context};
 use anyhow::Result;
-use indexmap::IndexMap;
+use indexmap::{IndexMap, IndexSet};
 
 use super::filter;
 
@@ -40,14 +40,18 @@ fn import() -> Result<IndexMap<String, Subdivision>> {
 
 pub fn codegen() -> Result<()> {
     let map = import()?;
-    let vec = map.values().collect::<Vec<_>>();
+    let mut ctx = Context::new();
 
     let mut tpl = Tera::new("pre/*.j2")?;
     tpl.register_filter("underscore", filter::underscore);
+    tpl.register_filter("category", filter::category);
     tpl.register_filter("parent", filter::parent);
 
-    let mut ctx = Context::new();
-    ctx.insert("vec", &vec);
+    let subdivisions = map.values().collect::<Vec<_>>();
+    let categories = map.values().map(|v| v.category.clone()).collect::<IndexSet<_>>();
+
+    ctx.insert("subdivisions", &subdivisions);
+    ctx.insert("categories", &categories);
 
     std::fs::write("out/subdivision.rs", tpl.render("subdivision.j2", &ctx)?)?;
 
