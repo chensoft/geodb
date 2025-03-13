@@ -1,6 +1,6 @@
 use tera::{Tera, Context};
 use anyhow::Result;
-use indexmap::IndexMap;
+use indexmap::{IndexMap, IndexSet};
 
 #[derive(Debug, Default, Clone, Serialize, Deserialize)]
 #[serde(default)]
@@ -41,11 +41,14 @@ fn import() -> Result<IndexMap<String, Currency>> {
 
 pub fn codegen() -> Result<()> {
     let map = import()?;
-    let vec = map.values().collect::<Vec<_>>();
     let tpl = Tera::new("pre/*.j2")?;
-
     let mut ctx = Context::new();
-    ctx.insert("vec", &vec);
+
+    let currencies = map.values().collect::<Vec<_>>();
+    let units = map.values().map(|v| v.unit.clone()).collect::<IndexSet<_>>();
+
+    ctx.insert("currencies", &currencies);
+    ctx.insert("units", &units);
 
     std::fs::write("out/currency.rs", tpl.render("currency.j2", &ctx)?)?;
 
