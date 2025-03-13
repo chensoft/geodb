@@ -60,12 +60,13 @@ fn main() {
 
     assert_eq!(Subdivision::from_code("JP-13"), Some(Subdivision::JP_13));
     assert_eq!(Subdivision::JP_13.country(), Country::JP);
-    assert_eq!(Subdivision::JP_13.category(), "Prefecture");
+    assert_eq!(Subdivision::JP_13.category(), SubdivisionCategory::Prefecture);
     assert_eq!(Subdivision::JP_13.name(), "Tokyo");
     assert_eq!(Subdivision::JP_13.native(), "東京");
 
     assert_eq!(Currency::from_code("GBP"), Some(Currency::GBP));
     assert_eq!(Currency::GBP.symbol(), "£");
+    assert_eq!(Currency::GBP.unit(), CurrencyUnit::Pound);
     assert_eq!(Currency::GBP.name(), "British Pound");
     assert_eq!(Currency::GBP.plural(), "British Pounds");
 
