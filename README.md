@@ -71,6 +71,8 @@ fn main() {
     assert_eq!(Currency::GBP.plural(), "British Pounds");
 
     assert_eq!(Language::from_code("zh-HK"), Some(Language::ZH_HK));
+    assert_eq!(Language::ZH_HK.lang(), Language::ZH);
+    assert_eq!(Language::ZH_HK.region(), Some(Country::HK));
     assert_eq!(Language::ZH_HK.name(), "Traditional Chinese (Hong Kong)");
     assert_eq!(Language::ZH_HK.native(), "繁體中文 (香港)");
 }
