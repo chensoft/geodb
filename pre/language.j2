@@ -28,6 +28,24 @@ impl Language {
         }
     }
 
+    /// Language tag
+    pub const fn lang(&self) -> Self {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code | underscore | upper }} => Self::{{ obj.code | langtag }},
+        {%- endfor %}
+        }
+    }
+
+    /// Language region
+    pub const fn region(&self) -> Option<crate::Country> {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code | underscore | upper }} => {{ obj.code | region }},
+        {%- endfor %}
+        }
+    }
+
     /// Language name
     pub const fn name(&self) -> &'static str {
         match self {
