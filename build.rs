@@ -10,7 +10,7 @@ fn main() -> anyhow::Result<()> {
     println!("cargo::rerun-if-changed=pre");
     println!("cargo::rerun-if-changed=res");
 
-    std::fs::create_dir_all("out")?;
+    std::fs::create_dir_all("target/autogen")?;
 
     continent::codegen()?;
     country::codegen()?;

@@ -75,7 +75,7 @@ pub fn codegen() -> Result<()> {
     let mut ctx = Context::new();
     ctx.insert("vec", &vec);
 
-    std::fs::write("out/country.rs", tpl.render("country.j2", &ctx)?)?;
+    std::fs::write("target/autogen/country.rs", tpl.render("country.j2", &ctx)?)?;
 
     Ok(())
 }

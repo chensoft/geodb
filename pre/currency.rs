@@ -50,7 +50,7 @@ pub fn codegen() -> Result<()> {
     ctx.insert("currencies", &currencies);
     ctx.insert("units", &units);
 
-    std::fs::write("out/currency.rs", tpl.render("currency.j2", &ctx)?)?;
+    std::fs::write("target/autogen/currency.rs", tpl.render("currency.j2", &ctx)?)?;
 
     Ok(())
 }

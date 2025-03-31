@@ -53,7 +53,7 @@ pub fn codegen() -> Result<()> {
     ctx.insert("subdivisions", &subdivisions);
     ctx.insert("categories", &categories);
 
-    std::fs::write("out/subdivision.rs", tpl.render("subdivision.j2", &ctx)?)?;
+    std::fs::write("target/autogen/subdivision.rs", tpl.render("subdivision.j2", &ctx)?)?;
 
     Ok(())
 }

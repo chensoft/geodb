@@ -5,8 +5,8 @@
 #[macro_use] extern crate serde;
 #[macro_use] extern crate strum;
 
-include!("../out/continent.rs");
-include!("../out/country.rs");
-include!("../out/currency.rs");
-include!("../out/language.rs");
-include!("../out/subdivision.rs");
+include!("../target/autogen/continent.rs");
+include!("../target/autogen/country.rs");
+include!("../target/autogen/currency.rs");
+include!("../target/autogen/language.rs");
+include!("../target/autogen/subdivision.rs");

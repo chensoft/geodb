@@ -56,7 +56,7 @@ pub fn codegen() -> Result<()> {
     let mut ctx = Context::new();
     ctx.insert("vec", &vec);
 
-    std::fs::write("out/language.rs", tpl.render("language.j2", &ctx)?)?;
+    std::fs::write("target/autogen/language.rs", tpl.render("language.j2", &ctx)?)?;
 
     Ok(())
 }

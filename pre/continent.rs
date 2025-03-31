@@ -32,7 +32,7 @@ pub fn codegen() -> Result<()> {
     let mut ctx = Context::new();
     ctx.insert("vec", &vec);
 
-    std::fs::write("out/continent.rs", tpl.render("continent.j2", &ctx)?)?;
+    std::fs::write("target/autogen/continent.rs", tpl.render("continent.j2", &ctx)?)?;
 
     Ok(())
 }
