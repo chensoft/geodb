@@ -8,6 +8,12 @@ pub enum Language {
 {%- endfor %}
 }
 
+impl std::fmt::Display for Language {
+    fn fmt(&self, f: &mut std::fmt::Formatter) -> std::fmt::Result {
+        write!(f, "{}", self.code())
+    }
+}
+
 impl Language {
     /// Get language from code
     pub fn from_code(code: &str) -> Option<Self> {

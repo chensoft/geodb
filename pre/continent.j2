@@ -8,6 +8,12 @@ pub enum Continent {
 {%- endfor %}
 }
 
+impl std::fmt::Display for Continent {
+    fn fmt(&self, f: &mut std::fmt::Formatter) -> std::fmt::Result {
+        write!(f, "{}", self.code())
+    }
+}
+
 impl Continent {
     /// Get continent from code
     pub fn from_code(code: &str) -> Option<Self> {

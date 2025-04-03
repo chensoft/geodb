@@ -8,6 +8,12 @@ pub enum Currency {
 {%- endfor %}
 }
 
+impl std::fmt::Display for Currency {
+    fn fmt(&self, f: &mut std::fmt::Formatter) -> std::fmt::Result {
+        write!(f, "{}", self.code())
+    }
+}
+
 impl Currency {
     /// Get currency from code
     pub fn from_code(code: &str) -> Option<Self> {
@@ -99,6 +105,12 @@ pub enum CurrencyUnit {
 {%- for obj in units %}
     {{ obj }},
 {%- endfor %}
+}
+
+impl std::fmt::Display for CurrencyUnit {
+    fn fmt(&self, f: &mut std::fmt::Formatter) -> std::fmt::Result {
+        write!(f, "{}", self.name())
+    }
 }
 
 impl CurrencyUnit {

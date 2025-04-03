@@ -40,6 +40,7 @@ use geodb::*;
 fn main() {
     assert_eq!(Country::from_code("US"), Some(Country::US));
     assert_eq!(Country::from_code("US"), Country::from_code("USA"));
+    assert_eq!(Country::US.to_string(), "US");
     assert_eq!(Country::US.continent(), Continent::NA);
     assert_eq!(Country::US.languages(), &[Language::EN_US]);
     assert_eq!(Country::US.currency(), Currency::USD);
@@ -50,6 +51,7 @@ fn main() {
 
     assert_eq!(Country::from_code("CN"), Some(Country::CN));
     assert_eq!(Country::from_code("CN"), Country::from_code("CHN"));
+    assert_eq!(Country::CN.to_string(), "CN");
     assert_eq!(Country::CN.continent(), Continent::AS);
     assert_eq!(Country::CN.languages(), &[Language::ZH_CN]);
     assert_eq!(Country::CN.currency(), Currency::CNY);
@@ -59,18 +61,21 @@ fn main() {
     assert_eq!(Country::CN.capital(), "Beijing");
 
     assert_eq!(Subdivision::from_code("JP-13"), Some(Subdivision::JP_13));
+    assert_eq!(Subdivision::JP_13.to_string(), "JP-13");
     assert_eq!(Subdivision::JP_13.country(), Country::JP);
     assert_eq!(Subdivision::JP_13.category(), SubdivisionCategory::Prefecture);
     assert_eq!(Subdivision::JP_13.name(), "Tokyo");
     assert_eq!(Subdivision::JP_13.native(), "東京");
 
     assert_eq!(Currency::from_code("GBP"), Some(Currency::GBP));
+    assert_eq!(Currency::GBP.to_string(), "GBP");
     assert_eq!(Currency::GBP.symbol(), "£");
     assert_eq!(Currency::GBP.unit(), CurrencyUnit::Pound);
     assert_eq!(Currency::GBP.name(), "British Pound");
     assert_eq!(Currency::GBP.plural(), "British Pounds");
 
     assert_eq!(Language::from_code("zh-HK"), Some(Language::ZH_HK));
+    assert_eq!(Language::ZH_HK.to_string(), "zh-HK");
     assert_eq!(Language::ZH_HK.lang(), Language::ZH);
     assert_eq!(Language::ZH_HK.region(), Some(Country::HK));
     assert_eq!(Language::ZH_HK.name(), "Traditional Chinese (Hong Kong)");
