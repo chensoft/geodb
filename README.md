@@ -48,6 +48,7 @@ fn main() {
     assert_eq!(Country::US.tld(), ".us");
     assert_eq!(Country::US.name(), "United States");
     assert_eq!(Country::US.capital(), "Washington, D.C.");
+    assert_eq!(serde_json::to_string(&Country::US).ok(), Some("\"US\"".to_string()));
 
     assert_eq!(Country::from_code("CN"), Some(Country::CN));
     assert_eq!(Country::from_code("CN"), Country::from_code("CHN"));
@@ -59,6 +60,7 @@ fn main() {
     assert_eq!(Country::CN.tld(), ".cn");
     assert_eq!(Country::CN.name(), "China");
     assert_eq!(Country::CN.capital(), "Beijing");
+    assert_eq!(serde_json::to_string(&Country::CN).ok(), Some("\"CN\"".to_string()));
 
     assert_eq!(Subdivision::from_code("JP-13"), Some(Subdivision::JP_13));
     assert_eq!(Subdivision::JP_13.to_string(), "JP-13");
@@ -66,6 +68,7 @@ fn main() {
     assert_eq!(Subdivision::JP_13.category(), SubdivisionCategory::Prefecture);
     assert_eq!(Subdivision::JP_13.name(), "Tokyo");
     assert_eq!(Subdivision::JP_13.native(), "東京");
+    assert_eq!(serde_json::to_string(&Subdivision::JP_13).ok(), Some("\"JP-13\"".to_string()));
 
     assert_eq!(Currency::from_code("GBP"), Some(Currency::GBP));
     assert_eq!(Currency::GBP.to_string(), "GBP");
@@ -73,6 +76,7 @@ fn main() {
     assert_eq!(Currency::GBP.unit(), CurrencyUnit::Pound);
     assert_eq!(Currency::GBP.name(), "British Pound");
     assert_eq!(Currency::GBP.plural(), "British Pounds");
+    assert_eq!(serde_json::to_string(&Currency::GBP).ok(), Some("\"GBP\"".to_string()));
 
     assert_eq!(Language::from_code("zh-HK"), Some(Language::ZH_HK));
     assert_eq!(Language::ZH_HK.to_string(), "zh-HK");
@@ -80,6 +84,7 @@ fn main() {
     assert_eq!(Language::ZH_HK.region(), Some(Country::HK));
     assert_eq!(Language::ZH_HK.name(), "Traditional Chinese (Hong Kong)");
     assert_eq!(Language::ZH_HK.native(), "繁體中文 (香港)");
+    assert_eq!(serde_json::to_string(&Language::ZH_HK).ok(), Some("\"zh-HK\"".to_string()));
 }
 ```
 

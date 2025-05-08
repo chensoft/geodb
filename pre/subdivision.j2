@@ -1,7 +1,7 @@
 // WARNING: THIS FILE IS AUTO GENERATED. DO NOT EDIT.
 
 /// Subdivision
-#[derive(Debug, Clone, Copy, Hash, Eq, PartialEq, Ord, PartialOrd, Serialize, Deserialize, EnumIter)]
+#[derive(Debug, Clone, Copy, Hash, Eq, PartialEq, Ord, PartialOrd, EnumIter, EnumCount)]
 pub enum Subdivision {
 {%- for obj in subdivisions %}
     {{ obj.code | underscore }},
@@ -11,6 +11,25 @@ pub enum Subdivision {
 impl std::fmt::Display for Subdivision {
     fn fmt(&self, f: &mut std::fmt::Formatter) -> std::fmt::Result {
         write!(f, "{}", self.code())
+    }
+}
+
+impl serde::Serialize for Subdivision {
+    fn serialize<S>(&self, serializer: S) -> Result<S::Ok, S::Error>
+    where
+        S: serde::Serializer,
+    {
+        serializer.serialize_str(self.code())
+    }
+}
+
+impl<'de> serde::Deserialize<'de> for Subdivision {
+    fn deserialize<D>(deserializer: D) -> Result<Self, D::Error>
+    where
+        D: serde::Deserializer<'de>,
+    {
+        let code = std::borrow::Cow::<'de, str>::deserialize(deserializer)?;
+        Self::from_code(code.as_ref()).ok_or(serde::de::Error::custom("Invalid enum value"))
     }
 }
 
@@ -81,7 +100,7 @@ impl Subdivision {
 }
 
 /// Subdivision Category
-#[derive(Debug, Clone, Copy, Hash, Eq, PartialEq, Ord, PartialOrd, Serialize, Deserialize, EnumIter)]
+#[derive(Debug, Clone, Copy, Hash, Eq, PartialEq, Ord, PartialOrd, EnumIter, EnumCount)]
 pub enum SubdivisionCategory {
 {%- for obj in categories %}
     {{ obj | category }},
@@ -91,6 +110,25 @@ pub enum SubdivisionCategory {
 impl std::fmt::Display for SubdivisionCategory {
     fn fmt(&self, f: &mut std::fmt::Formatter) -> std::fmt::Result {
         write!(f, "{}", self.name())
+    }
+}
+
+impl serde::Serialize for SubdivisionCategory {
+    fn serialize<S>(&self, serializer: S) -> Result<S::Ok, S::Error>
+    where
+        S: serde::Serializer,
+    {
+        serializer.serialize_str(self.name())
+    }
+}
+
+impl<'de> serde::Deserialize<'de> for SubdivisionCategory {
+    fn deserialize<D>(deserializer: D) -> Result<Self, D::Error>
+    where
+        D: serde::Deserializer<'de>,
+    {
+        let name = std::borrow::Cow::<'de, str>::deserialize(deserializer)?;
+        Self::from_name(name.as_ref()).ok_or(serde::de::Error::custom("Invalid enum value"))
     }
 }
 
