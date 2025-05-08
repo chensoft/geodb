@@ -1,8 +1,14 @@
-## [0.2.4] - 2025-04-12
-
-- Add Display trait
+## [0.2.5] - 2025-05-08
 
 ### Added
+
+- Add custom serialization and deserialization
+
+## [0.2.4] - 2025-04-12
+
+### Added
+
+- Add Display trait
 
 ## [0.2.3] - 2025-03-15
 
