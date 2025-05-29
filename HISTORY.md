@@ -1,3 +1,9 @@
+## [0.2.6] - 2025-05-29
+
+### Added
+
+- Add subdivisions for each country
+
 ## [0.2.5] - 2025-05-08
 
 ### Added
