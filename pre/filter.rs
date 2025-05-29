@@ -14,6 +14,23 @@ pub fn languages(val: &Value, _: &HashMap<String, Value>) -> Result<Value> {
     Ok(Value::String(ret))
 }
 
+pub fn subdivisions(val: &Value, _: &HashMap<String, Value>) -> Result<Value> {
+    let val = val.as_str().unwrap_or("");
+    let mut ret = "&[".to_string();
+
+    for sub in val.split(",") {
+        if sub.is_empty() {
+            continue;
+        }
+
+        ret += format!("crate::Subdivision::{},", sub.replace("-", "_").to_ascii_uppercase()).as_str();
+    }
+
+    ret += "]";
+
+    Ok(Value::String(ret))
+}
+
 pub fn underscore(val: &Value, _: &HashMap<String, Value>) -> Result<Value> {
     Ok(Value::String(val.as_str().unwrap_or("").replace("-", "_")))
 }

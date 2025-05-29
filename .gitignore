@@ -6,5 +6,6 @@
 target/
 Cargo.lock
 
-# lib
+# app
 tmp/
+run/

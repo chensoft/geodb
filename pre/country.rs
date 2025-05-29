@@ -3,6 +3,7 @@ use anyhow::Result;
 use indexmap::IndexMap;
 
 use super::filter;
+use super::subdivision;
 
 #[derive(Debug, Default, Clone, Serialize, Deserialize)]
 #[serde(default)]
@@ -19,6 +20,9 @@ pub struct Country {
     /// e.g., "NA"
     pub continent: String,
 
+    /// e.g., "US-NY,US-CA"
+    pub subdivisions: String,
+
     /// e.g., false
     pub is_eu: bool,
 
@@ -28,7 +32,7 @@ pub struct Country {
     /// e.g., true
     pub is_un: bool,
 
-    /// e.g., "en-US"
+    /// e.g., "en-US,en-GB"
     pub languages: String,
 
     /// e.g., "USD"
@@ -66,14 +70,20 @@ pub fn import() -> Result<IndexMap<String, Country>> {
 }
 
 pub fn codegen() -> Result<()> {
-    let map = import()?;
-    let vec = map.values().collect::<Vec<_>>();
+    let mut map = import()?;
+    let sub = subdivision::import()?;
+
+    for sub in sub.into_values() {
+        map[sub.country.as_str()].subdivisions.push_str(sub.code.as_str());
+        map[sub.country.as_str()].subdivisions.push(',');
+    }
 
     let mut tpl = Tera::new("pre/*.j2")?;
     tpl.register_filter("languages", filter::languages);
+    tpl.register_filter("subdivisions", filter::subdivisions);
 
     let mut ctx = Context::new();
-    ctx.insert("vec", &vec);
+    ctx.insert("vec", &map.values().collect::<Vec<_>>());
 
     std::fs::write("target/autogen/country.rs", tpl.render("country.j2", &ctx)?)?;
 

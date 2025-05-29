@@ -26,7 +26,7 @@ pub struct Subdivision {
     pub native: String,
 }
 
-fn import() -> Result<IndexMap<String, Subdivision>> {
+pub fn import() -> Result<IndexMap<String, Subdivision>> {
     let mut csv = csv::Reader::from_path("res/subdivision.csv")?;
     let mut map = IndexMap::new();
 

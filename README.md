@@ -42,6 +42,7 @@ fn main() {
     assert_eq!(Country::from_code("US"), Country::from_code("USA"));
     assert_eq!(Country::US.to_string(), "US");
     assert_eq!(Country::US.continent(), Continent::NA);
+    assert_eq!(Country::US.subdivisions().len(), 57);
     assert_eq!(Country::US.languages(), &[Language::EN_US]);
     assert_eq!(Country::US.currency(), Currency::USD);
     assert_eq!(Country::US.dial(), "+1");
@@ -54,6 +55,7 @@ fn main() {
     assert_eq!(Country::from_code("CN"), Country::from_code("CHN"));
     assert_eq!(Country::CN.to_string(), "CN");
     assert_eq!(Country::CN.continent(), Continent::AS);
+    assert_eq!(Country::CN.subdivisions().len(), 34);
     assert_eq!(Country::CN.languages(), &[Language::ZH_CN]);
     assert_eq!(Country::CN.currency(), Currency::CNY);
     assert_eq!(Country::CN.dial(), "+86");

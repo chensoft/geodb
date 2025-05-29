@@ -95,6 +95,15 @@ impl Country {
         }
     }
 
+    /// Country's subdivision codes
+    pub const fn subdivisions(&self) -> &'static [crate::Subdivision] {
+        match self {
+        {%- for obj in vec %}
+            Self::{{ obj.code2 }} => {{ obj.subdivisions | subdivisions }},
+        {%- endfor %}
+        }
+    }
+
     /// Is it an EU member state?
     pub const fn is_eu(&self) -> bool {
         match self {
@@ -104,7 +113,7 @@ impl Country {
         }
     }
 
-    /// Is it a member of European Economic Area?
+    /// Is it a member of the European Economic Area?
     pub const fn is_eea(&self) -> bool {
         match self {
         {%- for obj in vec %}
