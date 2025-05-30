@@ -1,6 +1,6 @@
 use tera::{Tera, Context};
 use anyhow::Result;
-use indexmap::{IndexMap, IndexSet};
+use indexmap::IndexSet;
 
 use super::filter;
 
@@ -26,20 +26,19 @@ pub struct Subdivision {
     pub native: String,
 }
 
-pub fn import() -> Result<IndexMap<String, Subdivision>> {
+pub fn import() -> Result<Vec<Subdivision>> {
     let mut csv = csv::Reader::from_path("res/subdivision.csv")?;
-    let mut map = IndexMap::new();
+    let mut vec = vec![];
 
     for val in csv.deserialize() {
-        let val: Subdivision = val?;
-        map.insert(val.code.clone(), val);
+        vec.push(val?);
     }
 
-    Ok(map)
+    Ok(vec)
 }
 
 pub fn codegen() -> Result<()> {
-    let map = import()?;
+    let vec = import()?;
     let mut ctx = Context::new();
 
     let mut tpl = Tera::new("pre/*.j2")?;
@@ -47,10 +46,9 @@ pub fn codegen() -> Result<()> {
     tpl.register_filter("category", filter::category);
     tpl.register_filter("parent", filter::parent);
 
-    let subdivisions = map.values().collect::<Vec<_>>();
-    let categories = map.values().map(|v| v.category.clone()).collect::<IndexSet<_>>();
+    let categories = vec.iter().map(|v| v.category.clone()).collect::<IndexSet<_>>();
 
-    ctx.insert("subdivisions", &subdivisions);
+    ctx.insert("subdivisions", &vec);
     ctx.insert("categories", &categories);
 
     std::fs::write("target/autogen/subdivision.rs", tpl.render("subdivision.j2", &ctx)?)?;

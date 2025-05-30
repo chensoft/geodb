@@ -73,7 +73,7 @@ pub fn codegen() -> Result<()> {
     let mut map = import()?;
     let sub = subdivision::import()?;
 
-    for sub in sub.into_values() {
+    for sub in sub.into_iter() {
         map[sub.country.as_str()].subdivisions.push_str(sub.code.as_str());
         map[sub.country.as_str()].subdivisions.push(',');
     }

@@ -1,6 +1,5 @@
 use tera::{Tera, Context};
 use anyhow::Result;
-use indexmap::IndexMap;
 
 #[derive(Debug, Default, Clone, Serialize, Deserialize)]
 #[serde(default)]
@@ -12,21 +11,19 @@ pub struct Continent {
     pub name: String,
 }
 
-fn import() -> Result<IndexMap<String, Continent>> {
+fn import() -> Result<Vec<Continent>> {
     let mut csv = csv::Reader::from_path("res/continent.csv")?;
-    let mut map = IndexMap::new();
+    let mut vec = vec![];
 
     for val in csv.deserialize() {
-        let val: Continent = val?;
-        map.insert(val.code.clone(), val);
+        vec.push(val?);
     }
 
-    Ok(map)
+    Ok(vec)
 }
 
 pub fn codegen() -> Result<()> {
-    let map = import()?;
-    let vec = map.values().collect::<Vec<_>>();
+    let vec = import()?;
     let tpl = Tera::new("pre/*.j2")?;
 
     let mut ctx = Context::new();

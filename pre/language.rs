@@ -1,6 +1,5 @@
 use tera::{Tera, Context};
 use anyhow::Result;
-use indexmap::IndexMap;
 
 use super::filter;
 use super::country;
@@ -18,9 +17,9 @@ pub struct Language {
     pub native: String,
 }
 
-fn import() -> Result<IndexMap<String, Language>> {
+fn import() -> Result<Vec<Language>> {
     let mut csv = csv::Reader::from_path("res/language.csv")?;
-    let mut map = IndexMap::new();
+    let mut vec = vec![];
 
     let countries = country::import()?;
 
@@ -28,7 +27,7 @@ fn import() -> Result<IndexMap<String, Language>> {
         let val: Language = val?;
         let code = val.code.clone();
         let name = val.name.clone();
-        map.insert(val.code.clone(), val);
+        vec.push(val);
 
         // validate country code and name
         let Some((_, code)) = code.split_once("-") else {
@@ -41,12 +40,11 @@ fn import() -> Result<IndexMap<String, Language>> {
         assert_eq!(name, country.name, "language '{code}' '{}' '{}' name mismatch", name, country.name);
     }
 
-    Ok(map)
+    Ok(vec)
 }
 
 pub fn codegen() -> Result<()> {
-    let map = import()?;
-    let vec = map.values().collect::<Vec<_>>();
+    let vec = import()?;
 
     let mut tpl = Tera::new("pre/*.j2")?;
     tpl.register_filter("langtag", filter::langtag);

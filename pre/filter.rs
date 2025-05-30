@@ -5,8 +5,8 @@ pub fn languages(val: &Value, _: &HashMap<String, Value>) -> Result<Value> {
     let val = val.as_str().unwrap_or("");
     let mut ret = "&[".to_string();
 
-    for lan in val.split(",") {
-        ret += format!("crate::Language::{},", lan.replace("-", "_").to_ascii_uppercase()).as_str();
+    for lang in val.split(",") {
+        ret += format!("crate::Language::{},", lang.replace("-", "_").to_ascii_uppercase()).as_str();
     }
 
     ret += "]";
