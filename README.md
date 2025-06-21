@@ -103,6 +103,7 @@ The documentation is [available here](https://docs.rs/geodb).
 * [Google Maps](https://map.google.com)
 * [XE](https://www.xe.com/currencyconverter/convert/?Amount=100&From=HKD&To=USD)
 * [Wise](https://wise.com/gb/currency-converter/currencies/usd-us-dollar)
+* [RIR](https://www.ripe.net/community/internet-governance/internet-technical-community/the-rir-system/list-of-country-codes-and-rirs/)
 
 ## License
 

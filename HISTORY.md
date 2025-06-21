@@ -1,3 +1,9 @@
+## [0.2.7] - 2025-06-21
+
+### Added
+
+- Add RIR for each country
+
 ## [0.2.6] - 2025-05-29
 
 ### Added

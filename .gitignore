@@ -1,8 +1,8 @@
-# ide
+# sys
 .idea/
 .DS_Store
 
-# dev
+# lib
 target/
 Cargo.lock
 
