@@ -3,7 +3,7 @@
 /// Continent
 #[derive(Debug, Clone, Copy, Hash, Eq, PartialEq, Ord, PartialOrd, EnumIter, EnumCount)]
 pub enum Continent {
-{%- for obj in vec %}
+{%- for obj in continents %}
     {{ obj.code }},
 {%- endfor %}
 }
@@ -37,7 +37,7 @@ impl Continent {
     /// Get continent from code
     pub fn from_code(code: &str) -> Option<Self> {
         match code {
-        {%- for obj in vec %}
+        {%- for obj in continents %}
             "{{ obj.code }}" => Some(Self::{{ obj.code }}),
         {%- endfor %}
             _ => None,
@@ -47,7 +47,7 @@ impl Continent {
     /// Continent code
     pub const fn code(&self) -> &'static str {
         match self {
-        {%- for obj in vec %}
+        {%- for obj in continents %}
             Self::{{ obj.code }} => "{{ obj.code }}",
         {%- endfor %}
         }
@@ -56,7 +56,7 @@ impl Continent {
     /// Continent name
     pub const fn name(&self) -> &'static str {
         match self {
-        {%- for obj in vec %}
+        {%- for obj in continents %}
             Self::{{ obj.code }} => "{{ obj.name }}",
         {%- endfor %}
         }

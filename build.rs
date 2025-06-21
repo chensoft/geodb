@@ -16,6 +16,7 @@ fn main() -> anyhow::Result<()> {
     country::codegen()?;
     currency::codegen()?;
     language::codegen()?;
+    rir::codegen()?;
     subdivision::codegen()?;
 
     Ok(())

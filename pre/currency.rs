@@ -39,16 +39,15 @@ fn import() -> Result<Vec<Currency>> {
 }
 
 pub fn codegen() -> Result<()> {
-    let vec = import()?;
-    let tpl = Tera::new("pre/*.j2")?;
-    let mut ctx = Context::new();
+    let currencies = import()?;
+    let units = currencies.iter().map(|v| v.unit.clone()).collect::<IndexSet<_>>();
 
-    let units = vec.iter().map(|v| v.unit.clone()).collect::<IndexSet<_>>();
+    let mut context = Context::new();
+    context.insert("currencies", &currencies);
+    context.insert("units", &units);
 
-    ctx.insert("currencies", &vec);
-    ctx.insert("units", &units);
-
-    std::fs::write("target/autogen/currency.rs", tpl.render("currency.j2", &ctx)?)?;
+    let template = Tera::new("pre/*.j2")?;
+    std::fs::write("target/autogen/currency.rs", template.render("currency.j2", &context)?)?;
 
     Ok(())
 }

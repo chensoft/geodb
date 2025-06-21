@@ -1,0 +1,77 @@
+// WARNING: THIS FILE IS AUTO GENERATED. DO NOT EDIT.
+
+/// RIR
+#[derive(Debug, Clone, Copy, Hash, Eq, PartialEq, Ord, PartialOrd, EnumIter, EnumCount)]
+pub enum RIR {
+{%- for obj in rirs %}
+    {{ obj.code }},
+{%- endfor %}
+}
+
+impl std::fmt::Display for RIR {
+    fn fmt(&self, f: &mut std::fmt::Formatter) -> std::fmt::Result {
+        write!(f, "{}", self.code())
+    }
+}
+
+impl serde::Serialize for RIR {
+    fn serialize<S>(&self, serializer: S) -> Result<S::Ok, S::Error>
+    where
+        S: serde::Serializer,
+    {
+        serializer.serialize_str(self.code())
+    }
+}
+
+impl<'de> serde::Deserialize<'de> for RIR {
+    fn deserialize<D>(deserializer: D) -> Result<Self, D::Error>
+    where
+        D: serde::Deserializer<'de>,
+    {
+        let code = std::borrow::Cow::<'de, str>::deserialize(deserializer)?;
+        Self::from_code(code.as_ref()).ok_or(serde::de::Error::custom("Invalid enum value"))
+    }
+}
+
+impl RIR {
+    /// Get RIR from code
+    pub fn from_code(code: &str) -> Option<Self> {
+        match code {
+        {%- for obj in rirs %}
+            "{{ obj.code }}" => Some(Self::{{ obj.code }}),
+        {%- endfor %}
+            _ => None,
+        }
+    }
+
+    /// RIR code
+    pub const fn code(&self) -> &'static str {
+        match self {
+        {%- for obj in rirs %}
+            Self::{{ obj.code }} => "{{ obj.code }}",
+        {%- endfor %}
+        }
+    }
+
+    /// RIR name
+    pub const fn name(&self) -> &'static str {
+        match self {
+        {%- for obj in rirs %}
+            Self::{{ obj.code }} => "{{ obj.name }}",
+        {%- endfor %}
+        }
+    }
+
+    /// Country codes
+    pub const fn countries(&self) -> &'static [Country] {
+        match self {
+        {%- for obj in rirs %}
+            Self::{{ obj.code }} => &[
+            {%- for country in obj.countries %}
+                Country::{{ country }},
+            {%- endfor %}
+            ],
+        {%- endfor %}
+        }
+    }
+}

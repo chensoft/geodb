@@ -6,24 +6,7 @@ pub fn languages(val: &Value, _: &HashMap<String, Value>) -> Result<Value> {
     let mut ret = "&[".to_string();
 
     for lang in val.split(",") {
-        ret += format!("crate::Language::{},", lang.replace("-", "_").to_ascii_uppercase()).as_str();
-    }
-
-    ret += "]";
-
-    Ok(Value::String(ret))
-}
-
-pub fn subdivisions(val: &Value, _: &HashMap<String, Value>) -> Result<Value> {
-    let val = val.as_str().unwrap_or("");
-    let mut ret = "&[".to_string();
-
-    for sub in val.split(",") {
-        if sub.is_empty() {
-            continue;
-        }
-
-        ret += format!("crate::Subdivision::{},", sub.replace("-", "_").to_ascii_uppercase()).as_str();
+        ret += format!("Language::{},", lang.replace("-", "_").to_ascii_uppercase()).as_str();
     }
 
     ret += "]";
@@ -58,7 +41,7 @@ pub fn langtag(val: &Value, _: &HashMap<String, Value>) -> Result<Value> {
 pub fn region(val: &Value, _: &HashMap<String, Value>) -> Result<Value> {
     let val = val.as_str().unwrap_or("");
     match val.split_once("-") {
-        Some((_, code)) => Ok(Value::String(format!("Some(crate::Country::{code})"))),
+        Some((_, code)) => Ok(Value::String(format!("Some(Country::{code})"))),
         None => Ok(Value::String("None".to_string())),
     }
 }

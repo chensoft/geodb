@@ -20,8 +20,8 @@ pub struct Country {
     /// e.g., "NA"
     pub continent: String,
 
-    /// e.g., "US-NY,US-CA"
-    pub subdivisions: String,
+    /// e.g., "ARIN"
+    pub rir: String,
 
     /// e.g., false
     pub is_eu: bool,
@@ -55,6 +55,9 @@ pub struct Country {
 
     /// e.g., "Washington, D.C."
     pub capital: String,
+
+    /// e.g., "US-NY"
+    pub subdivisions: Vec<String>,
 }
 
 pub fn import() -> Result<IndexMap<String, Country>> {
@@ -70,22 +73,20 @@ pub fn import() -> Result<IndexMap<String, Country>> {
 }
 
 pub fn codegen() -> Result<()> {
-    let mut map = import()?;
-    let sub = subdivision::import()?;
+    let mut countries = import()?;
+    let subdivisions = subdivision::import()?;
 
-    for sub in sub.into_iter() {
-        map[sub.country.as_str()].subdivisions.push_str(sub.code.as_str());
-        map[sub.country.as_str()].subdivisions.push(',');
+    for val in subdivisions.into_iter() {
+        countries[val.country.as_str()].subdivisions.push(val.code);
     }
 
-    let mut tpl = Tera::new("pre/*.j2")?;
-    tpl.register_filter("languages", filter::languages);
-    tpl.register_filter("subdivisions", filter::subdivisions);
+    let mut context = Context::new();
+    context.insert("countries", &countries.values().collect::<Vec<_>>());
 
-    let mut ctx = Context::new();
-    ctx.insert("vec", &map.values().collect::<Vec<_>>());
-
-    std::fs::write("target/autogen/country.rs", tpl.render("country.j2", &ctx)?)?;
+    let mut template = Tera::new("pre/*.j2")?;
+    template.register_filter("languages", filter::languages);
+    template.register_filter("underscore", filter::underscore);
+    std::fs::write("target/autogen/country.rs", template.render("country.j2", &context)?)?;
 
     Ok(())
 }

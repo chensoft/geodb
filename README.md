@@ -49,6 +49,7 @@ fn main() {
     assert_eq!(Country::US.tld(), ".us");
     assert_eq!(Country::US.name(), "United States");
     assert_eq!(Country::US.capital(), "Washington, D.C.");
+    assert_eq!(Country::US.rir().code(), "ARIN");
     assert_eq!(serde_json::to_string(&Country::US).ok(), Some("\"US\"".to_string()));
 
     assert_eq!(Country::from_code("CN"), Some(Country::CN));
@@ -62,6 +63,7 @@ fn main() {
     assert_eq!(Country::CN.tld(), ".cn");
     assert_eq!(Country::CN.name(), "China");
     assert_eq!(Country::CN.capital(), "Beijing");
+    assert_eq!(Country::CN.rir().code(), "APNIC");
     assert_eq!(serde_json::to_string(&Country::CN).ok(), Some("\"CN\"".to_string()));
 
     assert_eq!(Subdivision::from_code("JP-13"), Some(Subdivision::JP_13));
@@ -87,6 +89,12 @@ fn main() {
     assert_eq!(Language::ZH_HK.name(), "Traditional Chinese (Hong Kong)");
     assert_eq!(Language::ZH_HK.native(), "繁體中文 (香港)");
     assert_eq!(serde_json::to_string(&Language::ZH_HK).ok(), Some("\"zh-HK\"".to_string()));
+
+    assert_eq!(RIR::AFRINIC.countries().len(), 57);
+    assert_eq!(RIR::ARIN.countries().len(), 29);
+    assert_eq!(RIR::APNIC.countries().len(), 56);
+    assert_eq!(RIR::LACNIC.countries().len(), 31);
+    assert_eq!(RIR::RIPENCC.countries().len(), 76);
 }
 ```
 

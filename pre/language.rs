@@ -44,17 +44,16 @@ fn import() -> Result<Vec<Language>> {
 }
 
 pub fn codegen() -> Result<()> {
-    let vec = import()?;
-
-    let mut tpl = Tera::new("pre/*.j2")?;
-    tpl.register_filter("langtag", filter::langtag);
-    tpl.register_filter("region", filter::region);
-    tpl.register_filter("underscore", filter::underscore);
+    let languages = import()?;
 
     let mut ctx = Context::new();
-    ctx.insert("vec", &vec);
+    ctx.insert("languages", &languages);
 
-    std::fs::write("target/autogen/language.rs", tpl.render("language.j2", &ctx)?)?;
+    let mut template = Tera::new("pre/*.j2")?;
+    template.register_filter("langtag", filter::langtag);
+    template.register_filter("region", filter::region);
+    template.register_filter("underscore", filter::underscore);
+    std::fs::write("target/autogen/language.rs", template.render("language.j2", &ctx)?)?;
 
     Ok(())
 }

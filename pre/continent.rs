@@ -23,13 +23,13 @@ fn import() -> Result<Vec<Continent>> {
 }
 
 pub fn codegen() -> Result<()> {
-    let vec = import()?;
-    let tpl = Tera::new("pre/*.j2")?;
+    let continents = import()?;
 
-    let mut ctx = Context::new();
-    ctx.insert("vec", &vec);
+    let mut context = Context::new();
+    context.insert("continents", &continents);
 
-    std::fs::write("target/autogen/continent.rs", tpl.render("continent.j2", &ctx)?)?;
+    let template = Tera::new("pre/*.j2")?;
+    std::fs::write("target/autogen/continent.rs", template.render("continent.j2", &context)?)?;
 
     Ok(())
 }

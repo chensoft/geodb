@@ -3,7 +3,7 @@
 /// Language
 #[derive(Debug, Clone, Copy, Hash, Eq, PartialEq, Ord, PartialOrd, EnumIter, EnumCount)]
 pub enum Language {
-{%- for obj in vec %}
+{%- for obj in languages %}
     {{ obj.code | underscore | upper }},
 {%- endfor %}
 }
@@ -37,7 +37,7 @@ impl Language {
     /// Get language from code
     pub fn from_code(code: &str) -> Option<Self> {
         match code {
-        {%- for obj in vec %}
+        {%- for obj in languages %}
             "{{ obj.code }}" => Some(Self::{{ obj.code | underscore | upper }}),
         {%- endfor %}
             _ => None,
@@ -47,7 +47,7 @@ impl Language {
     /// Language code
     pub const fn code(&self) -> &'static str {
         match self {
-        {%- for obj in vec %}
+        {%- for obj in languages %}
             Self::{{ obj.code | underscore | upper }} => "{{ obj.code }}",
         {%- endfor %}
         }
@@ -56,16 +56,16 @@ impl Language {
     /// Language tag
     pub const fn lang(&self) -> Self {
         match self {
-        {%- for obj in vec %}
+        {%- for obj in languages %}
             Self::{{ obj.code | underscore | upper }} => Self::{{ obj.code | langtag }},
         {%- endfor %}
         }
     }
 
     /// Language region
-    pub const fn region(&self) -> Option<crate::Country> {
+    pub const fn region(&self) -> Option<Country> {
         match self {
-        {%- for obj in vec %}
+        {%- for obj in languages %}
             Self::{{ obj.code | underscore | upper }} => {{ obj.code | region }},
         {%- endfor %}
         }
@@ -74,7 +74,7 @@ impl Language {
     /// Language name
     pub const fn name(&self) -> &'static str {
         match self {
-        {%- for obj in vec %}
+        {%- for obj in languages %}
             Self::{{ obj.code | underscore | upper }} => "{{ obj.name }}",
         {%- endfor %}
         }
@@ -83,7 +83,7 @@ impl Language {
     /// Language native name
     pub const fn native(&self) -> &'static str {
         match self {
-        {%- for obj in vec %}
+        {%- for obj in languages %}
             Self::{{ obj.code | underscore | upper }} => "{{ obj.native }}",
         {%- endfor %}
         }

@@ -38,20 +38,20 @@ pub fn import() -> Result<Vec<Subdivision>> {
 }
 
 pub fn codegen() -> Result<()> {
-    let vec = import()?;
-    let mut ctx = Context::new();
+    let subdivisions = import()?;
+    let mut context = Context::new();
 
-    let mut tpl = Tera::new("pre/*.j2")?;
-    tpl.register_filter("underscore", filter::underscore);
-    tpl.register_filter("category", filter::category);
-    tpl.register_filter("parent", filter::parent);
+    let mut template = Tera::new("pre/*.j2")?;
+    template.register_filter("underscore", filter::underscore);
+    template.register_filter("category", filter::category);
+    template.register_filter("parent", filter::parent);
 
-    let categories = vec.iter().map(|v| v.category.clone()).collect::<IndexSet<_>>();
+    let categories = subdivisions.iter().map(|v| v.category.clone()).collect::<IndexSet<_>>();
 
-    ctx.insert("subdivisions", &vec);
-    ctx.insert("categories", &categories);
+    context.insert("subdivisions", &subdivisions);
+    context.insert("categories", &categories);
 
-    std::fs::write("target/autogen/subdivision.rs", tpl.render("subdivision.j2", &ctx)?)?;
+    std::fs::write("target/autogen/subdivision.rs", template.render("subdivision.j2", &context)?)?;
 
     Ok(())
 }

@@ -1,250 +1,250 @@
-code2,rir,code3,numeric,continent,is_eu,is_eea,is_un,languages,dial,tld,flag,name,official,capital,currency
-AD,RIPENCC,AND,020,EU,false,false,true,ca-AD,+376,.ad,🇦🇩,Andorra,Principality of Andorra,Andorra la Vella,EUR
-AE,RIPENCC,ARE,784,AS,false,false,true,ar-AE,+971,.ae,🇦🇪,United Arab Emirates,United Arab Emirates,Abu Dhabi,AED
-AF,APNIC,AFG,004,AS,false,false,true,ps-AF,+93,.af,🇦🇫,Afghanistan,Islamic Republic of Afghanistan,Kabul,AFN
-AG,ARIN,ATG,028,NA,false,false,true,en-AG,+1-268,.ag,🇦🇬,Antigua and Barbuda,Antigua and Barbuda,St. John's,XCD
-AI,ARIN,AIA,660,NA,false,false,false,en-AI,+1-264,.ai,🇦🇮,Anguilla,Anguilla,The Valley,XCD
-AL,RIPENCC,ALB,008,EU,false,false,true,sq-AL,+355,.al,🇦🇱,Albania,Republic of Albania,Tirana,ALL
-AM,RIPENCC,ARM,051,AS,false,false,true,hy-AM,+374,.am,🇦🇲,Armenia,Republic of Armenia,Yerevan,AMD
-AO,AFRINIC,AGO,024,AF,false,false,true,pt-AO,+244,.ao,🇦🇴,Angola,Republic of Angola,Luanda,AOA
-AQ,ARIN,ATA,010,AN,false,false,false,en,+672,.aq,🇦🇶,Antarctica,Antarctica,"",USD
-AR,LACNIC,ARG,032,SA,false,false,true,es-AR,+54,.ar,🇦🇷,Argentina,Argentine Republic,Buenos Aires,ARS
-AS,APNIC,ASM,016,OC,false,false,false,en-AS,+1-684,.as,🇦🇸,American Samoa,American Samoa,Pago Pago,USD
-AT,RIPENCC,AUT,040,EU,true,true,true,de-AT,+43,.at,🇦🇹,Austria,Republic of Austria,Vienna,EUR
-AU,APNIC,AUS,036,OC,false,false,true,en-AU,+61,.au,🇦🇺,Australia,Commonwealth of Australia,Canberra,AUD
-AW,LACNIC,ABW,533,NA,false,false,false,"pap-AW,nl-AW",+297,.aw,🇦🇼,Aruba,Country of Aruba,Oranjestad,AWG
-AX,RIPENCC,ALA,248,EU,false,false,false,sv-AX,+358,.ax,🇦🇽,Åland,Åland,Mariehamn,EUR
-AZ,RIPENCC,AZE,031,AS,false,false,true,az-AZ,+994,.az,🇦🇿,Azerbaijan,Republic of Azerbaijan,Baku,AZN
-BA,RIPENCC,BIH,070,EU,false,false,true,"bs-BA,sr-BA,hr-BA",+387,.ba,🇧🇦,Bosnia and Herzegovina,Bosnia and Herzegovina,Sarajevo,BAM
-BB,ARIN,BRB,052,NA,false,false,true,en-BB,+1-246,.bb,🇧🇧,Barbados,Barbados,Bridgetown,BBD
-BD,APNIC,BGD,050,AS,false,false,true,bn-BD,+880,.bd,🇧🇩,Bangladesh,People's Republic of Bangladesh,Dhaka,BDT
-BE,RIPENCC,BEL,056,EU,true,true,true,"nl-BE,fr-BE,de-BE",+32,.be,🇧🇪,Belgium,Kingdom of Belgium,Brussels,EUR
-BF,AFRINIC,BFA,854,AF,false,false,true,ff-BF,+226,.bf,🇧🇫,Burkina Faso,Burkina Faso,Ouagadougou,XOF
-BG,RIPENCC,BGR,100,EU,true,true,true,bg-BG,+359,.bg,🇧🇬,Bulgaria,Republic of Bulgaria,Sofia,BGN
-BH,RIPENCC,BHR,048,AS,false,false,true,ar-BH,+973,.bh,🇧🇭,Bahrain,Kingdom of Bahrain,Manama,BHD
-BI,AFRINIC,BDI,108,AF,false,false,true,"rn-BI,fr-BI,en-BI,sw",+257,.bi,🇧🇮,Burundi,Republic of Burundi,Gitega,BIF
-BJ,AFRINIC,BEN,204,AF,false,false,true,fr-BJ,+229,.bj,🇧🇯,Benin,Republic of Benin,Porto-Novo,XOF
-BL,ARIN,BLM,652,NA,false,false,false,fr-BL,+590,.bl,🇧🇱,Saint Barthélemy,Collectivité territoriale de Saint-Barthélemy,Gustavia,EUR
-BM,ARIN,BMU,060,NA,false,false,false,en-BM,+1-441,.bm,🇧🇲,Bermuda,Bermuda,Hamilton,BMD
-BN,APNIC,BRN,096,AS,false,false,true,ms-BN,+673,.bn,🇧🇳,Brunei,Brunei Darussalam,Bandar Seri Begawan,BND
-BO,LACNIC,BOL,068,SA,false,false,true,"es-BO,qu-BO,gn",+591,.bo,🇧🇴,Bolivia,Plurinational State of Bolivia,Sucre,BOB
-BQ,LACNIC,BES,535,NA,false,false,false,"pap,nl-BQ",+599,.bq,🇧🇶,Bonaire,Bonaire,Kralendijk,USD
-BR,LACNIC,BRA,076,SA,false,false,true,pt-BR,+55,.br,🇧🇷,Brazil,Federative Republic of Brazil,Brasília,BRL
-BS,ARIN,BHS,044,NA,false,false,true,en-BS,+1-242,.bs,🇧🇸,Bahamas,Commonwealth of The Bahamas,Nassau,BSD
-BT,APNIC,BTN,064,AS,false,false,true,dz-BT,+975,.bt,🇧🇹,Bhutan,Kingdom of Bhutan,Thimphu,BTN
-BV,ARIN,BVT,074,AN,false,false,false,no,+47,.bv,🇧🇻,Bouvet Island,Bouvet Island,"",NOK
-BW,AFRINIC,BWA,072,AF,false,false,true,en-BW,+267,.bw,🇧🇼,Botswana,Republic of Botswana,Gaborone,BWP
-BY,RIPENCC,BLR,112,EU,false,false,true,"be-BY,ru-BY",+375,.by,🇧🇾,Belarus,Republic of Belarus,Minsk,BYN
-BZ,LACNIC,BLZ,084,NA,false,false,true,en-BZ,+501,.bz,🇧🇿,Belize,Belize,Belmopan,BZD
-CA,ARIN,CAN,124,NA,false,false,true,"en-CA,fr-CA",+1,.ca,🇨🇦,Canada,Canada,Ottawa,CAD
-CC,APNIC,CCK,166,AS,false,false,false,en-CC,+61,.cc,🇨🇨,Cocos (Keeling) Islands,Territory of Cocos (Keeling) Islands,West Island,AUD
-CD,AFRINIC,COD,180,AF,false,false,true,fr-CD,+243,.cd,🇨🇩,DR Congo,Democratic Republic of the Congo,Kinshasa,CDF
-CF,AFRINIC,CAF,140,AF,false,false,true,"fr-CF,sg-CF",+236,.cf,🇨🇫,Central African Republic,Central African Republic,Bangui,XAF
-CG,AFRINIC,COG,178,AF,false,false,true,fr-CG,+242,.cg,🇨🇬,Congo,Republic of the Congo,Brazzaville,XAF
-CH,RIPENCC,CHE,756,EU,false,false,true,"de-CH,fr-CH,it-CH,rm-CH",+41,.ch,🇨🇭,Switzerland,Swiss Confederation,Bern,CHF
-CI,AFRINIC,CIV,384,AF,false,false,true,fr-CI,+225,.ci,🇨🇮,Ivory Coast,Republic of Côte d'Ivoire,Yamoussoukro,XOF
-CK,APNIC,COK,184,OC,false,false,false,en-CK,+682,.ck,🇨🇰,Cook Islands,Cook Islands,Avarua,NZD
-CL,LACNIC,CHL,152,SA,false,false,true,es-CL,+56,.cl,🇨🇱,Chile,Republic of Chile,Santiago,CLP
-CM,AFRINIC,CMR,120,AF,false,false,true,"en-CM,fr-CM",+237,.cm,🇨🇲,Cameroon,Republic of Cameroon,Yaoundé,XAF
-CN,APNIC,CHN,156,AS,false,false,true,zh-CN,+86,.cn,🇨🇳,China,People's Republic of China,Beijing,CNY
-CO,LACNIC,COL,170,SA,false,false,true,es-CO,+57,.co,🇨🇴,Colombia,Republic of Colombia,Bogotá,COP
-CR,LACNIC,CRI,188,NA,false,false,true,es-CR,+506,.cr,🇨🇷,Costa Rica,Republic of Costa Rica,San José,CRC
-CU,LACNIC,CUB,192,NA,false,false,true,es-CU,+53,.cu,🇨🇺,Cuba,Republic of Cuba,Havana,CUP
-CV,AFRINIC,CPV,132,AF,false,false,true,pt-CV,+238,.cv,🇨🇻,Cape Verde,Republic of Cabo Verde,Praia,CVE
-CW,LACNIC,CUW,531,NA,false,false,false,"pap-CW,nl-CW,en",+599,.cw,🇨🇼,Curaçao,Country of Curaçao,Willemstad,ANG
-CX,APNIC,CXR,162,OC,false,false,false,en-CX,+61,.cx,🇨🇽,Christmas Island,Territory of Christmas Island,Flying Fish Cove,AUD
-CY,RIPENCC,CYP,196,EU,true,true,true,"el-CY,tr-CY",+357,.cy,🇨🇾,Cyprus,Republic of Cyprus,Nicosia,EUR
-CZ,RIPENCC,CZE,203,EU,true,true,true,cs-CZ,+420,.cz,🇨🇿,Czechia,Czech Republic,Prague,CZK
-DE,RIPENCC,DEU,276,EU,true,true,true,de-DE,+49,.de,🇩🇪,Germany,Federal Republic of Germany,Berlin,EUR
-DJ,AFRINIC,DJI,262,AF,false,false,true,"ar-DJ,fr-DJ",+253,.dj,🇩🇯,Djibouti,Republic of Djibouti,Djibouti,DJF
-DK,RIPENCC,DNK,208,EU,true,true,true,da-DK,+45,.dk,🇩🇰,Denmark,Kingdom of Denmark,Copenhagen,DKK
-DM,ARIN,DMA,212,NA,false,false,true,en-DM,+1-767,.dm,🇩🇲,Dominica,Commonwealth of Dominica,Roseau,XCD
-DO,LACNIC,DOM,214,NA,false,false,true,es-DO,+1,.do,🇩🇴,Dominican Republic,Dominican Republic,Santo Domingo,DOP
-DZ,AFRINIC,DZA,012,AF,false,false,true,ar-DZ,+213,.dz,🇩🇿,Algeria,People's Democratic Republic of Algeria,Algiers,DZD
-EC,LACNIC,ECU,218,SA,false,false,true,es-EC,+593,.ec,🇪🇨,Ecuador,Republic of Ecuador,Quito,USD
-EE,RIPENCC,EST,233,EU,true,true,true,et-EE,+372,.ee,🇪🇪,Estonia,Republic of Estonia,Tallinn,EUR
-EG,AFRINIC,EGY,818,AF,false,false,true,ar-EG,+20,.eg,🇪🇬,Egypt,Arab Republic of Egypt,Cairo,EGP
-EH,AFRINIC,ESH,732,AF,false,false,false,"ar-EH,es",+212,.eh,🇪🇭,Western Sahara,Sahrawi Arab Democratic Republic,Laayoune,MAD
-ER,AFRINIC,ERI,232,AF,false,false,true,"ti-ER,ar-ER,en-ER",+291,.er,🇪🇷,Eritrea,State of Eritrea,Asmara,ERN
-ES,RIPENCC,ESP,724,EU,true,true,true,es-ES,+34,.es,🇪🇸,Spain,Kingdom of Spain,Madrid,EUR
-ET,AFRINIC,ETH,231,AF,false,false,true,"am-ET,aa-ET,om-ET,so-ET,ti-ET",+251,.et,🇪🇹,Ethiopia,Federal Democratic Republic of Ethiopia,Addis Ababa,ETB
-FI,RIPENCC,FIN,246,EU,true,true,true,"fi-FI,sv-FI",+358,.fi,🇫🇮,Finland,Republic of Finland,Helsinki,EUR
-FJ,APNIC,FJI,242,OC,false,false,true,en-FJ,+679,.fj,🇫🇯,Fiji,Republic of Fiji,Suva,FJD
-FK,LACNIC,FLK,238,SA,false,false,false,en-FK,+500,.fk,🇫🇰,Falkland Islands,Falkland Islands,Stanley,FKP
-FM,APNIC,FSM,583,OC,false,false,true,en-FM,+691,.fm,🇫🇲,Micronesia,Federated States of Micronesia,Palikir,USD
-FO,RIPENCC,FRO,234,EU,false,false,false,"fo-FO,da",+298,.fo,🇫🇴,Faroe Islands,Faroe Islands,Tórshavn,DKK
-FR,RIPENCC,FRA,250,EU,true,true,true,fr-FR,+33,.fr,🇫🇷,France,French Republic,Paris,EUR
-GA,AFRINIC,GAB,266,AF,false,false,true,fr-GA,+241,.ga,🇬🇦,Gabon,Gabonese Republic,Libreville,XAF
-GB,RIPENCC,GBR,826,EU,false,false,true,en-GB,+44,.uk,🇬🇧,United Kingdom,United Kingdom of Great Britain and Northern Ireland,London,GBP
-GD,ARIN,GRD,308,NA,false,false,true,en-GD,+1-473,.gd,🇬🇩,Grenada,Grenada,St. George's,XCD
-GE,RIPENCC,GEO,268,AS,false,false,true,ka-GE,+995,.ge,🇬🇪,Georgia,Georgia,Tbilisi,GEL
-GF,LACNIC,GUF,254,SA,false,false,false,fr-GF,+594,.gf,🇬🇫,French Guiana,French Guiana,Cayenne,EUR
-GG,RIPENCC,GGY,831,EU,false,false,false,"en-GG,fr",+44,.gg,🇬🇬,Guernsey,Guernsey,Saint Peter Port,GBP
-GH,AFRINIC,GHA,288,AF,false,false,true,en-GH,+233,.gh,🇬🇭,Ghana,Republic of Ghana,Accra,GHS
-GI,RIPENCC,GIB,292,EU,false,false,false,en-GI,+350,.gi,🇬🇮,Gibraltar,Gibraltar,Gibraltar,GIP
-GL,RIPENCC,GRL,304,NA,false,false,false,kl-GL,+299,.gl,🇬🇱,Greenland,Greenland,Nuuk,DKK
-GM,AFRINIC,GMB,270,AF,false,false,true,en-GM,+220,.gm,🇬🇲,Gambia,Republic of The Gambia,Banjul,GMD
-GN,AFRINIC,GIN,324,AF,false,false,true,fr-GN,+224,.gn,🇬🇳,Guinea,Republic of Guinea,Conakry,GNF
-GP,ARIN,GLP,312,NA,false,false,false,fr-GP,+590,.gp,🇬🇵,Guadeloupe,Guadeloupe,Basse-Terre,EUR
-GQ,AFRINIC,GNQ,226,AF,false,false,true,"es-GQ,fr-GQ,pt-GQ",+240,.gq,🇬🇶,Equatorial Guinea,Republic of Equatorial Guinea,Malabo,XAF
-GR,RIPENCC,GRC,300,EU,true,true,true,el-GR,+30,.gr,🇬🇷,Greece,Hellenic Republic,Athens,EUR
-GS,LACNIC,SGS,239,AN,false,false,false,en,+500,.gs,🇬🇸,South Georgia and the South Sandwich Islands,South Georgia and the South Sandwich Islands,King Edward Point,GBP
-GT,LACNIC,GTM,320,NA,false,false,true,es-GT,+502,.gt,🇬🇹,Guatemala,Republic of Guatemala,Guatemala City,GTQ
-GU,APNIC,GUM,316,OC,false,false,false,en-GU,+1-671,.gu,🇬🇺,Guam,Guam,Hagåtña,USD
-GW,AFRINIC,GNB,624,AF,false,false,true,pt-GW,+245,.gw,🇬🇼,Guinea-Bissau,Republic of Guinea-Bissau,Bissau,XOF
-GY,LACNIC,GUY,328,SA,false,false,true,en-GY,+592,.gy,🇬🇾,Guyana,Co-operative Republic of Guyana,Georgetown,GYD
-HK,APNIC,HKG,344,AS,false,false,false,"zh-HK,en-HK,zh-CN",+852,.hk,🇭🇰,Hong Kong,Hong Kong Special Administrative Region of the People's Republic of China,Hong Kong,HKD
-HM,ARIN,HMD,334,AN,false,false,false,en,+672,.hm,🇭🇲,Heard and McDonald Islands,Territory of Heard Island and McDonald Islands,"",AUD
-HN,LACNIC,HND,340,NA,false,false,true,es-HN,+504,.hn,🇭🇳,Honduras,Republic of Honduras,Tegucigalpa,HNL
-HR,RIPENCC,HRV,191,EU,true,true,true,hr-HR,+385,.hr,🇭🇷,Croatia,Republic of Croatia,Zagreb,EUR
-HT,LACNIC,HTI,332,NA,false,false,true,fr-HT,+509,.ht,🇭🇹,Haiti,Republic of Haiti,Port-au-Prince,HTG
-HU,RIPENCC,HUN,348,EU,true,true,true,hu-HU,+36,.hu,🇭🇺,Hungary,Hungary,Budapest,HUF
-ID,APNIC,IDN,360,AS,false,false,true,id-ID,+62,.id,🇮🇩,Indonesia,Republic of Indonesia,Jakarta,IDR
-IE,RIPENCC,IRL,372,EU,true,true,true,"ga-IE,en-IE",+353,.ie,🇮🇪,Ireland,Ireland,Dublin,EUR
-IL,RIPENCC,ISR,376,AS,false,false,true,he-IL,+972,.il,🇮🇱,Israel,State of Israel,Jerusalem,ILS
-IM,RIPENCC,IMN,833,EU,false,false,false,"en-IM,gv-IM",+44,.im,🇮🇲,Isle of Man,Isle of Man,Douglas,GBP
-IN,APNIC,IND,356,AS,false,false,true,"hi-IN,en-IN",+91,.in,🇮🇳,India,Republic of India,New Delhi,INR
-IO,APNIC,IOT,086,AS,false,false,false,en-IO,+246,.io,🇮🇴,British Indian Ocean Territory,British Indian Ocean Territory,Diego Garcia,USD
-IQ,RIPENCC,IRQ,368,AS,false,false,true,"ar-IQ,ku",+964,.iq,🇮🇶,Iraq,Republic of Iraq,Baghdad,IQD
-IR,RIPENCC,IRN,364,AS,false,false,true,fa-IR,+98,.ir,🇮🇷,Iran,Islamic Republic of Iran,Tehran,IRR
-IS,RIPENCC,ISL,352,EU,false,true,true,is-IS,+354,.is,🇮🇸,Iceland,Republic of Iceland,Reykjavík,ISK
-IT,RIPENCC,ITA,380,EU,true,true,true,it-IT,+39,.it,🇮🇹,Italy,Italian Republic,Rome,EUR
-JE,RIPENCC,JEY,832,EU,false,false,false,"fr,en-JE",+44,.je,🇯🇪,Jersey,Bailiwick of Jersey,St Helier,GBP
-JM,ARIN,JAM,388,NA,false,false,true,en-JM,+1-876,.jm,🇯🇲,Jamaica,Jamaica,Kingston,JMD
-JO,RIPENCC,JOR,400,AS,false,false,true,ar-JO,+962,.jo,🇯🇴,Jordan,Hashemite Kingdom of Jordan,Amman,JOD
-JP,APNIC,JPN,392,AS,false,false,true,ja-JP,+81,.jp,🇯🇵,Japan,Japan,Tokyo,JPY
-KE,AFRINIC,KEN,404,AF,false,false,true,"sw-KE,en-KE",+254,.ke,🇰🇪,Kenya,Republic of Kenya,Nairobi,KES
-KG,RIPENCC,KGZ,417,AS,false,false,true,"ky-KG,ru-KG",+996,.kg,🇰🇬,Kyrgyzstan,Kyrgyz Republic,Bishkek,KGS
-KH,APNIC,KHM,116,AS,false,false,true,km-KH,+855,.kh,🇰🇭,Cambodia,Kingdom of Cambodia,Phnom Penh,KHR
-KI,APNIC,KIR,296,OC,false,false,true,en-KI,+686,.ki,🇰🇮,Kiribati,Republic of Kiribati,Tarawa,AUD
-KM,AFRINIC,COM,174,AF,false,false,true,"fr-KM,ar-KM",+269,.km,🇰🇲,Comoros,Union of the Comoros,Moroni,KMF
-KN,ARIN,KNA,659,NA,false,false,true,en-KN,+1-869,.kn,🇰🇳,Saint Kitts and Nevis,Federation of Saint Kitts and Nevis,Basseterre,XCD
-KP,APNIC,PRK,408,AS,false,false,true,ko-KP,+850,.kp,🇰🇵,North Korea,Democratic People's Republic of Korea,Pyongyang,KPW
-KR,APNIC,KOR,410,AS,false,false,true,ko-KR,+82,.kr,🇰🇷,South Korea,Republic of Korea,Seoul,KRW
-KW,RIPENCC,KWT,414,AS,false,false,true,ar-KW,+965,.kw,🇰🇼,Kuwait,State of Kuwait,Kuwait City,KWD
-KY,ARIN,CYM,136,NA,false,false,false,en-KY,+1-345,.ky,🇰🇾,Cayman Islands,Cayman Islands,George Town,KYD
-KZ,RIPENCC,KAZ,398,AS,false,false,true,"kk-KZ,ru-KZ",+7,.kz,🇰🇿,Kazakhstan,Republic of Kazakhstan,Astana,KZT
-LA,APNIC,LAO,418,AS,false,false,true,lo-LA,+856,.la,🇱🇦,Laos,Lao People's Democratic Republic,Vientiane,LAK
-LB,RIPENCC,LBN,422,AS,false,false,true,ar-LB,+961,.lb,🇱🇧,Lebanon,Lebanese Republic,Beirut,LBP
-LC,ARIN,LCA,662,NA,false,false,true,en-LC,+1-758,.lc,🇱🇨,Saint Lucia,Saint Lucia,Castries,XCD
-LI,RIPENCC,LIE,438,EU,false,true,true,de-LI,+423,.li,🇱🇮,Liechtenstein,Principality of Liechtenstein,Vaduz,CHF
-LK,APNIC,LKA,144,AS,false,false,true,"si-LK,ta-LK",+94,.lk,🇱🇰,Sri Lanka,Democratic Socialist Republic of Sri Lanka,Colombo,LKR
-LR,AFRINIC,LBR,430,AF,false,false,true,en-LR,+231,.lr,🇱🇷,Liberia,Republic of Liberia,Monrovia,LRD
-LS,AFRINIC,LSO,426,AF,false,false,true,"st-LS,en-LS",+266,.ls,🇱🇸,Lesotho,Kingdom of Lesotho,Maseru,LSL
-LT,RIPENCC,LTU,440,EU,true,true,true,lt-LT,+370,.lt,🇱🇹,Lithuania,Republic of Lithuania,Vilnius,EUR
-LU,RIPENCC,LUX,442,EU,true,true,true,lb-LU,+352,.lu,🇱🇺,Luxembourg,Grand Duchy of Luxembourg,Luxembourg,EUR
-LV,RIPENCC,LVA,428,EU,true,true,true,lv-LV,+371,.lv,🇱🇻,Latvia,Republic of Latvia,Riga,EUR
-LY,AFRINIC,LBY,434,AF,false,false,true,ar-LY,+218,.ly,🇱🇾,Libya,State of Libya,Tripoli,LYD
-MA,AFRINIC,MAR,504,AF,false,false,true,"ar-MA,zgh-MA",+212,.ma,🇲🇦,Morocco,Kingdom of Morocco,Rabat,MAD
-MC,RIPENCC,MCO,492,EU,false,false,true,fr-MC,+377,.mc,🇲🇨,Monaco,Principality of Monaco,Monaco,EUR
-MD,RIPENCC,MDA,498,EU,false,false,true,ro-MD,+373,.md,🇲🇩,Moldova,Republic of Moldova,Chișinău,MDL
-ME,RIPENCC,MNE,499,EU,false,false,true,sr-ME,+382,.me,🇲🇪,Montenegro,Montenegro,Podgorica,EUR
-MF,ARIN,MAF,663,NA,false,false,false,fr-MF,+590,.mf,🇲🇫,Saint Martin,Saint Martin,Marigot,EUR
-MG,AFRINIC,MDG,450,AF,false,false,true,"mg-MG,fr-MG",+261,.mg,🇲🇬,Madagascar,Republic of Madagascar,Antananarivo,MGA
-MH,APNIC,MHL,584,OC,false,false,true,en-MH,+692,.mh,🇲🇭,Marshall Islands,Republic of the Marshall Islands,Majuro,USD
-MK,RIPENCC,MKD,807,EU,false,false,true,"mk-MK,sq-MK",+389,.mk,🇲🇰,North Macedonia,Republic of North Macedonia,Skopje,MKD
-ML,AFRINIC,MLI,466,AF,false,false,true,fr-ML,+223,.ml,🇲🇱,Mali,Republic of Mali,Bamako,XOF
-MM,APNIC,MMR,104,AS,false,false,true,my-MM,+95,.mm,🇲🇲,Myanmar,Republic of the Union of Myanmar,Naypyidaw,MMK
-MN,APNIC,MNG,496,AS,false,false,true,mn-MN,+976,.mn,🇲🇳,Mongolia,Mongolia,Ulaanbaatar,MNT
-MO,APNIC,MAC,446,AS,false,false,false,"zh-MO,pt,zh-CN",+853,.mo,🇲🇴,Macao,Macao Special Administrative Region of the People's Republic of China,Macao,MOP
-MP,APNIC,MNP,580,OC,false,false,false,en-MP,+1-670,.mp,🇲🇵,Northern Mariana Islands,Commonwealth of the Northern Mariana Islands,Saipan,USD
-MQ,ARIN,MTQ,474,NA,false,false,false,fr-MQ,+596,.mq,🇲🇶,Martinique,Martinique,Fort-de-France,EUR
-MR,AFRINIC,MRT,478,AF,false,false,true,ar-MR,+222,.mr,🇲🇷,Mauritania,Islamic Republic of Mauritania,Nouakchott,MRU
-MS,RIPENCC,MSR,500,NA,false,false,false,en-MS,+1-664,.ms,🇲🇸,Montserrat,Montserrat,Plymouth,XCD
-MT,RIPENCC,MLT,470,EU,true,true,true,"mt-MT,en-MT",+356,.mt,🇲🇹,Malta,Republic of Malta,Valletta,EUR
-MU,AFRINIC,MUS,480,AF,false,false,true,"en-MU,fr-MU",+230,.mu,🇲🇺,Mauritius,Republic of Mauritius,Port Louis,MUR
-MV,APNIC,MDV,462,AS,false,false,true,dv-MV,+960,.mv,🇲🇻,Maldives,Republic of Maldives,Male,MVR
-MW,ARIN,MWI,454,AF,false,false,true,en-MW,+265,.mw,🇲🇼,Malawi,Republic of Malawi,Lilongwe,MWK
-MX,LACNIC,MEX,484,NA,false,false,true,es-MX,+52,.mx,🇲🇽,Mexico,United Mexican States,Mexico City,MXN
-MY,APNIC,MYS,458,AS,false,false,true,ms-MY,+60,.my,🇲🇾,Malaysia,Malaysia,Kuala Lumpur,MYR
-MZ,AFRINIC,MOZ,508,AF,false,false,true,pt-MZ,+258,.mz,🇲🇿,Mozambique,Republic of Mozambique,Maputo,MZN
-NA,AFRINIC,NAM,516,AF,false,false,true,en-NA,+264,.na,🇳🇦,Namibia,Republic of Namibia,Windhoek,NAD
-NC,APNIC,NCL,540,OC,false,false,false,fr-NC,+687,.nc,🇳🇨,New Caledonia,New Caledonia,Nouméa,XPF
-NE,AFRINIC,NER,562,AF,false,false,true,fr-NE,+227,.ne,🇳🇪,Niger,Republic of Niger,Niamey,XOF
-NF,APNIC,NFK,574,OC,false,false,false,en-NF,+672,.nf,🇳🇫,Norfolk Island,Territory of Norfolk Island,Kingston,AUD
-NG,AFRINIC,NGA,566,AF,false,false,true,en-NG,+234,.ng,🇳🇬,Nigeria,Federal Republic of Nigeria,Abuja,NGN
-NI,LACNIC,NIC,558,NA,false,false,true,es-NI,+505,.ni,🇳🇮,Nicaragua,Republic of Nicaragua,Managua,NIO
-NL,RIPENCC,NLD,528,EU,true,true,true,nl-NL,+31,.nl,🇳🇱,Netherlands,Kingdom of the Netherlands,Amsterdam,EUR
-NO,RIPENCC,NOR,578,EU,false,true,true,no,+47,.no,🇳🇴,Norway,Kingdom of Norway,Oslo,NOK
-NP,APNIC,NPL,524,AS,false,false,true,ne-NP,+977,.np,🇳🇵,Nepal,Federal Democratic Republic of Nepal,Kathmandu,NPR
-NR,APNIC,NRU,520,OC,false,false,true,en-NR,+674,.nr,🇳🇷,Nauru,Republic of Nauru,Yaren,AUD
-NU,APNIC,NIU,570,OC,false,false,false,en-NU,+683,.nu,🇳🇺,Niue,Niue,Alofi,NZD
-NZ,APNIC,NZL,554,OC,false,false,true,"en-NZ,mi-NZ",+64,.nz,🇳🇿,New Zealand,New Zealand,Wellington,NZD
-OM,RIPENCC,OMN,512,AS,false,false,true,ar-OM,+968,.om,🇴🇲,Oman,Sultanate of Oman,Muscat,OMR
-PA,LACNIC,PAN,591,NA,false,false,true,es-PA,+507,.pa,🇵🇦,Panama,Republic of Panama,Panama City,PAB
-PE,LACNIC,PER,604,SA,false,false,true,es-PE,+51,.pe,🇵🇪,Peru,Republic of Peru,Lima,PEN
-PF,APNIC,PYF,258,OC,false,false,false,fr-PF,+689,.pf,🇵🇫,French Polynesia,French Polynesia,Papeete,XPF
-PG,APNIC,PNG,598,OC,false,false,true,"en-PG,tpi-PG",+675,.pg,🇵🇬,Papua New Guinea,Independent State of Papua New Guinea,Port Moresby,PGK
-PH,APNIC,PHL,608,AS,false,false,true,"fil-PH,en-PH",+63,.ph,🇵🇭,Philippines,Republic of the Philippines,Manila,PHP
-PK,APNIC,PAK,586,AS,false,false,true,"ur-PK,en-PK",+92,.pk,🇵🇰,Pakistan,Islamic Republic of Pakistan,Islamabad,PKR
-PL,RIPENCC,POL,616,EU,true,true,true,pl-PL,+48,.pl,🇵🇱,Poland,Republic of Poland,Warsaw,PLN
-PM,ARIN,SPM,666,NA,false,false,false,fr-PM,+508,.pm,🇵🇲,Saint Pierre and Miquelon,Overseas Collectivity of Saint-Pierre and Miquelon,Saint-Pierre,EUR
-PN,APNIC,PCN,612,OC,false,false,false,en-PN,+64,.pn,🇵🇳,Pitcairn Islands,"Pitcairn, Henderson, Ducie and Oeno Islands",Adamstown,NZD
-PR,ARIN,PRI,630,NA,false,false,false,"es-PR,en-PR",+1-787,.pr,🇵🇷,Puerto Rico,Commonwealth of Puerto Rico,San Juan,USD
-PS,RIPENCC,PSE,275,AS,false,false,false,ar-PS,+970,.ps,🇵🇸,Palestine,State of Palestine,East Jerusalem,ILS
-PT,RIPENCC,PRT,620,EU,true,true,true,pt-PT,+351,.pt,🇵🇹,Portugal,Portuguese Republic,Lisbon,EUR
-PW,APNIC,PLW,585,OC,false,false,true,en-PW,+680,.pw,🇵🇼,Palau,Republic of Palau,Ngerulmud,USD
-PY,LACNIC,PRY,600,SA,false,false,true,"es-PY,gn-PY",+595,.py,🇵🇾,Paraguay,Republic of Paraguay,Asunción,PYG
-QA,RIPENCC,QAT,634,AS,false,false,true,ar-QA,+974,.qa,🇶🇦,Qatar,State of Qatar,Doha,QAR
-RE,AFRINIC,REU,638,AF,false,false,false,fr-RE,+262,.re,🇷🇪,Réunion,La Réunion,Saint-Denis,EUR
-RO,RIPENCC,ROU,642,EU,true,true,true,ro-RO,+40,.ro,🇷🇴,Romania,Romania,Bucharest,RON
-RS,RIPENCC,SRB,688,EU,false,false,true,sr-RS,+381,.rs,🇷🇸,Serbia,Republic of Serbia,Belgrade,RSD
-RU,RIPENCC,RUS,643,EU,false,false,true,ru-RU,+7,.ru,🇷🇺,Russia,Russian Federation,Moscow,RUB
-RW,AFRINIC,RWA,646,AF,false,false,true,"rw-RW,en-RW,fr-RW,sw",+250,.rw,🇷🇼,Rwanda,Republic of Rwanda,Kigali,RWF
-SA,RIPENCC,SAU,682,AS,false,false,true,ar-SA,+966,.sa,🇸🇦,Saudi Arabia,Kingdom of Saudi Arabia,Riyadh,SAR
-SB,APNIC,SLB,090,OC,false,false,true,"en-SB,pis-SB",+677,.sb,🇸🇧,Solomon Islands,Solomon Islands,Honiara,SBD
-SC,AFRINIC,SYC,690,AF,false,false,true,"en-SC,fr-SC",+248,.sc,🇸🇨,Seychelles,Republic of Seychelles,Victoria,SCR
-SD,AFRINIC,SDN,729,AF,false,false,true,"ar-SD,en-SD",+249,.sd,🇸🇩,Sudan,Republic of the Sudan,Khartoum,SDG
-SE,RIPENCC,SWE,752,EU,true,true,true,sv-SE,+46,.se,🇸🇪,Sweden,Kingdom of Sweden,Stockholm,SEK
-SG,APNIC,SGP,702,AS,false,false,true,"en-SG,ms-SG,zh-SG,ta-SG",+65,.sg,🇸🇬,Singapore,Republic of Singapore,Singapore,SGD
-SH,ARIN,SHN,654,AF,false,false,false,en-SH,+290,.sh,🇸🇭,Saint Helena,Saint Helena,Jamestown,SHP
-SI,RIPENCC,SVN,705,EU,true,true,true,sl-SI,+386,.si,🇸🇮,Slovenia,Republic of Slovenia,Ljubljana,EUR
-SJ,RIPENCC,SJM,744,EU,false,false,false,no,+47,.sj,🇸🇯,Svalbard and Jan Mayen,Svalbard and Jan Mayen,Longyearbyen,NOK
-SK,RIPENCC,SVK,703,EU,true,true,true,sk-SK,+421,.sk,🇸🇰,Slovakia,Slovak Republic,Bratislava,EUR
-SL,AFRINIC,SLE,694,AF,false,false,true,en-SL,+232,.sl,🇸🇱,Sierra Leone,Republic of Sierra Leone,Freetown,SLE
-SM,RIPENCC,SMR,674,EU,false,false,true,it-SM,+378,.sm,🇸🇲,San Marino,Republic of San Marino,San Marino,EUR
-SN,AFRINIC,SEN,686,AF,false,false,true,"fr-SN,wo-SN",+221,.sn,🇸🇳,Senegal,Republic of Senegal,Dakar,XOF
-SO,AFRINIC,SOM,706,AF,false,false,true,"so-SO,ar-SO",+252,.so,🇸🇴,Somalia,Federal Republic of Somalia,Mogadishu,SOS
-SR,LACNIC,SUR,740,SA,false,false,true,nl-SR,+597,.sr,🇸🇷,Suriname,Republic of Suriname,Paramaribo,SRD
-SS,AFRINIC,SSD,728,AF,false,false,true,en-SS,+211,.ss,🇸🇸,South Sudan,Republic of South Sudan,Juba,SSP
-ST,AFRINIC,STP,678,AF,false,false,true,pt-ST,+239,.st,🇸🇹,Sao Tome and Principe,Democratic Republic of Sao Tome and Principe,São Tomé,STN
-SV,LACNIC,SLV,222,NA,false,false,true,es-SV,+503,.sv,🇸🇻,El Salvador,Republic of El Salvador,San Salvador,USD
-SX,LACNIC,SXM,534,NA,false,false,false,"en-SX,nl-SX",+1-721,.sx,🇸🇽,Sint Maarten,Sint Maarten,Philipsburg,ANG
-SY,RIPENCC,SYR,760,AS,false,false,true,ar-SY,+963,.sy,🇸🇾,Syria,Syrian Arab Republic,Damascus,SYP
-SZ,AFRINIC,SWZ,748,AF,false,false,true,"ss-SZ,en-SZ",+268,.sz,🇸🇿,Eswatini,Kingdom of Eswatini,Mbabane,SZL
-TC,ARIN,TCA,796,NA,false,false,false,en-TC,+1-649,.tc,🇹🇨,Turks and Caicos Islands,Turks and Caicos Islands,Cockburn Town,USD
-TD,AFRINIC,TCD,148,AF,false,false,true,"ar-TD,fr-TD",+235,.td,🇹🇩,Chad,Republic of Chad,N'Djamena,XAF
-TF,APNIC,ATF,260,AN,false,false,false,fr,+262,.tf,🇹🇫,French Southern and Antarctic Lands,French Southern and Antarctic Lands,Port-aux-Francais,EUR
-TG,AFRINIC,TGO,768,AF,false,false,true,fr-TG,+228,.tg,🇹🇬,Togo,Togolese Republic,Lomé,XOF
-TH,APNIC,THA,764,AS,false,false,true,th-TH,+66,.th,🇹🇭,Thailand,Kingdom of Thailand,Bangkok,THB
-TJ,RIPENCC,TJK,762,AS,false,false,true,"tg-TJ,ru",+992,.tj,🇹🇯,Tajikistan,Republic of Tajikistan,Dushanbe,TJS
-TK,APNIC,TKL,772,OC,false,false,false,en-TK,+690,.tk,🇹🇰,Tokelau,Tokelau Islands,"",NZD
-TL,APNIC,TLS,626,AS,false,false,true,pt-TL,+670,.tl,🇹🇱,East Timor,Democratic Republic of Timor-Leste,Dili,USD
-TM,RIPENCC,TKM,795,AS,false,false,true,tk-TM,+993,.tm,🇹🇲,Turkmenistan,Turkmenistan,Ashgabat,TMT
-TN,AFRINIC,TUN,788,AF,false,false,true,ar-TN,+216,.tn,🇹🇳,Tunisia,Republic of Tunisia,Tunis,TND
-TO,APNIC,TON,776,OC,false,false,true,"to-TO,en-TO",+676,.to,🇹🇴,Tonga,Kingdom of Tonga,Nuku'alofa,TOP
-TR,RIPENCC,TUR,792,AS,false,false,true,tr-TR,+90,.tr,🇹🇷,Turkey,Republic of Turkey,Ankara,TRY
-TT,LACNIC,TTO,780,NA,false,false,true,en-TT,+1-868,.tt,🇹🇹,Trinidad and Tobago,Republic of Trinidad and Tobago,Port of Spain,TTD
-TV,APNIC,TUV,798,OC,false,false,true,en-TV,+688,.tv,🇹🇻,Tuvalu,Tuvalu,Funafuti,AUD
-TW,APNIC,TWN,158,AS,false,false,false,zh-TW,+886,.tw,🇹🇼,Taiwan,Republic of China (Taiwan),Taipei,TWD
-TZ,AFRINIC,TZA,834,AF,false,false,true,"sw-TZ,en-TZ",+255,.tz,🇹🇿,Tanzania,United Republic of Tanzania,Dodoma,TZS
-UA,RIPENCC,UKR,804,EU,false,false,true,uk-UA,+380,.ua,🇺🇦,Ukraine,Ukraine,Kiev,UAH
-UG,AFRINIC,UGA,800,AF,false,false,true,"en-UG,sw-UG",+256,.ug,🇺🇬,Uganda,Republic of Uganda,Kampala,UGX
-UM,ARIN,UMI,581,OC,false,false,false,en-UM,+246,.um,🇺🇲,United States Minor Outlying Islands,United States Minor Outlying Islands,"Washington, D.C.",USD
-US,ARIN,USA,840,NA,false,false,true,en-US,+1,.us,🇺🇸,United States,United States of America,"Washington, D.C.",USD
-UY,LACNIC,URY,858,SA,false,false,true,es-UY,+598,.uy,🇺🇾,Uruguay,Oriental Republic of Uruguay,Montevideo,UYU
-UZ,RIPENCC,UZB,860,AS,false,false,true,uz-UZ,+998,.uz,🇺🇿,Uzbekistan,Republic of Uzbekistan,Tashkent,UZS
-VA,RIPENCC,VAT,336,EU,false,false,false,it-VA,+379,.va,🇻🇦,Vatican City,Vatican City State,Vatican City,EUR
-VC,ARIN,VCT,670,NA,false,false,true,en-VC,+1-784,.vc,🇻🇨,Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,Kingstown,XCD
-VE,LACNIC,VEN,862,SA,false,false,true,es-VE,+58,.ve,🇻🇪,Venezuela,Bolivarian Republic of Venezuela,Caracas,VED
-VG,ARIN,VGB,092,NA,false,false,false,en-VG,+1-284,.vg,🇻🇬,British Virgin Islands,Virgin Islands,Road Town,USD
-VI,ARIN,VIR,850,NA,false,false,false,en-VI,+1-340,.vi,🇻🇮,United States Virgin Islands,Virgin Islands of the United States,Charlotte Amalie,USD
-VN,APNIC,VNM,704,AS,false,false,true,vi-VN,+84,.vn,🇻🇳,Vietnam,Socialist Republic of Vietnam,Hanoi,VND
-VU,APNIC,VUT,548,OC,false,false,true,"en-VU,fr-VU",+678,.vu,🇻🇺,Vanuatu,Republic of Vanuatu,Port Vila,VUV
-WF,APNIC,WLF,876,OC,false,false,false,fr-WF,+681,.wf,🇼🇫,Wallis and Futuna,Territory of the Wallis and Futuna Islands,Mata Utu,XPF
-WS,APNIC,WSM,882,OC,false,false,true,en-WS,+685,.ws,🇼🇸,Samoa,Independent State of Samoa,Apia,WST
-YE,RIPENCC,YEM,887,AS,false,false,true,ar-YE,+967,.ye,🇾🇪,Yemen,Republic of Yemen,Sanaa,YER
-YT,APNIC,MYT,175,AF,false,false,false,fr-YT,+262,.yt,🇾🇹,Mayotte,Department of Mayotte,Mamoudzou,EUR
-ZA,AFRINIC,ZAF,710,AF,false,false,true,"af-ZA,en-ZA,zu-ZA,xh-ZA",+27,.za,🇿🇦,South Africa,Republic of South Africa,Pretoria,ZAR
-ZM,AFRINIC,ZMB,894,AF,false,false,true,en-ZM,+260,.zm,🇿🇲,Zambia,Republic of Zambia,Lusaka,ZMW
-ZW,AFRINIC,ZWE,716,AF,false,false,true,"sn-ZW,nd-ZW,en-ZW",+263,.zw,🇿🇼,Zimbabwe,Republic of Zimbabwe,Harare,ZWG
+code2,code3,numeric,continent,rir,is_eu,is_eea,is_un,languages,dial,tld,flag,name,official,capital,currency
+AD,AND,020,EU,RIPENCC,false,false,true,ca-AD,+376,.ad,🇦🇩,Andorra,Principality of Andorra,Andorra la Vella,EUR
+AE,ARE,784,AS,RIPENCC,false,false,true,ar-AE,+971,.ae,🇦🇪,United Arab Emirates,United Arab Emirates,Abu Dhabi,AED
+AF,AFG,004,AS,APNIC,false,false,true,ps-AF,+93,.af,🇦🇫,Afghanistan,Islamic Republic of Afghanistan,Kabul,AFN
+AG,ATG,028,NA,ARIN,false,false,true,en-AG,+1-268,.ag,🇦🇬,Antigua and Barbuda,Antigua and Barbuda,St. John's,XCD
+AI,AIA,660,NA,ARIN,false,false,false,en-AI,+1-264,.ai,🇦🇮,Anguilla,Anguilla,The Valley,XCD
+AL,ALB,008,EU,RIPENCC,false,false,true,sq-AL,+355,.al,🇦🇱,Albania,Republic of Albania,Tirana,ALL
+AM,ARM,051,AS,RIPENCC,false,false,true,hy-AM,+374,.am,🇦🇲,Armenia,Republic of Armenia,Yerevan,AMD
+AO,AGO,024,AF,AFRINIC,false,false,true,pt-AO,+244,.ao,🇦🇴,Angola,Republic of Angola,Luanda,AOA
+AQ,ATA,010,AN,ARIN,false,false,false,en,+672,.aq,🇦🇶,Antarctica,Antarctica,"",USD
+AR,ARG,032,SA,LACNIC,false,false,true,es-AR,+54,.ar,🇦🇷,Argentina,Argentine Republic,Buenos Aires,ARS
+AS,ASM,016,OC,APNIC,false,false,false,en-AS,+1-684,.as,🇦🇸,American Samoa,American Samoa,Pago Pago,USD
+AT,AUT,040,EU,RIPENCC,true,true,true,de-AT,+43,.at,🇦🇹,Austria,Republic of Austria,Vienna,EUR
+AU,AUS,036,OC,APNIC,false,false,true,en-AU,+61,.au,🇦🇺,Australia,Commonwealth of Australia,Canberra,AUD
+AW,ABW,533,NA,LACNIC,false,false,false,"pap-AW,nl-AW",+297,.aw,🇦🇼,Aruba,Country of Aruba,Oranjestad,AWG
+AX,ALA,248,EU,RIPENCC,false,false,false,sv-AX,+358,.ax,🇦🇽,Åland,Åland,Mariehamn,EUR
+AZ,AZE,031,AS,RIPENCC,false,false,true,az-AZ,+994,.az,🇦🇿,Azerbaijan,Republic of Azerbaijan,Baku,AZN
+BA,BIH,070,EU,RIPENCC,false,false,true,"bs-BA,sr-BA,hr-BA",+387,.ba,🇧🇦,Bosnia and Herzegovina,Bosnia and Herzegovina,Sarajevo,BAM
+BB,BRB,052,NA,ARIN,false,false,true,en-BB,+1-246,.bb,🇧🇧,Barbados,Barbados,Bridgetown,BBD
+BD,BGD,050,AS,APNIC,false,false,true,bn-BD,+880,.bd,🇧🇩,Bangladesh,People's Republic of Bangladesh,Dhaka,BDT
+BE,BEL,056,EU,RIPENCC,true,true,true,"nl-BE,fr-BE,de-BE",+32,.be,🇧🇪,Belgium,Kingdom of Belgium,Brussels,EUR
+BF,BFA,854,AF,AFRINIC,false,false,true,ff-BF,+226,.bf,🇧🇫,Burkina Faso,Burkina Faso,Ouagadougou,XOF
+BG,BGR,100,EU,RIPENCC,true,true,true,bg-BG,+359,.bg,🇧🇬,Bulgaria,Republic of Bulgaria,Sofia,BGN
+BH,BHR,048,AS,RIPENCC,false,false,true,ar-BH,+973,.bh,🇧🇭,Bahrain,Kingdom of Bahrain,Manama,BHD
+BI,BDI,108,AF,AFRINIC,false,false,true,"rn-BI,fr-BI,en-BI,sw",+257,.bi,🇧🇮,Burundi,Republic of Burundi,Gitega,BIF
+BJ,BEN,204,AF,AFRINIC,false,false,true,fr-BJ,+229,.bj,🇧🇯,Benin,Republic of Benin,Porto-Novo,XOF
+BL,BLM,652,NA,ARIN,false,false,false,fr-BL,+590,.bl,🇧🇱,Saint Barthélemy,Collectivité territoriale de Saint-Barthélemy,Gustavia,EUR
+BM,BMU,060,NA,ARIN,false,false,false,en-BM,+1-441,.bm,🇧🇲,Bermuda,Bermuda,Hamilton,BMD
+BN,BRN,096,AS,APNIC,false,false,true,ms-BN,+673,.bn,🇧🇳,Brunei,Brunei Darussalam,Bandar Seri Begawan,BND
+BO,BOL,068,SA,LACNIC,false,false,true,"es-BO,qu-BO,gn",+591,.bo,🇧🇴,Bolivia,Plurinational State of Bolivia,Sucre,BOB
+BQ,BES,535,NA,LACNIC,false,false,false,"pap,nl-BQ",+599,.bq,🇧🇶,Bonaire,Bonaire,Kralendijk,USD
+BR,BRA,076,SA,LACNIC,false,false,true,pt-BR,+55,.br,🇧🇷,Brazil,Federative Republic of Brazil,Brasília,BRL
+BS,BHS,044,NA,ARIN,false,false,true,en-BS,+1-242,.bs,🇧🇸,Bahamas,Commonwealth of The Bahamas,Nassau,BSD
+BT,BTN,064,AS,APNIC,false,false,true,dz-BT,+975,.bt,🇧🇹,Bhutan,Kingdom of Bhutan,Thimphu,BTN
+BV,BVT,074,AN,ARIN,false,false,false,no,+47,.bv,🇧🇻,Bouvet Island,Bouvet Island,"",NOK
+BW,BWA,072,AF,AFRINIC,false,false,true,en-BW,+267,.bw,🇧🇼,Botswana,Republic of Botswana,Gaborone,BWP
+BY,BLR,112,EU,RIPENCC,false,false,true,"be-BY,ru-BY",+375,.by,🇧🇾,Belarus,Republic of Belarus,Minsk,BYN
+BZ,BLZ,084,NA,LACNIC,false,false,true,en-BZ,+501,.bz,🇧🇿,Belize,Belize,Belmopan,BZD
+CA,CAN,124,NA,ARIN,false,false,true,"en-CA,fr-CA",+1,.ca,🇨🇦,Canada,Canada,Ottawa,CAD
+CC,CCK,166,AS,APNIC,false,false,false,en-CC,+61,.cc,🇨🇨,Cocos (Keeling) Islands,Territory of Cocos (Keeling) Islands,West Island,AUD
+CD,COD,180,AF,AFRINIC,false,false,true,fr-CD,+243,.cd,🇨🇩,DR Congo,Democratic Republic of the Congo,Kinshasa,CDF
+CF,CAF,140,AF,AFRINIC,false,false,true,"fr-CF,sg-CF",+236,.cf,🇨🇫,Central African Republic,Central African Republic,Bangui,XAF
+CG,COG,178,AF,AFRINIC,false,false,true,fr-CG,+242,.cg,🇨🇬,Congo,Republic of the Congo,Brazzaville,XAF
+CH,CHE,756,EU,RIPENCC,false,false,true,"de-CH,fr-CH,it-CH,rm-CH",+41,.ch,🇨🇭,Switzerland,Swiss Confederation,Bern,CHF
+CI,CIV,384,AF,AFRINIC,false,false,true,fr-CI,+225,.ci,🇨🇮,Ivory Coast,Republic of Côte d'Ivoire,Yamoussoukro,XOF
+CK,COK,184,OC,APNIC,false,false,false,en-CK,+682,.ck,🇨🇰,Cook Islands,Cook Islands,Avarua,NZD
+CL,CHL,152,SA,LACNIC,false,false,true,es-CL,+56,.cl,🇨🇱,Chile,Republic of Chile,Santiago,CLP
+CM,CMR,120,AF,AFRINIC,false,false,true,"en-CM,fr-CM",+237,.cm,🇨🇲,Cameroon,Republic of Cameroon,Yaoundé,XAF
+CN,CHN,156,AS,APNIC,false,false,true,zh-CN,+86,.cn,🇨🇳,China,People's Republic of China,Beijing,CNY
+CO,COL,170,SA,LACNIC,false,false,true,es-CO,+57,.co,🇨🇴,Colombia,Republic of Colombia,Bogotá,COP
+CR,CRI,188,NA,LACNIC,false,false,true,es-CR,+506,.cr,🇨🇷,Costa Rica,Republic of Costa Rica,San José,CRC
+CU,CUB,192,NA,LACNIC,false,false,true,es-CU,+53,.cu,🇨🇺,Cuba,Republic of Cuba,Havana,CUP
+CV,CPV,132,AF,AFRINIC,false,false,true,pt-CV,+238,.cv,🇨🇻,Cape Verde,Republic of Cabo Verde,Praia,CVE
+CW,CUW,531,NA,LACNIC,false,false,false,"pap-CW,nl-CW,en",+599,.cw,🇨🇼,Curaçao,Country of Curaçao,Willemstad,ANG
+CX,CXR,162,OC,APNIC,false,false,false,en-CX,+61,.cx,🇨🇽,Christmas Island,Territory of Christmas Island,Flying Fish Cove,AUD
+CY,CYP,196,EU,RIPENCC,true,true,true,"el-CY,tr-CY",+357,.cy,🇨🇾,Cyprus,Republic of Cyprus,Nicosia,EUR
+CZ,CZE,203,EU,RIPENCC,true,true,true,cs-CZ,+420,.cz,🇨🇿,Czechia,Czech Republic,Prague,CZK
+DE,DEU,276,EU,RIPENCC,true,true,true,de-DE,+49,.de,🇩🇪,Germany,Federal Republic of Germany,Berlin,EUR
+DJ,DJI,262,AF,AFRINIC,false,false,true,"ar-DJ,fr-DJ",+253,.dj,🇩🇯,Djibouti,Republic of Djibouti,Djibouti,DJF
+DK,DNK,208,EU,RIPENCC,true,true,true,da-DK,+45,.dk,🇩🇰,Denmark,Kingdom of Denmark,Copenhagen,DKK
+DM,DMA,212,NA,ARIN,false,false,true,en-DM,+1-767,.dm,🇩🇲,Dominica,Commonwealth of Dominica,Roseau,XCD
+DO,DOM,214,NA,LACNIC,false,false,true,es-DO,+1,.do,🇩🇴,Dominican Republic,Dominican Republic,Santo Domingo,DOP
+DZ,DZA,012,AF,AFRINIC,false,false,true,ar-DZ,+213,.dz,🇩🇿,Algeria,People's Democratic Republic of Algeria,Algiers,DZD
+EC,ECU,218,SA,LACNIC,false,false,true,es-EC,+593,.ec,🇪🇨,Ecuador,Republic of Ecuador,Quito,USD
+EE,EST,233,EU,RIPENCC,true,true,true,et-EE,+372,.ee,🇪🇪,Estonia,Republic of Estonia,Tallinn,EUR
+EG,EGY,818,AF,AFRINIC,false,false,true,ar-EG,+20,.eg,🇪🇬,Egypt,Arab Republic of Egypt,Cairo,EGP
+EH,ESH,732,AF,AFRINIC,false,false,false,"ar-EH,es",+212,.eh,🇪🇭,Western Sahara,Sahrawi Arab Democratic Republic,Laayoune,MAD
+ER,ERI,232,AF,AFRINIC,false,false,true,"ti-ER,ar-ER,en-ER",+291,.er,🇪🇷,Eritrea,State of Eritrea,Asmara,ERN
+ES,ESP,724,EU,RIPENCC,true,true,true,es-ES,+34,.es,🇪🇸,Spain,Kingdom of Spain,Madrid,EUR
+ET,ETH,231,AF,AFRINIC,false,false,true,"am-ET,aa-ET,om-ET,so-ET,ti-ET",+251,.et,🇪🇹,Ethiopia,Federal Democratic Republic of Ethiopia,Addis Ababa,ETB
+FI,FIN,246,EU,RIPENCC,true,true,true,"fi-FI,sv-FI",+358,.fi,🇫🇮,Finland,Republic of Finland,Helsinki,EUR
+FJ,FJI,242,OC,APNIC,false,false,true,en-FJ,+679,.fj,🇫🇯,Fiji,Republic of Fiji,Suva,FJD
+FK,FLK,238,SA,LACNIC,false,false,false,en-FK,+500,.fk,🇫🇰,Falkland Islands,Falkland Islands,Stanley,FKP
+FM,FSM,583,OC,APNIC,false,false,true,en-FM,+691,.fm,🇫🇲,Micronesia,Federated States of Micronesia,Palikir,USD
+FO,FRO,234,EU,RIPENCC,false,false,false,"fo-FO,da",+298,.fo,🇫🇴,Faroe Islands,Faroe Islands,Tórshavn,DKK
+FR,FRA,250,EU,RIPENCC,true,true,true,fr-FR,+33,.fr,🇫🇷,France,French Republic,Paris,EUR
+GA,GAB,266,AF,AFRINIC,false,false,true,fr-GA,+241,.ga,🇬🇦,Gabon,Gabonese Republic,Libreville,XAF
+GB,GBR,826,EU,RIPENCC,false,false,true,en-GB,+44,.uk,🇬🇧,United Kingdom,United Kingdom of Great Britain and Northern Ireland,London,GBP
+GD,GRD,308,NA,ARIN,false,false,true,en-GD,+1-473,.gd,🇬🇩,Grenada,Grenada,St. George's,XCD
+GE,GEO,268,AS,RIPENCC,false,false,true,ka-GE,+995,.ge,🇬🇪,Georgia,Georgia,Tbilisi,GEL
+GF,GUF,254,SA,LACNIC,false,false,false,fr-GF,+594,.gf,🇬🇫,French Guiana,French Guiana,Cayenne,EUR
+GG,GGY,831,EU,RIPENCC,false,false,false,"en-GG,fr",+44,.gg,🇬🇬,Guernsey,Guernsey,Saint Peter Port,GBP
+GH,GHA,288,AF,AFRINIC,false,false,true,en-GH,+233,.gh,🇬🇭,Ghana,Republic of Ghana,Accra,GHS
+GI,GIB,292,EU,RIPENCC,false,false,false,en-GI,+350,.gi,🇬🇮,Gibraltar,Gibraltar,Gibraltar,GIP
+GL,GRL,304,NA,RIPENCC,false,false,false,kl-GL,+299,.gl,🇬🇱,Greenland,Greenland,Nuuk,DKK
+GM,GMB,270,AF,AFRINIC,false,false,true,en-GM,+220,.gm,🇬🇲,Gambia,Republic of The Gambia,Banjul,GMD
+GN,GIN,324,AF,AFRINIC,false,false,true,fr-GN,+224,.gn,🇬🇳,Guinea,Republic of Guinea,Conakry,GNF
+GP,GLP,312,NA,ARIN,false,false,false,fr-GP,+590,.gp,🇬🇵,Guadeloupe,Guadeloupe,Basse-Terre,EUR
+GQ,GNQ,226,AF,AFRINIC,false,false,true,"es-GQ,fr-GQ,pt-GQ",+240,.gq,🇬🇶,Equatorial Guinea,Republic of Equatorial Guinea,Malabo,XAF
+GR,GRC,300,EU,RIPENCC,true,true,true,el-GR,+30,.gr,🇬🇷,Greece,Hellenic Republic,Athens,EUR
+GS,SGS,239,AN,LACNIC,false,false,false,en,+500,.gs,🇬🇸,South Georgia and the South Sandwich Islands,South Georgia and the South Sandwich Islands,King Edward Point,GBP
+GT,GTM,320,NA,LACNIC,false,false,true,es-GT,+502,.gt,🇬🇹,Guatemala,Republic of Guatemala,Guatemala City,GTQ
+GU,GUM,316,OC,APNIC,false,false,false,en-GU,+1-671,.gu,🇬🇺,Guam,Guam,Hagåtña,USD
+GW,GNB,624,AF,AFRINIC,false,false,true,pt-GW,+245,.gw,🇬🇼,Guinea-Bissau,Republic of Guinea-Bissau,Bissau,XOF
+GY,GUY,328,SA,LACNIC,false,false,true,en-GY,+592,.gy,🇬🇾,Guyana,Co-operative Republic of Guyana,Georgetown,GYD
+HK,HKG,344,AS,APNIC,false,false,false,"zh-HK,en-HK,zh-CN",+852,.hk,🇭🇰,Hong Kong,Hong Kong Special Administrative Region of the People's Republic of China,Hong Kong,HKD
+HM,HMD,334,AN,ARIN,false,false,false,en,+672,.hm,🇭🇲,Heard and McDonald Islands,Territory of Heard Island and McDonald Islands,"",AUD
+HN,HND,340,NA,LACNIC,false,false,true,es-HN,+504,.hn,🇭🇳,Honduras,Republic of Honduras,Tegucigalpa,HNL
+HR,HRV,191,EU,RIPENCC,true,true,true,hr-HR,+385,.hr,🇭🇷,Croatia,Republic of Croatia,Zagreb,EUR
+HT,HTI,332,NA,LACNIC,false,false,true,fr-HT,+509,.ht,🇭🇹,Haiti,Republic of Haiti,Port-au-Prince,HTG
+HU,HUN,348,EU,RIPENCC,true,true,true,hu-HU,+36,.hu,🇭🇺,Hungary,Hungary,Budapest,HUF
+ID,IDN,360,AS,APNIC,false,false,true,id-ID,+62,.id,🇮🇩,Indonesia,Republic of Indonesia,Jakarta,IDR
+IE,IRL,372,EU,RIPENCC,true,true,true,"ga-IE,en-IE",+353,.ie,🇮🇪,Ireland,Ireland,Dublin,EUR
+IL,ISR,376,AS,RIPENCC,false,false,true,he-IL,+972,.il,🇮🇱,Israel,State of Israel,Jerusalem,ILS
+IM,IMN,833,EU,RIPENCC,false,false,false,"en-IM,gv-IM",+44,.im,🇮🇲,Isle of Man,Isle of Man,Douglas,GBP
+IN,IND,356,AS,APNIC,false,false,true,"hi-IN,en-IN",+91,.in,🇮🇳,India,Republic of India,New Delhi,INR
+IO,IOT,086,AS,APNIC,false,false,false,en-IO,+246,.io,🇮🇴,British Indian Ocean Territory,British Indian Ocean Territory,Diego Garcia,USD
+IQ,IRQ,368,AS,RIPENCC,false,false,true,"ar-IQ,ku",+964,.iq,🇮🇶,Iraq,Republic of Iraq,Baghdad,IQD
+IR,IRN,364,AS,RIPENCC,false,false,true,fa-IR,+98,.ir,🇮🇷,Iran,Islamic Republic of Iran,Tehran,IRR
+IS,ISL,352,EU,RIPENCC,false,true,true,is-IS,+354,.is,🇮🇸,Iceland,Republic of Iceland,Reykjavík,ISK
+IT,ITA,380,EU,RIPENCC,true,true,true,it-IT,+39,.it,🇮🇹,Italy,Italian Republic,Rome,EUR
+JE,JEY,832,EU,RIPENCC,false,false,false,"fr,en-JE",+44,.je,🇯🇪,Jersey,Bailiwick of Jersey,St Helier,GBP
+JM,JAM,388,NA,ARIN,false,false,true,en-JM,+1-876,.jm,🇯🇲,Jamaica,Jamaica,Kingston,JMD
+JO,JOR,400,AS,RIPENCC,false,false,true,ar-JO,+962,.jo,🇯🇴,Jordan,Hashemite Kingdom of Jordan,Amman,JOD
+JP,JPN,392,AS,APNIC,false,false,true,ja-JP,+81,.jp,🇯🇵,Japan,Japan,Tokyo,JPY
+KE,KEN,404,AF,AFRINIC,false,false,true,"sw-KE,en-KE",+254,.ke,🇰🇪,Kenya,Republic of Kenya,Nairobi,KES
+KG,KGZ,417,AS,RIPENCC,false,false,true,"ky-KG,ru-KG",+996,.kg,🇰🇬,Kyrgyzstan,Kyrgyz Republic,Bishkek,KGS
+KH,KHM,116,AS,APNIC,false,false,true,km-KH,+855,.kh,🇰🇭,Cambodia,Kingdom of Cambodia,Phnom Penh,KHR
+KI,KIR,296,OC,APNIC,false,false,true,en-KI,+686,.ki,🇰🇮,Kiribati,Republic of Kiribati,Tarawa,AUD
+KM,COM,174,AF,AFRINIC,false,false,true,"fr-KM,ar-KM",+269,.km,🇰🇲,Comoros,Union of the Comoros,Moroni,KMF
+KN,KNA,659,NA,ARIN,false,false,true,en-KN,+1-869,.kn,🇰🇳,Saint Kitts and Nevis,Federation of Saint Kitts and Nevis,Basseterre,XCD
+KP,PRK,408,AS,APNIC,false,false,true,ko-KP,+850,.kp,🇰🇵,North Korea,Democratic People's Republic of Korea,Pyongyang,KPW
+KR,KOR,410,AS,APNIC,false,false,true,ko-KR,+82,.kr,🇰🇷,South Korea,Republic of Korea,Seoul,KRW
+KW,KWT,414,AS,RIPENCC,false,false,true,ar-KW,+965,.kw,🇰🇼,Kuwait,State of Kuwait,Kuwait City,KWD
+KY,CYM,136,NA,ARIN,false,false,false,en-KY,+1-345,.ky,🇰🇾,Cayman Islands,Cayman Islands,George Town,KYD
+KZ,KAZ,398,AS,RIPENCC,false,false,true,"kk-KZ,ru-KZ",+7,.kz,🇰🇿,Kazakhstan,Republic of Kazakhstan,Astana,KZT
+LA,LAO,418,AS,APNIC,false,false,true,lo-LA,+856,.la,🇱🇦,Laos,Lao People's Democratic Republic,Vientiane,LAK
+LB,LBN,422,AS,RIPENCC,false,false,true,ar-LB,+961,.lb,🇱🇧,Lebanon,Lebanese Republic,Beirut,LBP
+LC,LCA,662,NA,ARIN,false,false,true,en-LC,+1-758,.lc,🇱🇨,Saint Lucia,Saint Lucia,Castries,XCD
+LI,LIE,438,EU,RIPENCC,false,true,true,de-LI,+423,.li,🇱🇮,Liechtenstein,Principality of Liechtenstein,Vaduz,CHF
+LK,LKA,144,AS,APNIC,false,false,true,"si-LK,ta-LK",+94,.lk,🇱🇰,Sri Lanka,Democratic Socialist Republic of Sri Lanka,Colombo,LKR
+LR,LBR,430,AF,AFRINIC,false,false,true,en-LR,+231,.lr,🇱🇷,Liberia,Republic of Liberia,Monrovia,LRD
+LS,LSO,426,AF,AFRINIC,false,false,true,"st-LS,en-LS",+266,.ls,🇱🇸,Lesotho,Kingdom of Lesotho,Maseru,LSL
+LT,LTU,440,EU,RIPENCC,true,true,true,lt-LT,+370,.lt,🇱🇹,Lithuania,Republic of Lithuania,Vilnius,EUR
+LU,LUX,442,EU,RIPENCC,true,true,true,lb-LU,+352,.lu,🇱🇺,Luxembourg,Grand Duchy of Luxembourg,Luxembourg,EUR
+LV,LVA,428,EU,RIPENCC,true,true,true,lv-LV,+371,.lv,🇱🇻,Latvia,Republic of Latvia,Riga,EUR
+LY,LBY,434,AF,AFRINIC,false,false,true,ar-LY,+218,.ly,🇱🇾,Libya,State of Libya,Tripoli,LYD
+MA,MAR,504,AF,AFRINIC,false,false,true,"ar-MA,zgh-MA",+212,.ma,🇲🇦,Morocco,Kingdom of Morocco,Rabat,MAD
+MC,MCO,492,EU,RIPENCC,false,false,true,fr-MC,+377,.mc,🇲🇨,Monaco,Principality of Monaco,Monaco,EUR
+MD,MDA,498,EU,RIPENCC,false,false,true,ro-MD,+373,.md,🇲🇩,Moldova,Republic of Moldova,Chișinău,MDL
+ME,MNE,499,EU,RIPENCC,false,false,true,sr-ME,+382,.me,🇲🇪,Montenegro,Montenegro,Podgorica,EUR
+MF,MAF,663,NA,ARIN,false,false,false,fr-MF,+590,.mf,🇲🇫,Saint Martin,Saint Martin,Marigot,EUR
+MG,MDG,450,AF,AFRINIC,false,false,true,"mg-MG,fr-MG",+261,.mg,🇲🇬,Madagascar,Republic of Madagascar,Antananarivo,MGA
+MH,MHL,584,OC,APNIC,false,false,true,en-MH,+692,.mh,🇲🇭,Marshall Islands,Republic of the Marshall Islands,Majuro,USD
+MK,MKD,807,EU,RIPENCC,false,false,true,"mk-MK,sq-MK",+389,.mk,🇲🇰,North Macedonia,Republic of North Macedonia,Skopje,MKD
+ML,MLI,466,AF,AFRINIC,false,false,true,fr-ML,+223,.ml,🇲🇱,Mali,Republic of Mali,Bamako,XOF
+MM,MMR,104,AS,APNIC,false,false,true,my-MM,+95,.mm,🇲🇲,Myanmar,Republic of the Union of Myanmar,Naypyidaw,MMK
+MN,MNG,496,AS,APNIC,false,false,true,mn-MN,+976,.mn,🇲🇳,Mongolia,Mongolia,Ulaanbaatar,MNT
+MO,MAC,446,AS,APNIC,false,false,false,"zh-MO,pt,zh-CN",+853,.mo,🇲🇴,Macao,Macao Special Administrative Region of the People's Republic of China,Macao,MOP
+MP,MNP,580,OC,APNIC,false,false,false,en-MP,+1-670,.mp,🇲🇵,Northern Mariana Islands,Commonwealth of the Northern Mariana Islands,Saipan,USD
+MQ,MTQ,474,NA,ARIN,false,false,false,fr-MQ,+596,.mq,🇲🇶,Martinique,Martinique,Fort-de-France,EUR
+MR,MRT,478,AF,AFRINIC,false,false,true,ar-MR,+222,.mr,🇲🇷,Mauritania,Islamic Republic of Mauritania,Nouakchott,MRU
+MS,MSR,500,NA,ARIN,false,false,false,en-MS,+1-664,.ms,🇲🇸,Montserrat,Montserrat,Plymouth,XCD
+MT,MLT,470,EU,RIPENCC,true,true,true,"mt-MT,en-MT",+356,.mt,🇲🇹,Malta,Republic of Malta,Valletta,EUR
+MU,MUS,480,AF,AFRINIC,false,false,true,"en-MU,fr-MU",+230,.mu,🇲🇺,Mauritius,Republic of Mauritius,Port Louis,MUR
+MV,MDV,462,AS,APNIC,false,false,true,dv-MV,+960,.mv,🇲🇻,Maldives,Republic of Maldives,Male,MVR
+MW,MWI,454,AF,AFRINIC,false,false,true,en-MW,+265,.mw,🇲🇼,Malawi,Republic of Malawi,Lilongwe,MWK
+MX,MEX,484,NA,LACNIC,false,false,true,es-MX,+52,.mx,🇲🇽,Mexico,United Mexican States,Mexico City,MXN
+MY,MYS,458,AS,APNIC,false,false,true,ms-MY,+60,.my,🇲🇾,Malaysia,Malaysia,Kuala Lumpur,MYR
+MZ,MOZ,508,AF,AFRINIC,false,false,true,pt-MZ,+258,.mz,🇲🇿,Mozambique,Republic of Mozambique,Maputo,MZN
+NA,NAM,516,AF,AFRINIC,false,false,true,en-NA,+264,.na,🇳🇦,Namibia,Republic of Namibia,Windhoek,NAD
+NC,NCL,540,OC,APNIC,false,false,false,fr-NC,+687,.nc,🇳🇨,New Caledonia,New Caledonia,Nouméa,XPF
+NE,NER,562,AF,AFRINIC,false,false,true,fr-NE,+227,.ne,🇳🇪,Niger,Republic of Niger,Niamey,XOF
+NF,NFK,574,OC,APNIC,false,false,false,en-NF,+672,.nf,🇳🇫,Norfolk Island,Territory of Norfolk Island,Kingston,AUD
+NG,NGA,566,AF,AFRINIC,false,false,true,en-NG,+234,.ng,🇳🇬,Nigeria,Federal Republic of Nigeria,Abuja,NGN
+NI,NIC,558,NA,LACNIC,false,false,true,es-NI,+505,.ni,🇳🇮,Nicaragua,Republic of Nicaragua,Managua,NIO
+NL,NLD,528,EU,RIPENCC,true,true,true,nl-NL,+31,.nl,🇳🇱,Netherlands,Kingdom of the Netherlands,Amsterdam,EUR
+NO,NOR,578,EU,RIPENCC,false,true,true,no,+47,.no,🇳🇴,Norway,Kingdom of Norway,Oslo,NOK
+NP,NPL,524,AS,APNIC,false,false,true,ne-NP,+977,.np,🇳🇵,Nepal,Federal Democratic Republic of Nepal,Kathmandu,NPR
+NR,NRU,520,OC,APNIC,false,false,true,en-NR,+674,.nr,🇳🇷,Nauru,Republic of Nauru,Yaren,AUD
+NU,NIU,570,OC,APNIC,false,false,false,en-NU,+683,.nu,🇳🇺,Niue,Niue,Alofi,NZD
+NZ,NZL,554,OC,APNIC,false,false,true,"en-NZ,mi-NZ",+64,.nz,🇳🇿,New Zealand,New Zealand,Wellington,NZD
+OM,OMN,512,AS,RIPENCC,false,false,true,ar-OM,+968,.om,🇴🇲,Oman,Sultanate of Oman,Muscat,OMR
+PA,PAN,591,NA,LACNIC,false,false,true,es-PA,+507,.pa,🇵🇦,Panama,Republic of Panama,Panama City,PAB
+PE,PER,604,SA,LACNIC,false,false,true,es-PE,+51,.pe,🇵🇪,Peru,Republic of Peru,Lima,PEN
+PF,PYF,258,OC,APNIC,false,false,false,fr-PF,+689,.pf,🇵🇫,French Polynesia,French Polynesia,Papeete,XPF
+PG,PNG,598,OC,APNIC,false,false,true,"en-PG,tpi-PG",+675,.pg,🇵🇬,Papua New Guinea,Independent State of Papua New Guinea,Port Moresby,PGK
+PH,PHL,608,AS,APNIC,false,false,true,"fil-PH,en-PH",+63,.ph,🇵🇭,Philippines,Republic of the Philippines,Manila,PHP
+PK,PAK,586,AS,APNIC,false,false,true,"ur-PK,en-PK",+92,.pk,🇵🇰,Pakistan,Islamic Republic of Pakistan,Islamabad,PKR
+PL,POL,616,EU,RIPENCC,true,true,true,pl-PL,+48,.pl,🇵🇱,Poland,Republic of Poland,Warsaw,PLN
+PM,SPM,666,NA,ARIN,false,false,false,fr-PM,+508,.pm,🇵🇲,Saint Pierre and Miquelon,Overseas Collectivity of Saint-Pierre and Miquelon,Saint-Pierre,EUR
+PN,PCN,612,OC,APNIC,false,false,false,en-PN,+64,.pn,🇵🇳,Pitcairn Islands,"Pitcairn, Henderson, Ducie and Oeno Islands",Adamstown,NZD
+PR,PRI,630,NA,ARIN,false,false,false,"es-PR,en-PR",+1-787,.pr,🇵🇷,Puerto Rico,Commonwealth of Puerto Rico,San Juan,USD
+PS,PSE,275,AS,RIPENCC,false,false,false,ar-PS,+970,.ps,🇵🇸,Palestine,State of Palestine,East Jerusalem,ILS
+PT,PRT,620,EU,RIPENCC,true,true,true,pt-PT,+351,.pt,🇵🇹,Portugal,Portuguese Republic,Lisbon,EUR
+PW,PLW,585,OC,APNIC,false,false,true,en-PW,+680,.pw,🇵🇼,Palau,Republic of Palau,Ngerulmud,USD
+PY,PRY,600,SA,LACNIC,false,false,true,"es-PY,gn-PY",+595,.py,🇵🇾,Paraguay,Republic of Paraguay,Asunción,PYG
+QA,QAT,634,AS,RIPENCC,false,false,true,ar-QA,+974,.qa,🇶🇦,Qatar,State of Qatar,Doha,QAR
+RE,REU,638,AF,AFRINIC,false,false,false,fr-RE,+262,.re,🇷🇪,Réunion,La Réunion,Saint-Denis,EUR
+RO,ROU,642,EU,RIPENCC,true,true,true,ro-RO,+40,.ro,🇷🇴,Romania,Romania,Bucharest,RON
+RS,SRB,688,EU,RIPENCC,false,false,true,sr-RS,+381,.rs,🇷🇸,Serbia,Republic of Serbia,Belgrade,RSD
+RU,RUS,643,EU,RIPENCC,false,false,true,ru-RU,+7,.ru,🇷🇺,Russia,Russian Federation,Moscow,RUB
+RW,RWA,646,AF,AFRINIC,false,false,true,"rw-RW,en-RW,fr-RW,sw",+250,.rw,🇷🇼,Rwanda,Republic of Rwanda,Kigali,RWF
+SA,SAU,682,AS,RIPENCC,false,false,true,ar-SA,+966,.sa,🇸🇦,Saudi Arabia,Kingdom of Saudi Arabia,Riyadh,SAR
+SB,SLB,090,OC,APNIC,false,false,true,"en-SB,pis-SB",+677,.sb,🇸🇧,Solomon Islands,Solomon Islands,Honiara,SBD
+SC,SYC,690,AF,AFRINIC,false,false,true,"en-SC,fr-SC",+248,.sc,🇸🇨,Seychelles,Republic of Seychelles,Victoria,SCR
+SD,SDN,729,AF,AFRINIC,false,false,true,"ar-SD,en-SD",+249,.sd,🇸🇩,Sudan,Republic of the Sudan,Khartoum,SDG
+SE,SWE,752,EU,RIPENCC,true,true,true,sv-SE,+46,.se,🇸🇪,Sweden,Kingdom of Sweden,Stockholm,SEK
+SG,SGP,702,AS,APNIC,false,false,true,"en-SG,ms-SG,zh-SG,ta-SG",+65,.sg,🇸🇬,Singapore,Republic of Singapore,Singapore,SGD
+SH,SHN,654,AF,ARIN,false,false,false,en-SH,+290,.sh,🇸🇭,Saint Helena,Saint Helena,Jamestown,SHP
+SI,SVN,705,EU,RIPENCC,true,true,true,sl-SI,+386,.si,🇸🇮,Slovenia,Republic of Slovenia,Ljubljana,EUR
+SJ,SJM,744,EU,RIPENCC,false,false,false,no,+47,.sj,🇸🇯,Svalbard and Jan Mayen,Svalbard and Jan Mayen,Longyearbyen,NOK
+SK,SVK,703,EU,RIPENCC,true,true,true,sk-SK,+421,.sk,🇸🇰,Slovakia,Slovak Republic,Bratislava,EUR
+SL,SLE,694,AF,AFRINIC,false,false,true,en-SL,+232,.sl,🇸🇱,Sierra Leone,Republic of Sierra Leone,Freetown,SLE
+SM,SMR,674,EU,RIPENCC,false,false,true,it-SM,+378,.sm,🇸🇲,San Marino,Republic of San Marino,San Marino,EUR
+SN,SEN,686,AF,AFRINIC,false,false,true,"fr-SN,wo-SN",+221,.sn,🇸🇳,Senegal,Republic of Senegal,Dakar,XOF
+SO,SOM,706,AF,AFRINIC,false,false,true,"so-SO,ar-SO",+252,.so,🇸🇴,Somalia,Federal Republic of Somalia,Mogadishu,SOS
+SR,SUR,740,SA,LACNIC,false,false,true,nl-SR,+597,.sr,🇸🇷,Suriname,Republic of Suriname,Paramaribo,SRD
+SS,SSD,728,AF,AFRINIC,false,false,true,en-SS,+211,.ss,🇸🇸,South Sudan,Republic of South Sudan,Juba,SSP
+ST,STP,678,AF,AFRINIC,false,false,true,pt-ST,+239,.st,🇸🇹,Sao Tome and Principe,Democratic Republic of Sao Tome and Principe,São Tomé,STN
+SV,SLV,222,NA,LACNIC,false,false,true,es-SV,+503,.sv,🇸🇻,El Salvador,Republic of El Salvador,San Salvador,USD
+SX,SXM,534,NA,LACNIC,false,false,false,"en-SX,nl-SX",+1-721,.sx,🇸🇽,Sint Maarten,Sint Maarten,Philipsburg,ANG
+SY,SYR,760,AS,RIPENCC,false,false,true,ar-SY,+963,.sy,🇸🇾,Syria,Syrian Arab Republic,Damascus,SYP
+SZ,SWZ,748,AF,AFRINIC,false,false,true,"ss-SZ,en-SZ",+268,.sz,🇸🇿,Eswatini,Kingdom of Eswatini,Mbabane,SZL
+TC,TCA,796,NA,ARIN,false,false,false,en-TC,+1-649,.tc,🇹🇨,Turks and Caicos Islands,Turks and Caicos Islands,Cockburn Town,USD
+TD,TCD,148,AF,AFRINIC,false,false,true,"ar-TD,fr-TD",+235,.td,🇹🇩,Chad,Republic of Chad,N'Djamena,XAF
+TF,ATF,260,AN,APNIC,false,false,false,fr,+262,.tf,🇹🇫,French Southern and Antarctic Lands,French Southern and Antarctic Lands,Port-aux-Francais,EUR
+TG,TGO,768,AF,AFRINIC,false,false,true,fr-TG,+228,.tg,🇹🇬,Togo,Togolese Republic,Lomé,XOF
+TH,THA,764,AS,APNIC,false,false,true,th-TH,+66,.th,🇹🇭,Thailand,Kingdom of Thailand,Bangkok,THB
+TJ,TJK,762,AS,RIPENCC,false,false,true,"tg-TJ,ru",+992,.tj,🇹🇯,Tajikistan,Republic of Tajikistan,Dushanbe,TJS
+TK,TKL,772,OC,APNIC,false,false,false,en-TK,+690,.tk,🇹🇰,Tokelau,Tokelau Islands,"",NZD
+TL,TLS,626,AS,APNIC,false,false,true,pt-TL,+670,.tl,🇹🇱,East Timor,Democratic Republic of Timor-Leste,Dili,USD
+TM,TKM,795,AS,RIPENCC,false,false,true,tk-TM,+993,.tm,🇹🇲,Turkmenistan,Turkmenistan,Ashgabat,TMT
+TN,TUN,788,AF,AFRINIC,false,false,true,ar-TN,+216,.tn,🇹🇳,Tunisia,Republic of Tunisia,Tunis,TND
+TO,TON,776,OC,APNIC,false,false,true,"to-TO,en-TO",+676,.to,🇹🇴,Tonga,Kingdom of Tonga,Nuku'alofa,TOP
+TR,TUR,792,AS,RIPENCC,false,false,true,tr-TR,+90,.tr,🇹🇷,Turkey,Republic of Turkey,Ankara,TRY
+TT,TTO,780,NA,LACNIC,false,false,true,en-TT,+1-868,.tt,🇹🇹,Trinidad and Tobago,Republic of Trinidad and Tobago,Port of Spain,TTD
+TV,TUV,798,OC,APNIC,false,false,true,en-TV,+688,.tv,🇹🇻,Tuvalu,Tuvalu,Funafuti,AUD
+TW,TWN,158,AS,APNIC,false,false,false,zh-TW,+886,.tw,🇹🇼,Taiwan,Republic of China (Taiwan),Taipei,TWD
+TZ,TZA,834,AF,AFRINIC,false,false,true,"sw-TZ,en-TZ",+255,.tz,🇹🇿,Tanzania,United Republic of Tanzania,Dodoma,TZS
+UA,UKR,804,EU,RIPENCC,false,false,true,uk-UA,+380,.ua,🇺🇦,Ukraine,Ukraine,Kiev,UAH
+UG,UGA,800,AF,AFRINIC,false,false,true,"en-UG,sw-UG",+256,.ug,🇺🇬,Uganda,Republic of Uganda,Kampala,UGX
+UM,UMI,581,OC,ARIN,false,false,false,en-UM,+246,.um,🇺🇲,United States Minor Outlying Islands,United States Minor Outlying Islands,"Washington, D.C.",USD
+US,USA,840,NA,ARIN,false,false,true,en-US,+1,.us,🇺🇸,United States,United States of America,"Washington, D.C.",USD
+UY,URY,858,SA,LACNIC,false,false,true,es-UY,+598,.uy,🇺🇾,Uruguay,Oriental Republic of Uruguay,Montevideo,UYU
+UZ,UZB,860,AS,RIPENCC,false,false,true,uz-UZ,+998,.uz,🇺🇿,Uzbekistan,Republic of Uzbekistan,Tashkent,UZS
+VA,VAT,336,EU,RIPENCC,false,false,false,it-VA,+379,.va,🇻🇦,Vatican City,Vatican City State,Vatican City,EUR
+VC,VCT,670,NA,ARIN,false,false,true,en-VC,+1-784,.vc,🇻🇨,Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,Kingstown,XCD
+VE,VEN,862,SA,LACNIC,false,false,true,es-VE,+58,.ve,🇻🇪,Venezuela,Bolivarian Republic of Venezuela,Caracas,VED
+VG,VGB,092,NA,ARIN,false,false,false,en-VG,+1-284,.vg,🇻🇬,British Virgin Islands,Virgin Islands,Road Town,USD
+VI,VIR,850,NA,ARIN,false,false,false,en-VI,+1-340,.vi,🇻🇮,United States Virgin Islands,Virgin Islands of the United States,Charlotte Amalie,USD
+VN,VNM,704,AS,APNIC,false,false,true,vi-VN,+84,.vn,🇻🇳,Vietnam,Socialist Republic of Vietnam,Hanoi,VND
+VU,VUT,548,OC,APNIC,false,false,true,"en-VU,fr-VU",+678,.vu,🇻🇺,Vanuatu,Republic of Vanuatu,Port Vila,VUV
+WF,WLF,876,OC,APNIC,false,false,false,fr-WF,+681,.wf,🇼🇫,Wallis and Futuna,Territory of the Wallis and Futuna Islands,Mata Utu,XPF
+WS,WSM,882,OC,APNIC,false,false,true,en-WS,+685,.ws,🇼🇸,Samoa,Independent State of Samoa,Apia,WST
+YE,YEM,887,AS,RIPENCC,false,false,true,ar-YE,+967,.ye,🇾🇪,Yemen,Republic of Yemen,Sanaa,YER
+YT,MYT,175,AF,AFRINIC,false,false,false,fr-YT,+262,.yt,🇾🇹,Mayotte,Department of Mayotte,Mamoudzou,EUR
+ZA,ZAF,710,AF,AFRINIC,false,false,true,"af-ZA,en-ZA,zu-ZA,xh-ZA",+27,.za,🇿🇦,South Africa,Republic of South Africa,Pretoria,ZAR
+ZM,ZMB,894,AF,AFRINIC,false,false,true,en-ZM,+260,.zm,🇿🇲,Zambia,Republic of Zambia,Lusaka,ZMW
+ZW,ZWE,716,AF,AFRINIC,false,false,true,"sn-ZW,nd-ZW,en-ZW",+263,.zw,🇿🇼,Zimbabwe,Republic of Zimbabwe,Harare,ZWG

@@ -54,10 +54,10 @@ impl Subdivision {
     }
 
     /// Country code
-    pub const fn country(&self) -> crate::Country {
+    pub const fn country(&self) -> Country {
         match self {
         {%- for obj in subdivisions %}
-            Self::{{ obj.code | underscore }} => crate::Country::{{ obj.country }},
+            Self::{{ obj.code | underscore }} => Country::{{ obj.country }},
         {%- endfor %}
         }
     }
