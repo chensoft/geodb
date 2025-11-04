@@ -20,7 +20,7 @@ BB,BRB,052,NA,ARIN,false,false,true,en-BB,+1-246,.bb,🇧🇧,Barbados,Barbados,
 BD,BGD,050,AS,APNIC,false,false,true,bn-BD,+880,.bd,🇧🇩,Bangladesh,People's Republic of Bangladesh,Dhaka,BDT
 BE,BEL,056,EU,RIPENCC,true,true,true,"nl-BE,fr-BE,de-BE",+32,.be,🇧🇪,Belgium,Kingdom of Belgium,Brussels,EUR
 BF,BFA,854,AF,AFRINIC,false,false,true,ff-BF,+226,.bf,🇧🇫,Burkina Faso,Burkina Faso,Ouagadougou,XOF
-BG,BGR,100,EU,RIPENCC,true,true,true,bg-BG,+359,.bg,🇧🇬,Bulgaria,Republic of Bulgaria,Sofia,BGN
+BG,BGR,100,EU,RIPENCC,true,true,true,bg-BG,+359,.bg,🇧🇬,Bulgaria,Republic of Bulgaria,Sofia,EUR
 BH,BHR,048,AS,RIPENCC,false,false,true,ar-BH,+973,.bh,🇧🇭,Bahrain,Kingdom of Bahrain,Manama,BHD
 BI,BDI,108,AF,AFRINIC,false,false,true,"rn-BI,fr-BI,en-BI,sw",+257,.bi,🇧🇮,Burundi,Republic of Burundi,Gitega,BIF
 BJ,BEN,204,AF,AFRINIC,false,false,true,fr-BJ,+229,.bj,🇧🇯,Benin,Republic of Benin,Porto-Novo,XOF
