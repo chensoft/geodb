@@ -216,7 +216,7 @@ AZ-ZAN,AZ,Rayon,,Zangilan,Zəngilan
 AZ-ZAQ,AZ,Rayon,,Zagatala,Zaqatala
 AZ-ZAR,AZ,Rayon,,Zardab,Zərdab
 BA-BIH,BA,Entity,,Federation of Bosnia and Herzegovina,Federacija Bosne i Hercegovine
-BA-BRC,BA,District,,Brčko,Brčko
+BA-BRC,BA,District with Special Status,,Brčko District,Brčko distrikt
 BA-SRP,BA,Entity,,Republika Srpska,Republika Srpska
 BB-01,BB,Parish,,Christ Church,Christ Church
 BB-02,BB,Parish,,Saint Andrew,Saint Andrew
@@ -314,19 +314,23 @@ BE-WHT,BE,Province,BE-WAL,Hainaut,Hainaut
 BE-WLG,BE,Province,BE-WAL,Liège,Liège
 BE-WLX,BE,Province,BE-WAL,Luxembourg,Luxembourg
 BE-WNA,BE,Province,BE-WAL,Namur,Namur
-BF-01,BF,Region,,Boucle du Mouhoun,Boucle du Mouhoun
-BF-02,BF,Region,,Cascades,Cascades
-BF-03,BF,Region,,Centre,Centre
-BF-04,BF,Region,,Centre-Est,Centre-Est
-BF-05,BF,Region,,Centre-Nord,Centre-Nord
-BF-06,BF,Region,,Centre-Ouest,Centre-Ouest
-BF-07,BF,Region,,Centre-Sud,Centre-Sud
-BF-08,BF,Region,,Est,Est
-BF-09,BF,Region,,Hauts-Bassins,Hauts-Bassins
-BF-10,BF,Region,,Nord,Nord
-BF-11,BF,Region,,Plateau-Central,Plateau-Central
-BF-12,BF,Region,,Sahel,Sahel
-BF-13,BF,Region,,Sud-Ouest,Sud-Ouest
+BF-01,BF,Region,,Bankui,Bankui
+BF-02,BF,Region,,Tannounyan,Tannounyan
+BF-03,BF,Region,,Kadiogo,Kadiogo
+BF-04,BF,Region,,Nakambé,Nakambé
+BF-05,BF,Region,,Koulsé,Koulsé
+BF-06,BF,Region,,Nando,Nando
+BF-07,BF,Region,,Nazinon,Nazinon
+BF-08,BF,Region,,Goulmou,Goulmou
+BF-09,BF,Region,,Guiriko,Guiriko
+BF-10,BF,Region,,Yaadga,Yaadga
+BF-11,BF,Region,,Oubri,Oubri
+BF-12,BF,Region,,Liptako,Liptako
+BF-13,BF,Region,,Djôrô,Djôrô
+BF-RSRB,BF,Region,,Sirba,Sirba
+BF-RSRU,BF,Region,,Sourou,Sourou
+BF-RSUM,BF,Region,,Soum,Soum
+BF-RTPA,BF,Region,,Tapoa,Tapoa
 BF-BAL,BF,Province,BF-01,Bale,Balé
 BF-BAM,BF,Province,BF-05,Bam,Bam
 BF-BAN,BF,Province,BF-01,Banwa,Banwa
@@ -336,42 +340,44 @@ BF-BLG,BF,Province,BF-04,Boulgou,Boulgou
 BF-BLK,BF,Province,BF-06,Boulkiemde,Boulkiemdé
 BF-COM,BF,Province,BF-02,Comoe,Comoé
 BF-GAN,BF,Province,BF-11,Ganzourgou,Ganzourgou
-BF-GNA,BF,Province,BF-08,Gnagna,Gnagna
+BF-GNA,BF,Province,BF-RSRB,Gnagna,Gnagna
 BF-GOU,BF,Province,BF-08,Gourma,Gourma
 BF-HOU,BF,Province,BF-09,Houet,Houet
 BF-IOB,BF,Province,BF-13,Ioba,Ioba
 BF-KAD,BF,Province,BF-03,Kadiogo,Kadiogo
 BF-KEN,BF,Province,BF-09,Kenedougou,Kénédougou
-BF-KMD,BF,Province,BF-08,Komondjari,Komondjari
+BF-KMD,BF,Province,BF-RSRB,Komondjari,Komondjari
 BF-KMP,BF,Province,BF-08,Kompienga,Kompienga
-BF-KOP,BF,Province,BF-04,Kossi,Kossi
-BF-KOS,BF,Province,BF-01,Koulpelogo,Koulpélogo
-BF-KOT,BF,Province,BF-04,Kouritenga,Kouritenga
+BF-KOP,BF,Province,BF-04,Koulpelogo,Koulpélogo
+BF-KOS,BF,Province,BF-RSRU,Kossin,Kossin
+BF-KOT,BF,Province,BF-04,Kourittenga,Kourittenga
 BF-KOW,BF,Province,BF-11,Kourweogo,Kourwéogo
 BF-LER,BF,Province,BF-02,Leraba,Léraba
 BF-LOR,BF,Province,BF-10,Loroum,Loroum
 BF-MOU,BF,Province,BF-01,Mouhoun,Mouhoun
-BF-NAM,BF,Province,BF-05,Nahouri,Nahouri
-BF-NAO,BF,Province,BF-07,Namentenga,Namentenga
-BF-NAY,BF,Province,BF-01,Nayala,Nayala
+BF-NAM,BF,Province,BF-05,Namentenga,Namentenga
+BF-NAO,BF,Province,BF-07,Nahouri,Nahouri
+BF-NAY,BF,Province,BF-RSRU,Nayala,Nayala
 BF-NOU,BF,Province,BF-13,Noumbiel,Noumbiel
-BF-OUB,BF,Province,BF-11,Oubritenga,Oubritenga
+BF-OUB,BF,Province,BF-11,Bassitenga,Bassitenga
 BF-OUD,BF,Province,BF-12,Oudalan,Oudalan
 BF-PAS,BF,Province,BF-10,Passore,Passoré
 BF-PON,BF,Province,BF-13,Poni,Poni
-BF-SEN,BF,Province,BF-12,Sanguie,Sanguié
-BF-SIS,BF,Province,BF-06,Sanmatenga,Sanmatenga
-BF-SMT,BF,Province,BF-05,Seno,Séno
-BF-SNG,BF,Province,BF-06,Sissili,Sissili
-BF-SOM,BF,Province,BF-12,Soum,Soum
-BF-SOR,BF,Province,BF-01,Sourou,Sourou
-BF-TAP,BF,Province,BF-08,Tapoa,Tapoa
+BF-SEN,BF,Province,BF-12,Seno,Séno
+BF-SIS,BF,Province,BF-06,Sissili,Sissili
+BF-SMT,BF,Province,BF-05,Sandbondtenga,Sandbondtenga
+BF-SNG,BF,Province,BF-06,Sanguie,Sanguié
+BF-SOM,BF,Province,BF-RSUM,Djelgodji,Djelgodji
+BF-SOR,BF,Province,BF-RSRU,Sourou,Sourou
+BF-TAP,BF,Province,BF-RTPA,Gobnangou,Gobnangou
 BF-TUI,BF,Province,BF-09,Tuy,Tuy
 BF-YAG,BF,Province,BF-12,Yagha,Yagha
 BF-YAT,BF,Province,BF-10,Yatenga,Yatenga
 BF-ZIR,BF,Province,BF-06,Ziro,Ziro
 BF-ZON,BF,Province,BF-10,Zondoma,Zondoma
 BF-ZOU,BF,Province,BF-07,Zoundweogo,Zoundwéogo
+BF-PDMG,BF,Province,BF-RTPA,Dyamongou,Dyamongou
+BF-PKPL,BF,Province,BF-RSUM,Karo-Peli,Karo-Peli
 BG-01,BG,District,,Blagoevgrad,Благоевград
 BG-02,BG,District,,Burgas,Бургас
 BG-03,BG,District,,Varna,Варна
@@ -949,7 +955,7 @@ DO-39,DO,Region,,Higuamo,Higuamo
 DO-40,DO,Region,,Ozama,Ozama
 DO-41,DO,Region,,Valdesia,Valdesia
 DO-42,DO,Region,,Yuma,Yuma
-DO-01,DO,District,DO-40,Santo Domingo,Santo Domingo
+DO-01,DO,District,DO-40,National District,Distrito Nacional
 DO-02,DO,Province,DO-41,Azua,Azua
 DO-03,DO,Province,DO-38,Baoruco,Baoruco
 DO-04,DO,Province,DO-38,Barahona,Barahona
@@ -1198,12 +1204,12 @@ ES-CE,ES,Autonomous City,,Ceuta,Ceuta
 ES-CL,ES,Autonomous Community,,Castile and León,Castilla y León
 ES-CM,ES,Autonomous Community,,Castile-La Mancha,Castilla-La Mancha
 ES-CN,ES,Autonomous Community,,Canary Islands,Canarias
-ES-CT,ES,Autonomous Community,,Catalonia,Catalonia
+ES-CT,ES,Autonomous Community,,Catalonia,Catalunya
 ES-EX,ES,Autonomous Community,,Extremadura,Extremadura
 ES-GA,ES,Autonomous Community,,Galicia,Galicia
 ES-IB,ES,Autonomous Community,,Balearic Islands,Illes Balears
-ES-MC,ES,Autonomous Community,,Murcia,Murcia
-ES-MD,ES,Autonomous Community,,Madrid,Madrid
+ES-MC,ES,Autonomous Community,,Region of Murcia,Región de Murcia
+ES-MD,ES,Autonomous Community,,Community of Madrid,Comunidad de Madrid
 ES-ML,ES,Autonomous City,,Melilla,Melilla
 ES-NC,ES,Autonomous Community,,Navarre,Navarra
 ES-PV,ES,Autonomous Community,,Basque Country,Euskadi
@@ -1222,7 +1228,7 @@ ES-CA,ES,Province,ES-AN,Cádiz,Cádiz
 ES-CC,ES,Province,ES-EX,Cáceres,Cáceres
 ES-CO,ES,Province,ES-AN,Córdoba,Córdoba
 ES-CR,ES,Province,ES-CM,Ciudad Real,Ciudad Real
-ES-CS,ES,Province,ES-VC,Grau de Castelló,Castellón
+ES-CS,ES,Province,ES-VC,Castellón,Castellón
 ES-CU,ES,Province,ES-CM,Cuenca,Cuenca
 ES-GC,ES,Province,ES-CN,Las Palmas,Las Palmas
 ES-GI,ES,Province,ES-CT,Girona,Girona
@@ -1876,48 +1882,48 @@ HT-OU,HT,Department,,West,Ouest
 HT-SD,HT,Department,,South,Sud
 HT-SE,HT,Department,,Southeast,Sud-Est
 HU-BA,HU,County,,Baranya,Baranya
-HU-BC,HU,City,,Békéscsaba,Békéscsaba
+HU-BC,HU,City with County Rights,,Békéscsaba,Békéscsaba
 HU-BE,HU,County,,Békés,Békés
 HU-BK,HU,County,,Bács-Kiskun,Bács-Kiskun
 HU-BU,HU,Capital City,,Budapest,Budapest
 HU-BZ,HU,County,,Borsod-Abaúj-Zemplén,Borsod-Abaúj-Zemplén
 HU-CS,HU,County,,Csongrád-Csanád,Csongrád-Csanád
-HU-DE,HU,City,,Debrecen,Debrecen
-HU-DU,HU,City,,Dunaújváros,Dunaújváros
-HU-EG,HU,City,,Eger,Eger
-HU-ER,HU,City,,Érd,Érd
+HU-DE,HU,City with County Rights,,Debrecen,Debrecen
+HU-DU,HU,City with County Rights,,Dunaújváros,Dunaújváros
+HU-EG,HU,City with County Rights,,Eger,Eger
+HU-ER,HU,City with County Rights,,Érd,Érd
 HU-FE,HU,County,,Fejér,Fejér
 HU-GS,HU,County,,Győr-Moson-Sopron,Győr-Moson-Sopron
-HU-GY,HU,City,,Győr,Győr
+HU-GY,HU,City with County Rights,,Győr,Győr
 HU-HB,HU,County,,Hajdú-Bihar,Hajdú-Bihar
 HU-HE,HU,County,,Heves,Heves
-HU-HV,HU,City,,Hódmezővásárhely,Hódmezővásárhely
+HU-HV,HU,City with County Rights,,Hódmezővásárhely,Hódmezővásárhely
 HU-JN,HU,County,,Jász-Nagykun-Szolnok,Jász-Nagykun-Szolnok
 HU-KE,HU,County,,Komárom-Esztergom,Komárom-Esztergom
-HU-KM,HU,City,,Kecskemét,Kecskemét
-HU-KV,HU,City,,Kaposvár,Kaposvár
-HU-MI,HU,City,,Miskolc,Miskolc
-HU-NK,HU,City,,Nagykanizsa,Nagykanizsa
+HU-KM,HU,City with County Rights,,Kecskemét,Kecskemét
+HU-KV,HU,City with County Rights,,Kaposvár,Kaposvár
+HU-MI,HU,City with County Rights,,Miskolc,Miskolc
+HU-NK,HU,City with County Rights,,Nagykanizsa,Nagykanizsa
 HU-NO,HU,County,,Nógrád,Nógrád
-HU-NY,HU,City,,Nyíregyháza,Nyíregyháza
+HU-NY,HU,City with County Rights,,Nyíregyháza,Nyíregyháza
 HU-PE,HU,County,,Pest,Pest
-HU-PS,HU,City,,Pécs,Pécs
-HU-SD,HU,City,,Szeged,Szeged
-HU-SF,HU,City,,Székesfehérvár,Székesfehérvár
-HU-SH,HU,City,,Szombathely,Szombathely
-HU-SK,HU,City,,Szolnok,Szolnok
-HU-SN,HU,City,,Sopron,Sopron
+HU-PS,HU,City with County Rights,,Pécs,Pécs
+HU-SD,HU,City with County Rights,,Szeged,Szeged
+HU-SF,HU,City with County Rights,,Székesfehérvár,Székesfehérvár
+HU-SH,HU,City with County Rights,,Szombathely,Szombathely
+HU-SK,HU,City with County Rights,,Szolnok,Szolnok
+HU-SN,HU,City with County Rights,,Sopron,Sopron
 HU-SO,HU,County,,Somogy,Somogy
-HU-SS,HU,City,,Szekszárd,Szekszárd
-HU-ST,HU,City,,Salgótarján,Salgótarján
+HU-SS,HU,City with County Rights,,Szekszárd,Szekszárd
+HU-ST,HU,City with County Rights,,Salgótarján,Salgótarján
 HU-SZ,HU,County,,Szabolcs-Szatmár-Bereg,Szabolcs-Szatmár-Bereg
-HU-TB,HU,City,,Tatabánya,Tatabánya
+HU-TB,HU,City with County Rights,,Tatabánya,Tatabánya
 HU-TO,HU,County,,Tolna,Tolna
 HU-VA,HU,County,,Vas,Vas
 HU-VE,HU,County,,Veszprém,Veszprém
-HU-VM,HU,City,,Veszprém,Veszprém
+HU-VM,HU,City with County Rights,,Veszprém,Veszprém
 HU-ZA,HU,County,,Zala,Zala
-HU-ZE,HU,City,,Zalaegerszeg,Zalaegerszeg
+HU-ZE,HU,City with County Rights,,Zalaegerszeg,Zalaegerszeg
 ID-JW,ID,Geographical Unit,,Java,Jawa
 ID-KA,ID,Geographical Unit,,Kalimantan,Kalimantan
 ID-ML,ID,Geographical Unit,,Moluccas,Maluku
@@ -2063,7 +2069,7 @@ IR-05,IR,Province,,Kermanshah,کرمانشاه
 IR-06,IR,Province,,Khuzestan,خوزستان
 IR-07,IR,Province,,Fars,فارس
 IR-08,IR,Province,,Kerman,کرمان
-IR-09,IR,Province,,Central Khorasan,خراسان رضوی
+IR-09,IR,Province,,Razavi Khorasan,خراسان رضوی
 IR-10,IR,Province,,Isfahan,اصفهان
 IR-11,IR,Province,,Sistan and Baluchestan,سیستان و بلوچستان
 IR-12,IR,Province,,Kurdistan,کردستان
@@ -2096,16 +2102,16 @@ IS-8,IS,Region,,Southern Region,Suðurland
 IS-AKN,IS,Municipality,IS-3,Akranes,Akraneskaupstaður
 IS-AKU,IS,Municipality,IS-6,Akureyri,Akureyrarbær
 IS-ARN,IS,Municipality,IS-4,Arnes,Árneshreppur
-IS-ASA,IS,Municipality,IS-8,Asa,Ásahreppur
-IS-BLA,IS,Municipality,IS-8,Blaskoga,Bláskógabyggð
-IS-BOG,IS,Municipality,IS-3,Borgar,Borgarbyggð
+IS-ASA,IS,Municipality,IS-8,Ásahreppur,Ásahreppur
+IS-BLA,IS,Municipality,IS-8,Bláskógabyggð,Bláskógabyggð
+IS-BOG,IS,Municipality,IS-3,Borgarbyggð,Borgarbyggð
 IS-BOL,IS,Municipality,IS-4,Bolungarvik,Bolungarvíkurkaupstaður
-IS-DAB,IS,Municipality,IS-3,Dala,Dalabyggð
+IS-DAB,IS,Municipality,IS-3,Dalabyggð,Dalabyggð
 IS-DAV,IS,Municipality,IS-6,Dalvik,Dalvíkurbyggð
 IS-EOM,IS,Municipality,IS-3,Eyja and Miklaholt,Eyja- og Miklaholtshreppur
 IS-EYF,IS,Municipality,IS-6,Eyjafjordur,Eyjafjarðarsveit
-IS-FJD,IS,Municipality,IS-7,Fjarda,Fjarðabyggð
-IS-FJL,IS,Municipality,IS-6,Fjalla,Fjallabyggð
+IS-FJD,IS,Municipality,IS-7,Fjarðabyggð,Fjarðabyggð
+IS-FJL,IS,Municipality,IS-6,Fjallabyggð,Fjallabyggð
 IS-FLA,IS,Municipality,IS-8,Floa,Flóahreppur
 IS-FLR,IS,Municipality,IS-7,Fljotsdalur,Fljótsdalshreppur
 IS-GAR,IS,Municipality,IS-1,Garda,Garðabær
@@ -2155,7 +2161,7 @@ IS-TAL,IS,Municipality,IS-4,Talknafjordur,Tálknafjarðarhreppur
 IS-THG,IS,Municipality,IS-6,Thingeyjar,Þingeyjarsveit
 IS-TJO,IS,Municipality,IS-6,Tjornes,Tjörneshreppur
 IS-VEM,IS,Municipality,IS-8,Vestmannaeyja,Vestmannaeyjabær
-IS-VER,IS,Municipality,IS-4,Western,Vesturbyggð
+IS-VER,IS,Municipality,IS-4,Vesturbyggð,Vesturbyggð
 IS-VOP,IS,Municipality,IS-7,Vopnafjordur,Vopnafjarðarhreppur
 IT-21,IT,Region,,Piedmont,Piemonte
 IT-23,IT,Autonomous Region,,Aosta Valley,Valle d'Aosta
@@ -3047,15 +3053,15 @@ MK-815,MK,Municipality,,Čair,Чаир
 MK-816,MK,Municipality,,Čučer-Sandevo,Чучер-Сандево
 MK-817,MK,Municipality,,Šuto Orizari,Шуто Оризари
 ML-1,ML,Region,,Kayes,Kayes
-ML-10,ML,Region,,Koulikoro,Koulikoro
-ML-2,ML,Region,,Sikasso,Sikasso
-ML-3,ML,Region,,Ségou,Ségou
-ML-4,ML,Region,,Mopti,Mopti
-ML-5,ML,Region,,Tombouctou,Tombouctou
-ML-6,ML,Region,,Gao,Gao
-ML-7,ML,Region,,Kidal,Kidal
-ML-8,ML,Region,,Ménaka,Ménaka
-ML-9,ML,Region,,Taoudénit,Taoudénit
+ML-10,ML,Region,,Taoudénit,Taoudénit
+ML-2,ML,Region,,Koulikoro,Koulikoro
+ML-3,ML,Region,,Sikasso,Sikasso
+ML-4,ML,Region,,Ségou,Ségou
+ML-5,ML,Region,,Mopti,Mopti
+ML-6,ML,Region,,Tombouctou,Tombouctou
+ML-7,ML,Region,,Gao,Gao
+ML-8,ML,Region,,Kidal,Kidal
+ML-9,ML,Region,,Ménaka,Ménaka
 ML-BKO,ML,District,,Bamako,Bamako
 MM-01,MM,Region,,Sagaing,စစ်ကိုင်းတိုင်းဒေသကြီး
 MM-02,MM,Region,,Bago,ပဲခူးတိုင်းဒေသကြီး
@@ -3411,7 +3417,7 @@ NP-P1,NP,Province,,Koshi,कोशी
 NP-P2,NP,Province,,Madhesh,मधेश
 NP-P3,NP,Province,,Bagmati,बागमती
 NP-P4,NP,Province,,Gandaki,गण्डकी
-NP-P5,NP,Province,,Lumbini,कोशी
+NP-P5,NP,Province,,Lumbini,लुम्बिनी
 NP-P6,NP,Province,,Karnali,कर्णाली
 NP-P7,NP,Province,,Sudurpashchim,सुदूर-पश्चिम
 NR-01,NR,District,,Aiwo,Aiwo
@@ -3939,7 +3945,7 @@ SD-GD,SD,State,,Gedaref,القضارف
 SD-GK,SD,State,,West Kordofan,غرب كردفان
 SD-GZ,SD,State,,Gezira,الجزيرة
 SD-KA,SD,State,,Kassala,كسلا
-SD-KH,SD,State,,Khartoum,الجزيرة
+SD-KH,SD,State,,Khartoum,الخرطوم
 SD-KN,SD,State,,North Kordofan,شمال كردفان
 SD-KS,SD,State,,South Kordofan,جنوب كردفان
 SD-NB,SD,State,,Blue Nile,النيل الأزرق
@@ -4460,7 +4466,7 @@ TO-01,TO,Division,,"'Eua","'Eua"
 TO-02,TO,Division,,Ha'apai,Ha'apai
 TO-03,TO,Division,,Niuas,Niuas
 TO-04,TO,Division,,Tongatapu,Tongatapu
-TO-05,TO,Province,,Vava'u,Vava'u
+TO-05,TO,Division,,Vava'u,Vava'u
 TR-01,TR,Province,,Adana,Adana
 TR-02,TR,Province,,Adıyaman,Adıyaman
 TR-03,TR,Province,,Afyonkarahisar,Afyonkarahisar

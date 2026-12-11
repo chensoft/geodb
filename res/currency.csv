@@ -1,9 +1,8 @@
 code,numeric,minor,symbol,unit,name,plural
-AED,784,2,د.إ,Dirham,United Arab Emirates Dirham,United Arab Emirates Dirhams
+AED,784,2,⃃,Dirham,United Arab Emirates Dirham,United Arab Emirates Dirhams
 AFN,971,2,؋,Afghani,Afghan Afghani,Afghan Afghanis
 ALL,008,2,L,Lek,Albanian Lek,Albanian Leke
 AMD,051,2,֏,Dram,Armenian Dram,Armenian Drams
-ANG,532,2,ƒ,Guilder,Netherlands Antillean Guilder,Netherlands Antillean Guilders
 AOA,973,2,Kz,Kwanza,Angolan Kwanza,Angolan Kwanzas
 ARS,032,2,$,Peso,Argentine Peso,Argentine Pesos
 AUD,036,2,$,Dollar,Australian Dollar,Australian Dollars
@@ -12,12 +11,11 @@ AZN,944,2,₼,Manat,Azerbaijani Manat,Azerbaijani Manats
 BAM,977,2,KM,Mark,Bosnia-Herzegovina Convertible Mark,Bosnia-Herzegovina Convertible Marks
 BBD,052,2,$,Dollar,Barbadian Dollar,Barbadian Dollars
 BDT,050,2,৳,Taka,Bangladeshi Taka,Bangladeshi Takas
-BGN,975,2,лв,Lev,Bulgarian Lev,Bulgarian Leva
 BHD,048,3,.د.ب,Dinar,Bahraini Dinar,Bahraini Dinars
 BIF,108,0,FBu,Franc,Burundian Franc,Burundian Francs
 BMD,060,2,$,Dollar,Bermudian Dollar,Bermudian Dollars
 BND,096,2,$,Dollar,Brunei Dollar,Brunei Dollars
-BOB,068,2,$b,Boliviano,Bolivian Boliviano,Bolivian Bolivianos
+BOB,068,2,Bs,Boliviano,Bolivian Boliviano,Bolivian Bolivianos
 BOV,984,2,BOV,Mvdol,Bolivian Mvdol,Bolivian Mvdol
 BRL,986,2,R$,Real,Brazilian Real,Brazilian Reais
 BSD,044,2,$,Dollar,Bahamian Dollar,Bahamian Dollars
@@ -36,9 +34,8 @@ CNY,156,2,¥,Yuan,Chinese Yuan,Chinese Yuan
 COP,170,2,$,Peso,Colombian Peso,Colombian Pesos
 COU,970,2,COU,Unit,Unidad de Valor Real,Unidades de Valor Real
 CRC,188,2,₡,Colon,Costa Rican Colon,Costa Rican Colones
-CUC,931,2,$,Peso,Cuban Convertible Peso,Cuban Convertible Pesos
 CUP,192,2,₱,Peso,Cuban Peso,Cuban Pesos
-CVE,132,2,$,Escudo,Cape Verdean Escudo,Cape Verdean Escudos
+CVE,132,2,$,Escudo,Cabo Verde Escudo,Cabo Verde Escudos
 CZK,203,2,Kč,Koruna,Czech Koruna,Czech Koruny
 DJF,262,0,Fdj,Franc,Djiboutian Franc,Djiboutian Francs
 DKK,208,2,kr,Krone,Danish Krone,Danish Kroner
@@ -72,7 +69,7 @@ JMD,388,2,J$,Dollar,Jamaican Dollar,Jamaican Dollars
 JOD,400,3,JD,Dinar,Jordanian Dinar,Jordanian Dinars
 JPY,392,0,¥,Yen,Japanese Yen,Japanese Yen
 KES,404,2,KSh,Shilling,Kenyan Shilling,Kenyan Shillings
-KGS,417,2,лв,Som,Kyrgyzstani Som,Kyrgyzstani Soms
+KGS,417,2,⃀,Som,Kyrgyzstani Som,Kyrgyzstani Soms
 KHR,116,2,៛,Riel,Cambodian Riel,Cambodian Riels
 KMF,174,0,CF,Franc,Comorian Franc,Comorian Francs
 KPW,408,2,₩,Won,North Korean Won,North Korean Won
@@ -95,7 +92,7 @@ MNT,496,2,₮,Tugrik,Mongolian Tugrik,Mongolian Tugriks
 MOP,446,2,MOP$,Pataca,Macanese Pataca,Macanese Patacas
 MRU,929,2,UM,Ouguiya,Mauritanian Ouguiya,Mauritanian Ouguiyas
 MUR,480,2,Rs,Rupee,Mauritian Rupee,Mauritian Rupees
-MVR,462,2,Rf,Rufiyaa,Maldivian Rufiyaa,Maldivian Rufiyaa
+MVR,462,2,⃂,Rufiyaa,Maldivian Rufiyaa,Maldivian Rufiyaa
 MWK,454,2,K,Kwacha,Malawian Kwacha,Malawian Kwachas
 MXN,484,2,$,Peso,Mexican Peso,Mexican Pesos
 MXV,979,2,MXV,Unit,Mexican Unidad de Inversion,Mexican Unidades de Inversion
@@ -107,9 +104,9 @@ NIO,558,2,C$,Córdoba,Nicaraguan Cordoba,Nicaraguan Cordobas
 NOK,578,2,kr,Krone,Norwegian Krone,Norwegian Kroner
 NPR,524,2,Rs,Rupee,Nepalese Rupee,Nepalese Rupees
 NZD,554,2,$,Dollar,New Zealand Dollar,New Zealand Dollars
-OMR,512,3,﷼,Rial,Omani Rial,Omani Rials
-PAB,590,2,B/.,Balboa,Panamanian Balboa,Panamanian Balboa
-PEN,604,2,S/.,Sol,Peruvian Sol,Peruvian Soles
+OMR,512,3,⃄,Rial,Omani Rial,Omani Rials
+PAB,590,2,B/.,Balboa,Panamanian Balboa,Panamanian Balboas
+PEN,604,2,S/,Sol,Peruvian Sol,Peruvian Soles
 PGK,598,2,K,Kina,Papua New Guinean Kina,Papua New Guinean Kina
 PHP,608,2,₱,Peso,Philippine Peso,Philippine Pesos
 PKR,586,2,Rs,Rupee,Pakistani Rupee,Pakistani Rupees
@@ -120,7 +117,7 @@ RON,946,2,lei,Leu,Romanian Leu,Romanian Lei
 RSD,941,2,дин.,Dinar,Serbian Dinar,Serbian Dinars
 RUB,643,2,₽,Ruble,Russian Ruble,Russian Rubles
 RWF,646,0,R₣,Franc,Rwandan Franc,Rwandan Francs
-SAR,682,2,﷼,Riyal,Saudi Riyal,Saudi Riyals
+SAR,682,2,⃁,Riyal,Saudi Riyal,Saudi Riyals
 SBD,090,2,$,Dollar,Solomon Islands Dollar,Solomon Islands Dollars
 SCR,690,2,Rs,Rupee,Seychellois Rupee,Seychellois Rupees
 SDG,938,2,ج.س.,Pound,Sudanese Pound,Sudanese Pounds
@@ -157,6 +154,7 @@ VES,928,2,Bs.S,Bolivar,Venezuelan Bolivar,Venezuelan Bolivares
 VND,704,0,₫,Dong,Vietnamese Dong,Vietnamese Dongs
 VUV,548,0,VT,Vatu,Vanuatu Vatu,Vanuatu Vatu
 WST,882,2,WS$,Tala,Samoan Tala,Samoan Tala
+XAD,396,2,XAD,Dinar,Arab Accounting Dinar,Arab Accounting Dinars
 XAF,950,0,FCFA,Franc,CFA Franc BEAC,CFA Francs BEAC
 XAG,961,0,XAG,Silver,Silver,Silver
 XAU,959,0,XAU,Gold,Gold,Gold
@@ -165,6 +163,7 @@ XBB,956,0,XBB,Unit,Bond Markets Unit European Monetary Unit (E.M.U.-6),Bond Mark
 XBC,957,0,XBC,Unit,Bond Markets Unit European Unit of Account 9 (E.U.A.-9),Bond Markets Unit European Unit of Account 9 (E.U.A.-9)
 XBD,958,0,XBD,Unit,Bond Markets Unit European Unit of Account 17 (E.U.A.-17),Bond Markets Unit European Unit of Account 17 (E.U.A.-17)
 XCD,951,2,$,Dollar,East Caribbean Dollar,East Caribbean Dollars
+XCG,532,2,Cg,Guilder,Caribbean Guilder,Caribbean Guilders
 XDR,960,0,XDR,Right,Special Drawing Right,Special Drawing Rights
 XOF,952,0,CFA,Franc,CFA Franc BCEAO,CFA Francs BCEAO
 XPD,964,0,XPD,Palladium,Palladium,Palladium
