@@ -1,3 +1,16 @@
+## [0.3.0] - 2026-12-11
+
+### Breaking changes
+
+- Remove the retired currency variants `ANG`, `BGN`, and `CUC`. Stored values using these codes no longer deserialize as `Currency`.
+- Numeric currency code `532` now resolves to the Caribbean guilder (`XCG`).
+
+### Changed
+
+- Add `XCG` and `XAD` and update currency symbols and names.
+- Update country names, capitals, language assignments, language labels, and the LACNIC registry name.
+- Correct subdivision names, categories, and parent regions. Burkina Faso now has 17 regions and 47 provinces. The six new divisions use GeoDB lookup codes formed from `BF-` and the national abbreviations.
+
 ## [0.2.7] - 2025-06-21
 
 ### Added
